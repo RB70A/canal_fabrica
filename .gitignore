@@ -17,6 +17,7 @@ videos/*/render/
 videos/*/audio/
 biblioteca/*
 !biblioteca/indice.csv
+!biblioteca/*.md
 
 # Programas y modelos locales
 .venv/

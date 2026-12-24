@@ -1,0 +1,8 @@
+# Voz B
+- **Referencia:** `voz/voz_B_referencia.wav` (15 s, 24 kHz). No borrar ni reemplazar.
+- **Modelo:** Qwen3-TTS 1.7B Base, clonación con texto de referencia.
+- **Carácter:** grave, clara, sobria.
+- **Control:** ninguna frase sube al final. Se mide con `voz/pit.py`; si sube, se rehace.
+
+Texto que dice la referencia:
+> En mil novecientos cuarenta y seis, la Argentina era acreedora del mundo. Y unos años después... buena parte de ese capital ya no estaba. No hubo una invasión. Tampoco una catástrofe. Hubo decisiones.

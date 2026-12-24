@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fábrica de videos</title>
+<meta name="claude:search" content="Plano comentado de un sistema que produce videos de historia y política para X. Un gráfico dibujado a mano muestra cada paso, quién lo hace (n8n, Claude o el dueño del canal) y cómo cambia según el nivel de automatización. Incluye comentarios, requisitos, tiempos, pendientes y un texto para copiar en Claude Code.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;600&family=Patrick+Hand&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#2a090d;--deep:#160608;--ink:#ece2cf;--soft:#c9b8a4;--red:#ff5a4a;--line:#6b2c31}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 'Archivo Narrow',Arial,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+h1,h2,h3{font-family:'Patrick Hand','Comic Sans MS',cursive;font-weight:400;line-height:1.08;margin:0}
+h1{font-size:clamp(36px,6vw,52px)}h2{font-size:clamp(30px,4.4vw,40px);margin-bottom:10px}h3{font-size:25px}
+p{margin:0 0 12px;max-width:68ch}.dark{background:var(--deep)}.soft{color:var(--soft)}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+#lv{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}#lv button{min-height:46px;padding:6px 18px;background:none;border:2px solid var(--line);border-radius:22px 18px 24px 16px}
+#lv button[aria-pressed=true]{background:var(--ink);color:#2a090d;border-color:var(--ink)}
+#say{min-height:52px;margin:10px 0 0}#g{display:block;width:100%;touch-action:pan-y}#g text{font-family:'Patrick Hand',cursive;fill:var(--ink)}#g a{cursor:pointer}
+</style>
+<section class="band"><div class="in">
+<h1>De una idea en el celular a un video en X</h1>
+<p style="margin-top:12px">n8n mueve todo. Claude aparece solo donde hace falta criterio. Vos aprobás, y las conversaciones en X son siempre tuyas.</p>
+<div id="lv" role="group" aria-label="Nivel de automatización"></div>
+<p id="say" class="soft" aria-live="polite"></p>
+<svg id="g" role="img" aria-label="Recorrido del video paso a paso: de un lado lo que hace Claude, del otro lo que hacen los programas de n8n, y sobre la línea lo que hacés vos"></svg>
+<p class="soft">Tocá un paso para ver su comentario.</p>
+</div></section>
+
+<style>
+#st{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:26px 48px}#st li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:4px 14px}
+#st b.n{font:400 38px/1 'Patrick Hand',cursive;color:var(--red)}#st p{margin:4px 0 6px}#st .q{font-weight:600}
+@media(min-width:860px){#st{grid-template-columns:1fr 1fr}}
+</style>
+<section class="band dark"><div class="in">
+<h2>Qué pasa en cada paso</h2>
+<p class="soft">Tiempos para un ensayo de 3 minutos. Los de voz y render salen de lo que medí en mi espacio de trabajo; el resto son estimaciones. En tu PC hay que volver a medir.</p>
+<ol id="st"></ol>
+</div></section>
+
+<style>
+.two{display:grid;gap:28px 56px}@media(min-width:860px){.two{grid-template-columns:1fr 1fr}}.two ul{margin:8px 0 0;padding-left:20px}.two li{margin-bottom:7px}
+</style>
+<section class="band"><div class="in">
+<h2>Cada video combina cuatro fichas</h2>
+<p>Para sumar un estilo se agrega una ficha. n8n no se toca.</p>
+<div class="two" style="margin-top:18px">
+<div><h3>Estética</h3><p>Colores, trazo, tipo de imágenes y ritmo. La primera ya existe: archivo en blanco y negro, rojo oscuro y lápiz a mano.</p></div>
+<div><h3>Formato</h3><p>Ensayo de 3 a 6 minutos, clip de 20 a 90 segundos, o dos posturas con la línea en el medio.</p></div>
+<div><h3>Temática</h3><p>Historia, política o economía. Cada una con su tono, sus fuentes confiables y lo que hay que evitar.</p></div>
+<div><h3>Voz y música</h3><p>Voz B y un tema propio del canal, con efectos que rotan para que no se repita siempre el mismo.</p></div>
+</div></div></section>
+
+<style>
+#ti{margin-top:22px;display:grid;gap:22px}#ti div.r{display:grid;gap:3px 24px}#ti .w{font-size:16px}#ti .b{height:14px;border-radius:8px 5px 9px 4px;background:var(--ink)}#ti .v{background:var(--red)}
+.key{display:grid;grid-template-columns:54px minmax(0,1fr);gap:4px 10px;align-items:center}
+@media(min-width:860px){#ti div.r{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center}}
+</style>
+<section class="band dark"><div class="in">
+<h2>Cuánto lleva armarlo</h2>
+<p>Yo escribo casi todo en minutos. Lo que tarda son las descargas, los renders, las pruebas y tus decisiones. <b>El nivel 1 podría estar andando en 2 o 3 días.</b> Son estimaciones: todavía no toqué tu PC.</p>
+<div id="ti"></div>
+<p style="margin-top:24px">Después viene el tiempo que no se puede acelerar: 10 videos seguidos sin correcciones antes de subir de nivel. Con un ensayo y dos clips por semana, son unas 4 semanas.</p>
+</div></section>
+
+<section class="band"><div class="in">
+<h2>Qué hace falta</h2>
+<div class="two">
+<div><h3>Lo ponés vos</h3><ul><li>La PC gamer prendida y Claude Code abierto en la carpeta del proyecto</li><li>Un bot de Telegram, para avisos y aprobaciones</li><li>Una cuenta de desarrollador de X, con crédito cargado</li><li>Premium de X, si querés más alcance</li><li>Obsidian sincronizado entre el celular y la PC</li></ul></div>
+<div><h3>Lo instalo yo</h3><ul><li>Docker y n8n, gratis en tu máquina</li><li>El taller: voz, archivo, dibujo, subtítulos y render</li><li>Un servicio local con una lista cerrada de acciones, para que n8n no tenga acceso libre a tu PC</li><li>xurl, la herramienta oficial de X, para subir los videos</li><li>Hermes recién en el nivel 2, si lo querés, solo para subir</li></ul></div>
+<div><h3>Lo que cuesta</h3><ul><li>Publicar: USD 0,015 por post, o 0,20 si lleva un link</li><li>Doce posts por mes sin link: USD 0,18</li><li>Leer tus propias métricas: USD 0,001 por dato</li><li>El modelo de Claude: sale del uso de tu plan, el mismo que usás para trabajar</li></ul></div>
+<div><h3>Lo que frena un video solo</h3><ul><li>Un dato sin fuente</li><li>Una imagen sin origen o licencia anotada</li><li>La voz sube al final de una frase</li><li>El render falla dos veces</li><li>Se llega al tope de gasto o de consumo</li></ul></div>
+</div></div></section>
+
+<section class="band dark" id="pendientes"><div class="in">
+<h2>Lo que falta resolver</h2>
+<div class="two">
+<div><h3>Lo que tenés que definir vos</h3><ul><li><b>Tono del guion:</b> 2 o 3 textos tuyos de ejemplo</li><li><b>Tema del primer video</b></li><li><b>Cuenta:</b> nombre, foto y bio</li><li><b>Frecuencia</b> de publicación</li><li><b>Tope</b> de gasto por mes y de consumo de Claude</li></ul></div>
+<div><h3>Lo que falta en el sistema</h3><ul><li><b>Prueba en tu PC</b> de voz y render, con la placa AMD</li><li><b>Convivencia con los juegos:</b> renders de madrugada o en pausa</li><li><b>Cola y estados,</b> para seguir después de una falla</li><li><b>Biblioteca de archivo</b> con licencias</li><li><b>Origen de los temas</b> cuando los guiones sean automáticos</li><li><b>Aprendizaje</b> de tus correcciones, con tu aprobación</li><li><b>Claves aparte,</b> nunca en la bóveda ni en el proyecto</li><li><b>Errores ya publicados:</b> cómo se corrigen y quién decide borrar</li></ul></div>
+</div></div></section>
+
+<style>
+#cp{min-height:48px;padding:8px 22px;background:var(--red);color:#1c0507;border:0;border-radius:20px 16px 22px 15px;font-weight:600}
+#tx{margin:16px 0 0;padding:18px;background:var(--deep);max-height:520px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.5 'Archivo Narrow',Arial,sans-serif}
+</style>
+<section class="band" id="texto"><div class="in">
+<h2>El texto para Claude Code</h2>
+<p>Usá Claude Code y no un Project. Tiene que instalar programas y trabajar con archivos de tu PC, y su memoria no se cruza con la de este chat. Este texto es el puente: guardalo como <b>CLAUDE.md</b> en la carpeta del proyecto y lo lee al empezar cada sesión.</p>
+<p>Después abrí Claude Code ahí y escribí: “Leé CLAUDE.md y empezá por la fase 0”.</p>
+<button id="cp" type="button">Copiar el texto</button>
+<pre id="tx" tabindex="0"># Canal de videos: análisis político e histórico
+
+Sos el responsable técnico y creativo de este proyecto. El dueño es Agus. Respondé en español rioplatense, corto y concreto. No digas que algo funciona sin haberlo probado en esta PC.
+
+## Qué hacemos
+Videos para X de análisis político e histórico. Tono sobrio y neutral en la forma, con mirada liberal clásica en la elección de temas, preguntas y consecuencias. Los hechos son exactos siempre. Después vendrán Instagram y TikTok; YouTube, mucho más adelante.
+
+Dos formatos (propuesta, falta que Agus la confirme):
+- Ensayo: 3 a 6 minutos, un solo tema.
+- Clip: 20 a 90 segundos, sacado del ensayo, horizontal y vertical.
+
+Reglas de escritura de Agus:
+1. No importa lo que uno dice, importa lo que el otro entiende.
+2. Precisión, corto y contundente.
+3. Sin furcios: ningún dato sin fuente.
+
+## Quién hace qué
+- n8n maneja el proceso: disparadores, cola, estados, avisos, publicación, métricas.
+- Claude Code interviene solo donde hace falta criterio: guion, verificación, escenas, control visual y texto del post.
+- Los programas fijos hacen voz, archivo, dibujo, subtítulos, mezcla y render. No gastes modelo en eso.
+- Agus aprueba. La cuenta de X es suya y toda interacción con seguidores y otras cuentas la hace él. Ningún programa responde, cita, sigue ni da me gusta.
+- Hermes, si se suma, solo sube videos ya aprobados, con un único comando cerrado. Sin acceso libre a la cuenta.
+
+## Estética (ficha 1, basada en la Prueba de estética 3)
+- La filmación y las fotos reales de archivo llevan el peso. Blanco y negro, oscuro, con grano.
+- Fondos plenos rojo oscuro o negro. Un solo acento: rojo. Texto color crema.
+- La imagen cambia cada 1 o 2 segundos cuando el ritmo lo pide. Acercamiento lento, fundidos cortos.
+- Todo lo dibujado parece hecho por una persona no muy talentosa: lápiz, pulso flojo, trazos que no cierran.
+- Una línea dibujada recorre todo el video y une las ideas. Si dos cosas se contraponen, una va arriba y la otra abajo.
+- Subtítulos siempre, porque en X el video arranca en silencio. Los primeros 2 segundos se diseñan aparte.
+
+Prohibido: piezas que vuelan, rebotan o se acomodan solas; mapas que se parten; papel arrugado; sonido de lápiz; cualquier cosa que parezca hecha por IA. Nada de logos ni material de otros canales.
+
+## Voz y sonido
+- Voz B, clonada de `voz/voz_B_referencia.wav` con Qwen3-TTS Base. Grave, clara, sobria. Nunca sube al final de la frase: medilo con `voz/pit.py`.
+- Música y efectos sin licencias que reclamen. Guardá link y licencia de cada uno. No repitas siempre el mismo efecto.
+
+## Carpetas
+- `guiones/`: notas de la bóveda de Obsidian.
+- `fichas/esteticas`, `fichas/formatos`, `fichas/tematicas`, `fichas/voces`: cada video combina una de cada una.
+- `biblioteca/`: archivo descargado, con `indice.csv` (origen, fecha real, licencia, dónde se usó).
+- `videos/AAAA-MM-DD-tema/`: `guion.md`, `fuentes.md`, `escenas.json`, `audio/`, `render/`, `post.md`, `estado.json`.
+- `taller/`: programas fijos y el servicio local.
+- `lecciones.md`: correcciones de Agus. Una lección pasa a regla solo si él la aprueba.
+
+## Estados
+idea &gt; guion &gt; verificado &gt; guion_ok &gt; escenas &gt; audio &gt; archivo &gt; render &gt; control &gt; video_ok &gt; publicado &gt; medido
+Más `frenado`, con el motivo. Cada paso lee y escribe `estado.json`, se puede repetir sin duplicar nada y retoma donde quedó si se corta la luz. Nunca publiques dos veces el mismo video.
+
+## Cómo se conecta n8n
+n8n corre en Docker. No le des acceso a la consola de la PC. Armá en `taller/` un servicio local chico, solo accesible desde esta máquina y con clave, con una lista cerrada de acciones: guion, verificar, escenas, voz, archivo, render, control, publicar, metricas. n8n llama a esas acciones; el servicio lanza `claude -p` o el programa que corresponda. No abras puertos a internet.
+
+## Niveles de automatización
+1. Agus aprueba guion y video.
+2. Agus manda el guion; el resto sale solo.
+3. El guion también se genera solo. Agus recibe un aviso y tiempo para frenarlo.
+Se sube de nivel solo si Agus lo decide. Propuesta: después de 10 videos seguidos sin correcciones. Antes del nivel 3, revisar si X pide la etiqueta de cuenta automatizada.
+
+En todos los niveles: un dato sin fuente frena el video y avisa.
+
+## Límites
+- Claves de X y Telegram: en el almacén de credenciales, nunca en la bóveda, en este archivo ni en Git. Las carga Agus.
+- No publiques nada ni gastes plata sin su OK.
+- Los reclamos de derechos se registran y se prepara la respuesta. La envía él.
+- Agus usa esta PC para jugar: renders de madrugada o en pausa si hay un juego abierto.
+- Fijá la versión de cada repo y leé su instalador antes de correrlo.
+
+## Orden de trabajo
+No pases a la fase siguiente sin mostrarle el resultado.
+0. Revisá la PC (Windows 10 Pro, Ryzen 7 2700, RX 5500 XT 8 GB, 16 GB). Proponé si conviene WSL2 o Windows y por qué. Copiá el paquete y usá Git.
+1. Primer guion con Agus. Necesitás el tema y 2 o 3 textos suyos.
+2. Un video completo, a mano, sin n8n. Medí cuánto tarda cada paso acá.
+3. Pasá cada paso a un programa fijo del taller.
+4. n8n: cola, estados, avisos por Telegram, copias de seguridad.
+5. Publicación en X con xurl y reporte semanal. Probá con un video que Agus elija.
+6. Fichas nuevas y clips. Después, niveles 2 y 3.
+
+## Pendientes
+Agus define: tono del guion, tema del primer video, nombre/foto/bio de la cuenta, frecuencia, tope de gasto y de consumo de Claude.
+Falta en el sistema: prueba de voz y render en esta PC, convivencia con juegos, cola y estados, biblioteca de archivo, origen de los temas automáticos, aprendizaje con aprobación, claves aparte, plan para errores ya publicados (cómo se corrige y quién decide si se borra).
+
+## Herramientas
+Empezá con: Viprasol-Tech/claude-video-editing-skills, steveruizok/perfect-freehand, wish-motion/skills (real-music), czlonkowski/n8n-mcp, xdevplatform/xurl.
+Sumá solo si hacen falta: heygen-com/hyperframes o remotion-dev/remotion (uno, no los dos), kepano/obsidian-skills, soundza/soundkit, sergree/matchering, k4yt3x/video2x, m-bain/whisperX, edenfunf/reelmimic, NiazMorshed2007/reanimate, JensHeitmann/youtube-to-agent, mattpocock/skills, garrytan/gstack, backnotprop/pstack, apify/apify-mcp-server.
+Segundo cerebro: patrón LLM Wiki de Karpathy, gist.github.com/karpathy/442a6bf555914893e9891c11519de94f
+</pre>
+</div></section>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+// k: c = Claude, n = programas, v = vos
+const S=[
+['Idea','v','La anotás en Obsidian desde el celular, con cuatro líneas: tema, ángulo, material y estado. Cuando ponés «listo», n8n la toma.','Obsidian y n8n','Un minuto tuyo'],
+['Guion','c','Claude lo escribe con la ficha de tono, o corrige el que mandaste. Una idea por video, frases cortas y el comienzo diseñado aparte.','Claude Code','1 a 3 minutos'],
+['Datos','c','Busca una fuente para cada afirmación. Si un dato no la tiene, el video se frena y te avisa. Es el control que evita los furcios.','Claude Code con búsqueda web','3 a 8 minutos'],
+['OK guion','v','Te llega por Telegram con las fuentes. Aprobás, corregís o descartás. Corregir acá es barato: todavía no se renderizó nada.','Telegram y n8n','Lo que tardes en leer'],
+['Escenas','c','Decide qué imagen va con cada frase, dónde se dibuja y cómo avanza la línea que une el video. De acá en más, casi no se usa modelo.','Claude Code','1 a 2 minutos'],
+['Voz B','n','Genera la locución y mide que ninguna frase suba al final. Si una sube, la rehace.','Qwen3-TTS','Unos 20 minutos'],
+['Archivo','n','Baja filmaciones y fotos, y anota origen, fecha y licencia. Primero mira en tu propia biblioteca.','Internet Archive, Wikimedia','5 a 15 minutos'],
+['Montaje','n','Arma dibujo a mano, subtítulos, música y mezcla. Saca la versión horizontal, la vertical y los clips.','Taller local con FFmpeg','7 minutos por versión'],
+['Control','c','Mira cuadros del video, compara con las reglas y corrige lo que falle. También escribe el texto del post.','Claude Code','1 a 3 minutos'],
+['OK video','v','Ves el video y el texto juntos. Tu corrección queda anotada, y pasa a ser regla solo si la aprobás.','Telegram y n8n','Lo que dura el video'],
+['Subida','n','Publica en X a la hora elegida, una sola vez. No responde, no cita y no sigue a nadie.','xurl, después Hermes','Un par de minutos'],
+['Métricas','n','Mide retención y compartidos, no solo vistas. Cada semana te llega un resumen con qué repetir y qué dejar.','API de X y n8n','Automático'],
+['Respondés','v','Comentarios, mensajes y otras cuentas: siempre vos, desde la app. Ningún programa habla en tu nombre.','La app de X','Cuando quieras']];
+const L=[['Nivel 1','Aprobás el guion y el video. Es donde empezamos.',{}],
+['Nivel 2','Mandás el guion y el resto sale solo. Un dato sin fuente lo frena igual.',{0:['Tu guion','v'],1:['Pulido','c'],3:0,9:['Aviso','n']}],
+['Nivel 3','El tema y el guion también salen solos. Te llega un aviso y tenés un rato para frenarlo. Antes hay que revisar si X te pide la etiqueta de cuenta automatizada.',{0:['Tema','n'],3:0,9:['Podés frenar','v']}]];
+let lv=0;
+$('lv').innerHTML=L.map((l,i)=>`<button type="button" id="lv${i}" aria-pressed="${!i}">${l[0]}</button>`).join('');
+L.forEach((_,i)=>$('lv'+i).onclick=()=>{lv=i;L.forEach((_,j)=>$('lv'+j).setAttribute('aria-pressed',j===i));draw()});
+const who={c:'Claude',n:'n8n y programas',v:'Vos'};
+$('st').innerHTML=S.map((s,i)=>`<li id="p${i}" tabindex="-1"><b class="n">${i+1}</b><div><h3>${s[0]}</h3><p>${s[2]}</p><span class="soft"><span class="q">${who[s[1]]}</span> · ${s[3]} · ${s[4]}</span></div></li>`).join('');
+const T=[['Paquete en tu PC y revisión del equipo',10,10,'10 min','10 min'],['Primer guion y video completo, a mano',90,45,'1 a 2 horas','45 min, leyendo y corrigiendo'],['Voz y render probados en tu PC',75,15,'1 a 1,5 horas, casi todo descargas','15 min'],['n8n: cola, estados, avisos y copias',120,20,'1,5 a 2 horas','20 min, creando el bot'],['Publicación en X y reporte',40,30,'40 min','30 min, creando la cuenta'],['Clips, vertical y fichas nuevas',60,20,'1 hora','20 min']];
+$('ti').innerHTML=T.map(t=>`<div class="r"><h3>${t[0]}</h3><div class="w key"><span>Yo</span><span><span style="display:block;width:${t[1]/1.2}%" class="b"></span>${t[3]}</span><span>Vos</span><span><span style="display:block;width:${t[2]/1.2}%" class="b v"></span>${t[4]}</span></div></div>`).join('');
+let sd;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647-.5;
+// trazo a mano entre puntos
+const hand=(P,j)=>{let d=`M${P[0]}`;for(let i=1;i<P.length;i++){const[a,b]=P[i-1],[x,y]=P[i];d+=`C${a+(x-a)*.33+rnd()*j},${b+(y-b)*.33+rnd()*j} ${a+(x-a)*.66+rnd()*j},${b+(y-b)*.66+rnd()*j} ${x},${y}`}return d};
+const blob=(x,y,r)=>{const P=[];for(let k=0;k<=9;k++){const a=-1.9+k*.78,q=r*(1+rnd()*.16)+k*.35;P.push([x+Math.cos(a)*q,y+Math.sin(a)*q])}return hand(P,r*.18)};
+function draw(){
+ $('say').textContent=L[lv][1];sd=77;const W=$('g').clientWidth;if(!W)return;
+ const A=S.map((s,i)=>{const o=L[lv][2][i];return o===0?null:{i,t:o?o[0]:s[0],k:o?o[1]:s[1]}}).filter(Boolean),n=A.length,H=W>=960;
+ const h=H?380:n*58+76;let o='';const pos=i=>H?[44+(W-88)*(i+.5)/n,196+(i%2?5:-5)]:[W/2+(i%2?4:-4),66+i*58];
+ const lin=[H?[8,198]:[W/2,34],...A.map((_,i)=>pos(i)),H?[W-8,194]:[W/2,h-8]];
+ o+=`<path d="${hand(lin,H?16:12)}" fill="none" stroke="#ff5a4a" stroke-width="5" stroke-linecap="round"/>`;
+ const cap=(x,y,t,a)=>`<text x="${x}" y="${y}" font-size="21" text-anchor="${a}" style="fill:#ff8c7e">${t}</text>`;
+ o+=H?cap(8,24,'Arriba, Claude pone criterio','start')+cap(8,368,'Abajo, n8n y los programas','start')+cap(W-8,24,'Sobre la línea, vos','end'):cap(4,22,'Claude','start')+cap(W/2,22,'Vos','middle')+cap(W-4,22,'n8n','end');
+ A.forEach((s,j)=>{const[x,y]=pos(j),d=s.k==='c'?-1:1;let b;
+  if(s.k==='v'){const w=s.t.length*8.6+30;b=H?`<path d="${blob(x,y,17)}" fill="#ece2cf" stroke="#ece2cf" stroke-width="3"/><text x="${x}" y="${y+6}" font-size="19" text-anchor="middle" style="fill:#2a090d">${s.i+1}</text><text x="${x}" y="${y+(j%2?46:-30)}" font-size="21" text-anchor="middle">${s.t}</text>`
+   :`<path d="${hand([[x-w/2,y-17],[x+w/2,y-19],[x+w/2+3,y+17],[x-w/2-2,y+19],[x-w/2,y-19]],6)}" fill="#ece2cf" stroke="#ece2cf" stroke-width="3" stroke-linejoin="round"/><text x="${x}" y="${y+7}" font-size="21" text-anchor="middle" style="fill:#2a090d">${s.t}</text>`}
+  else if(H){const e=y+d*82;b=`<path d="${hand([[x,y],[x+rnd()*8,e]],10)}" stroke="#ece2cf" stroke-width="2.5" fill="none"/><path d="${blob(x,y,8)}" fill="#ff5a4a"/><text x="${x}" y="${e+(d<0?-12:28)}" font-size="23" text-anchor="middle">${s.t}</text><text x="${x}" y="${e+(d<0?-38:52)}" font-size="17" text-anchor="middle" opacity=".7">paso ${s.i+1}</text>`}
+  else{const e=x+d*46;b=`<path d="${hand([[x,y],[e,y+rnd()*8]],8)}" stroke="#ece2cf" stroke-width="2.5" fill="none"/><path d="${blob(x,y,7)}" fill="#ff5a4a"/><text x="${e+d*8}" y="${y+8}" font-size="24" text-anchor="${d<0?'end':'start'}">${s.t}</text>`}
+  o+=`<a href="#p${s.i}" data-i="${s.i}" aria-label="Paso ${s.i+1}: ${s.t}">${H?`<rect x="${x-W/n/2}" y="40" width="${W/n}" height="300" fill="transparent"/>`:`<rect x="0" y="${y-27}" width="${W}" height="54" fill="transparent"/>`}${b}</a>`});
+ $('g').setAttribute('viewBox',`0 0 ${W} ${h}`);$('g').style.height=h+'px';$('g').innerHTML=o}
+$('g').addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();const p=$('p'+a.dataset.i);p.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'center'});p.focus({preventScroll:true})});
+const ro=new ResizeObserver(draw);ro.observe($('g'));draw();
+$('cp').onclick=async()=>{const b=$('cp');try{await navigator.clipboard.writeText($('tx').textContent);b.textContent='Copiado'}catch{const r=document.createRange();r.selectNodeContents($('tx'));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Seleccionado: copialo a mano'}setTimeout(()=>b.textContent='Copiar el texto',2500)};
+}
+</script></body></html>

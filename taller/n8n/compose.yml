@@ -1,0 +1,20 @@
+# n8n del canal. Solo se abre desde esta PC: http://localhost:5678
+# Sin probar todavía: falta Docker.
+name: canal
+services:
+  n8n:
+    image: n8nio/n8n:3.7.6
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:5678:5678"   # no sacar el 127.0.0.1: lo cierra a la red
+    environment:
+      TZ: America/Argentina/Buenos_Aires
+      GENERIC_TIMEZONE: America/Argentina/Buenos_Aires
+      N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS: "true"
+      N8N_DIAGNOSTICS_ENABLED: "false"
+    volumes:
+      - n8n_data:/home/node/.n8n
+    mem_limit: 1g
+volumes:
+  n8n_data:
+    name: canal_n8n_data
