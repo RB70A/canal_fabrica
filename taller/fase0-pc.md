@@ -16,8 +16,8 @@
 | Falta | FFmpeg, Node, Docker, uv, Go, GitHub CLI |
 
 ## Propuesta: Windows para producir, WSL2 solo como motor de Docker
-- Voz: la RX 5500 XT no figura en la lista de ROCm de AMD, ni para Windows ni para WSL2. La voz va por procesador en los dos casos, así que WSL2 no suma.
-- Video: el codificador de AMD se usa directo desde Windows con FFmpeg. Falta probarlo.
+- Voz: la RX 5500 XT no figura en la lista de ROCm de AMD, ni para Windows ni para WSL2, así que el Qwen3-TTS original (PyTorch) no tiene soporte oficial en esta placa. Hay otra vía: audio.cpp corre el mismo modelo con Vulkan en Windows. Falta probarla. (Corrige la primera versión, que daba por hecho que la voz iba por procesador.)
+- Video: probado, la placa codifica desde Windows. Ver "Prueba de la placa".
 - Memoria: con 16 GB, tener WSL2 abierto compite con la voz, el render y los juegos.
 - Archivos: todo queda en D:, sin cruzar entre dos sistemas.
 - Docker necesita virtualización también con Hyper-V. Se enciende antes de la fase 4 (SVM Mode en la BIOS).
@@ -27,8 +27,19 @@ En contra: algunos programas están pensados para Linux. Si uno no anda en Windo
 ## Dónde va cada cosa
 Modelos, archivo y renders en D:. Nada pesado en C:.
 
+## Prueba de la placa (24/12/2026, sin instalar nada)
+- Cálculo: el controlador la reconoce con 7,98 GB por HIP. OpenCL y Vulkan informan soporte de 16 bits (fp16). Vulkan informa además matrices cooperativas.
+- Codificar la Prueba 3 (21 s, 1080p, 12 Mbps) con el codificador de Windows, dos veces cada modo:
+
+| Modo | Tiempo | Procesador usado |
+|---|---|---|
+| Con la placa | 4,0 y 3,4 s | 1,5 y 1,3 s |
+| Sin la placa para codificar | 4,5 y 4,5 s | 40,1 y 41,3 s |
+
+Mide solo la codificación final. El dibujo de los cuadros es otro paso y hoy corre en el procesador.
+
 ## Sin probar todavía
-Voz, FFmpeg, codificador de AMD, tiempos de render y convivencia con juegos.
+Voz en la placa, FFmpeg con AMD, calidad de imagen placa contra procesador, tiempo de dibujo y convivencia con juegos.
 
 ## Ojo con el prototipo
 - `prueba3/` no corre tal cual: faltan las filmaciones, el mapa, la tipografía y las rutas son de otra máquina.
@@ -40,3 +51,4 @@ Voz, FFmpeg, codificador de AMD, tiempos de render y convivencia con juegos.
 - ROCm en Windows: https://rocm.docs.amd.com/projects/radeon-ryzen/en/latest/docs/compatibility/compatibilityrad/windows/windows_compatibility.html
 - ROCm en WSL2: https://rocm.docs.amd.com/projects/radeon-ryzen/en/latest/docs/compatibility/compatibilityrad/wsl/wsl_compatibility.html
 - Qwen3-TTS: https://github.com/QwenLM/Qwen3-TTS
+- audio.cpp: https://github.com/0xShug0/audio.cpp
