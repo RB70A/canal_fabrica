@@ -1,0 +1,9 @@
+task: tts
+family: qwen3_tts
+model: D:/Proyectos/canal/modelos/qwen3-tts-1.7b-base/qwen3-tts-12hz-1.7b-base-q8_0_v2.gguf
+voice-ref: D:/Proyectos/canal/voz/voz_B_referencia.wav
+reference-text: "En mil novecientos cuarenta y seis, la Argentina era acreedora del mundo. Y unos años después... buena parte de ese capital ya no estaba. No hubo una invasión. Tampoco una catástrofe. Hubo decisiones."
+language: es
+text: "Hasta mil novecientos cuarenta y cinco, Alemania era un solo país. La misma lengua. La misma historia. Después la partieron en dos. Y en mil novecientos sesenta y uno, uno de los dos lados levantó un muro. No era para que no entraran los otros. Era para que no se fueran los propios."
+max-tokens: 450
+seed: 31

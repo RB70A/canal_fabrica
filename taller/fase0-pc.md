@@ -13,10 +13,11 @@
 | Virtualización | Apagada en la BIOS |
 | WSL2 y Hyper-V | Desactivados |
 | Instalado | Git 2.40, Python 3.10.6 sin paquetes extra, Claude Code |
-| Falta | FFmpeg, Node, Docker, uv, Go, GitHub CLI |
+| En `herramientas/` | FFmpeg 9.1 y audio.cpp 0.9.9, con huella verificada |
+| Falta | Node, Docker, uv, Go, GitHub CLI |
 
 ## Propuesta: Windows para producir, WSL2 solo como motor de Docker
-- Voz: la RX 5500 XT no figura en la lista de ROCm de AMD, ni para Windows ni para WSL2, así que el Qwen3-TTS original (PyTorch) no tiene soporte oficial en esta placa. Hay otra vía: audio.cpp corre el mismo modelo con Vulkan en Windows. Falta probarla. (Corrige la primera versión, que daba por hecho que la voz iba por procesador.)
+- Voz: la RX 5500 XT no figura en la lista de ROCm de AMD, ni para Windows ni para WSL2, así que el Qwen3-TTS original (PyTorch) no tiene soporte oficial en esta placa. Hay otra vía: audio.cpp corre el mismo modelo con Vulkan en Windows. Probada: funciona. (Corrige la primera versión, que daba por hecho que la voz iba por procesador.)
 - Video: probado, la placa codifica desde Windows. Ver "Prueba de la placa".
 - Memoria: con 16 GB, tener WSL2 abierto compite con la voz, el render y los juegos.
 - Archivos: todo queda en D:, sin cruzar entre dos sistemas.
@@ -38,8 +39,33 @@ Modelos, archivo y renders en D:. Nada pesado en C:.
 
 Mide solo la codificación final. El dibujo de los cuadros es otro paso y hoy corre en el procesador.
 
+### Voz B con audio.cpp y Vulkan
+Qwen3-TTS 1.7B Base q8. Tiempos con la carga del modelo aparte.
+
+| Prueba | Audio | Tiempo | Tiempo por segundo de audio |
+|---|---|---|---|
+| Placa, texto completo, semilla 31 | 18,0 s | 20,7 s | 1,15 |
+| Placa, semilla 32 | 19,1 s | 17,8 s | 0,93 |
+| Placa, semilla 33 | 19,1 s | 17,7 s | 0,92 |
+| Placa, texto corto | 4,8 s | 7,6 s | 1,59 |
+| Procesador, 8 hilos, texto corto | 5,0 s | 40,7 s | 8,21 |
+
+- Tono: 79 a 81 Hz; la referencia tiene 81 Hz.
+- Todas las frases detectadas terminan bajando, de 0,6 a 5,5 semitonos. Medido con `taller/finales.py`, una aproximación sin librerías; falta confirmarlo con `voz/pit.py`.
+- Falta que Agus escuche si suena igual a la voz B.
+- Configuración: `taller/voz-prueba.yaml`. Muestras: `pruebas/voz-placa/`.
+
+### FFmpeg: placa contra procesador
+Prueba 3, 21 s en 1080p. Calidad en VMAF, de 0 a 100, contra el video ya comprimido.
+
+| Codificador | Tiempo | Peso | Calidad |
+|---|---|---|---|
+| Procesador (libx264 veryfast, 12 Mbps) | 7,1 s | 34,4 MB | 87,0 |
+| Placa (h264_amf, 12 Mbps) | 5,0 s | 31,2 MB | 84,0 |
+| Placa (h264_amf, 20 Mbps) | 4,7 s | 52,0 MB | 90,0 |
+
 ## Sin probar todavía
-Voz en la placa, FFmpeg con AMD, calidad de imagen placa contra procesador, tiempo de dibujo y convivencia con juegos.
+Tiempo de dibujo de los cuadros, convivencia con juegos, y Docker con n8n.
 
 ## Ojo con el prototipo
 - `prueba3/` no corre tal cual: faltan las filmaciones, el mapa, la tipografía y las rutas son de otra máquina.
