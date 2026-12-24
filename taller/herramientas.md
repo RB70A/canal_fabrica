@@ -12,7 +12,7 @@ Todo vive en D:, dentro del proyecto. Para usarlas: `. .\taller\entorno.ps1`
 | perfect-freehand | 1.2.3 | Trazo a mano | Carga y calcula un trazo; falta dibujar |
 | n8n-mcp | 2.109.0 | Armar flujos de n8n | Responde; falta conectarlo a n8n |
 | xurl | 1.3.4 | Publicar en X | Abre; sin cuenta ni claves |
-| real-music | cb36ccb | Música con instrumentos CC0 | Falta |
+| real-music | cb36ccb | Música con instrumentos CC0 | Sí: 36 s de música en 12 s |
 | WSL2 | - | Motor de Docker | Activado; falta terminar y reiniciar |
 | Docker Desktop | 4.103.0 | n8n | Bajado, firma válida; falta instalar |
 
