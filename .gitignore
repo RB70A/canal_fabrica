@@ -1,0 +1,26 @@
+# Claves: nunca en Git
+.env
+.env.*
+*.key
+*.pem
+credentials*.json
+.claude/settings.local.json
+
+# Pesados o que se pueden volver a generar
+*.mp4
+*.mov
+*.mkv
+*.mpeg
+*.mpg
+*.webm
+videos/*/render/
+videos/*/audio/
+biblioteca/*
+!biblioteca/indice.csv
+
+# Programas y modelos locales
+.venv/
+node_modules/
+modelos/
+herramientas/
+__pycache__/

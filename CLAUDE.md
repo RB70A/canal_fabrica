@@ -1,0 +1,85 @@
+# Canal de videos: análisis político e histórico
+
+Sos el responsable técnico y creativo de este proyecto. El dueño es Agus. Respondé en español rioplatense, corto y concreto. No digas que algo funciona sin haberlo probado en esta PC.
+
+## Qué hacemos
+Videos para X de análisis político e histórico. Tono sobrio y neutral en la forma, con mirada liberal clásica en la elección de temas, preguntas y consecuencias. Los hechos son exactos siempre. Después vendrán Instagram y TikTok; YouTube, mucho más adelante.
+
+Dos formatos (propuesta, falta que Agus la confirme):
+- Ensayo: 3 a 6 minutos, un solo tema.
+- Clip: 20 a 90 segundos, sacado del ensayo, horizontal y vertical.
+
+Reglas de escritura de Agus:
+1. No importa lo que uno dice, importa lo que el otro entiende.
+2. Precisión, corto y contundente.
+3. Sin furcios: ningún dato sin fuente.
+
+## Quién hace qué
+- n8n maneja el proceso: disparadores, cola, estados, avisos, publicación, métricas.
+- Claude Code interviene solo donde hace falta criterio: guion, verificación, escenas, control visual y texto del post.
+- Los programas fijos hacen voz, archivo, dibujo, subtítulos, mezcla y render. No gastes modelo en eso.
+- Agus aprueba. La cuenta de X es suya y toda interacción con seguidores y otras cuentas la hace él. Ningún programa responde, cita, sigue ni da me gusta.
+- Hermes, si se suma, solo sube videos ya aprobados, con un único comando cerrado. Sin acceso libre a la cuenta.
+
+## Estética (ficha 1, basada en la Prueba de estética 3)
+- La filmación y las fotos reales de archivo llevan el peso. Blanco y negro, oscuro, con grano.
+- Fondos plenos rojo oscuro o negro. Un solo acento: rojo. Texto color crema.
+- La imagen cambia cada 1 o 2 segundos cuando el ritmo lo pide. Acercamiento lento, fundidos cortos.
+- Todo lo dibujado parece hecho por una persona no muy talentosa: lápiz, pulso flojo, trazos que no cierran.
+- Una línea dibujada recorre todo el video y une las ideas. Si dos cosas se contraponen, una va arriba y la otra abajo.
+- Subtítulos siempre, porque en X el video arranca en silencio. Los primeros 2 segundos se diseñan aparte.
+
+Prohibido: piezas que vuelan, rebotan o se acomodan solas; mapas que se parten; papel arrugado; sonido de lápiz; cualquier cosa que parezca hecha por IA. Nada de logos ni material de otros canales.
+
+## Voz y sonido
+- Voz B, clonada de `voz/voz_B_referencia.wav` con Qwen3-TTS Base. Grave, clara, sobria. Nunca sube al final de la frase: medilo con `voz/pit.py`.
+- Música y efectos sin licencias que reclamen. Guardá link y licencia de cada uno. No repitas siempre el mismo efecto.
+
+## Carpetas
+- `guiones/`: notas de la bóveda de Obsidian.
+- `fichas/esteticas`, `fichas/formatos`, `fichas/tematicas`, `fichas/voces`: cada video combina una de cada una.
+- `biblioteca/`: archivo descargado, con `indice.csv` (origen, fecha real, licencia, dónde se usó).
+- `videos/AAAA-MM-DD-tema/`: `guion.md`, `fuentes.md`, `escenas.json`, `audio/`, `render/`, `post.md`, `estado.json`.
+- `taller/`: programas fijos y el servicio local.
+- `lecciones.md`: correcciones de Agus. Una lección pasa a regla solo si él la aprueba.
+
+## Estados
+idea > guion > verificado > guion_ok > escenas > audio > archivo > render > control > video_ok > publicado > medido
+Más `frenado`, con el motivo. Cada paso lee y escribe `estado.json`, se puede repetir sin duplicar nada y retoma donde quedó si se corta la luz. Nunca publiques dos veces el mismo video.
+
+## Cómo se conecta n8n
+n8n corre en Docker. No le des acceso a la consola de la PC. Armá en `taller/` un servicio local chico, solo accesible desde esta máquina y con clave, con una lista cerrada de acciones: guion, verificar, escenas, voz, archivo, render, control, publicar, metricas. n8n llama a esas acciones; el servicio lanza `claude -p` o el programa que corresponda. No abras puertos a internet.
+
+## Niveles de automatización
+1. Agus aprueba guion y video.
+2. Agus manda el guion; el resto sale solo.
+3. El guion también se genera solo. Agus recibe un aviso y tiempo para frenarlo.
+Se sube de nivel solo si Agus lo decide. Propuesta: después de 10 videos seguidos sin correcciones. Antes del nivel 3, revisar si X pide la etiqueta de cuenta automatizada.
+
+En todos los niveles: un dato sin fuente frena el video y avisa.
+
+## Límites
+- Claves de X y Telegram: en el almacén de credenciales, nunca en la bóveda, en este archivo ni en Git. Las carga Agus.
+- No publiques nada ni gastes plata sin su OK.
+- Los reclamos de derechos se registran y se prepara la respuesta. La envía él.
+- Agus usa esta PC para jugar: renders de madrugada o en pausa si hay un juego abierto.
+- Fijá la versión de cada repo y leé su instalador antes de correrlo.
+
+## Orden de trabajo
+No pases a la fase siguiente sin mostrarle el resultado.
+0. Revisá la PC (Windows 10 Pro, Ryzen 7 2700, RX 5500 XT 8 GB, 16 GB). Proponé si conviene WSL2 o Windows y por qué. Copiá el paquete y usá Git.
+1. Primer guion con Agus. Necesitás el tema y 2 o 3 textos suyos.
+2. Un video completo, a mano, sin n8n. Medí cuánto tarda cada paso acá.
+3. Pasá cada paso a un programa fijo del taller.
+4. n8n: cola, estados, avisos por Telegram, copias de seguridad.
+5. Publicación en X con xurl y reporte semanal. Probá con un video que Agus elija.
+6. Fichas nuevas y clips. Después, niveles 2 y 3.
+
+## Pendientes
+Agus define: tono del guion, tema del primer video, nombre/foto/bio de la cuenta, frecuencia, tope de gasto y de consumo de Claude.
+Falta en el sistema: prueba de voz y render en esta PC, convivencia con juegos, cola y estados, biblioteca de archivo, origen de los temas automáticos, aprendizaje con aprobación, claves aparte, plan para errores ya publicados (cómo se corrige y quién decide si se borra).
+
+## Herramientas
+Empezá con: Viprasol-Tech/claude-video-editing-skills, steveruizok/perfect-freehand, wish-motion/skills (real-music), czlonkowski/n8n-mcp, xdevplatform/xurl.
+Sumá solo si hacen falta: heygen-com/hyperframes o remotion-dev/remotion (uno, no los dos), kepano/obsidian-skills, soundza/soundkit, sergree/matchering, k4yt3x/video2x, m-bain/whisperX, edenfunf/reelmimic, NiazMorshed2007/reanimate, JensHeitmann/youtube-to-agent, mattpocock/skills, garrytan/gstack, backnotprop/pstack, apify/apify-mcp-server.
+Segundo cerebro: patrón LLM Wiki de Karpathy, gist.github.com/karpathy/442a6bf555914893e9891c11519de94f
