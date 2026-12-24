@@ -1,0 +1,12 @@
+# dibujo y video
+numpy
+scipy
+opencv-python-headless
+pillow
+# audio, voz y subtitulos
+soundfile
+praat-parselmouth
+faster-whisper
+# musica (real-music)
+librosa
+pyloudnorm

@@ -1,0 +1,24 @@
+# Herramientas instaladas (24/12/2026)
+Todo vive en D:, dentro del proyecto. Para usarlas: `. .\taller\entorno.ps1`
+
+| Herramienta | Versión | Para qué | Probada acá |
+|---|---|---|---|
+| audio.cpp (Vulkan) | 0.9.9 | Voz B en la placa | Sí |
+| FFmpeg | 9.1 | Render y mezcla | Sí |
+| Python | 3.12.16 | Programas del taller | Sí |
+| Librerías de Python | `requirements.txt`, con huellas | Dibujo, tono, subtítulos, música | Tono y subtítulos, sí |
+| uv | 0.14.0 | Instalar Python y librerías | Sí |
+| Node | 26.15.1 | n8n-mcp y perfect-freehand | Sí |
+| perfect-freehand | 1.2.3 | Trazo a mano | Carga y calcula un trazo; falta dibujar |
+| n8n-mcp | 2.109.0 | Armar flujos de n8n | Responde; falta conectarlo a n8n |
+| xurl | 1.3.4 | Publicar en X | Abre; sin cuenta ni claves |
+| real-music | cb36ccb | Música con instrumentos CC0 | Falta |
+| WSL2 | - | Motor de Docker | Activado; falta terminar y reiniciar |
+| Docker Desktop | 4.103.0 | n8n | Bajado, firma válida; falta instalar |
+
+## No instalado, a propósito
+- **claude-video-editing-skills (0a0e8a4):** su instalador agrega 95 habilidades y reemplaza las que tengan el mismo nombre. Muchos estilos chocan con la ficha 1. Queda en `herramientas/repos/` como consulta.
+- **Lista "sumá solo si hacen falta":** nada por ahora.
+
+## Voz medida con `voz/pit.py`
+Semillas 31, 32 y 33: todas las frases terminan bajando, entre 1,5 y 5,7 semitonos. El reconocimiento de voz entendió el texto completo en las tres.

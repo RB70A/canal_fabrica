@@ -1,0 +1,6 @@
+{
+  "name": "taller-canal",
+  "private": true,
+  "description": "Herramientas de Node del canal",
+  "dependencies": { "n8n-mcp": "2.109.0", "perfect-freehand": "1.2.3" }
+}
