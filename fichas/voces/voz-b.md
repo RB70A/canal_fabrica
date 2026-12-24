@@ -6,3 +6,8 @@
 
 Texto que dice la referencia:
 > En mil novecientos cuarenta y seis, la Argentina era acreedora del mundo. Y unos años después... buena parte de ese capital ya no estaba. No hubo una invasión. Tampoco una catástrofe. Hubo decisiones.
+
+## Aprobada en esta PC (24/12/2026)
+Agus aprobó la voz generada con la placa AMD: audio.cpp 0.9.9, Vulkan, modelo q8.
+- Configuración: `taller/voz-prueba.yaml`. Muestras: `pruebas/voz-placa/`.
+- No eligió una semilla en particular (probadas: 31, 32 y 33).
