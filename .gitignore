@@ -28,3 +28,8 @@ __pycache__/
 
 # Habilidad de música: sin muestras
 .claude/skills/*/samples/
+
+# Bóveda: archivos propios de cada equipo
+guiones/.stfolder/
+guiones/.obsidian/workspace*.json
+guiones/.trash/

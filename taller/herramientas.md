@@ -16,6 +16,7 @@ Todo vive en D:, dentro del proyecto. Para usarlas: `. .\taller\entorno.ps1`
 | WSL2 | 3.0.5 | Motor de Docker | Sí; tope de 4 GB y 4 hilos en `C:\Users\Usuario\.wslconfig` |
 | Docker Desktop | 4.103.0 | n8n | Sí: motor 29.10.2, datos en `herramientas/docker/datos` |
 | n8n | 3.7.6 | Manejar el proceso | Sí: abre, conserva los datos y está cerrado a esta PC; cuenta creada |
+| Syncthing | 2.2.0 | Traer la bóveda del celular y la laptop | Sí, con un equipo simulado: ida, vuelta y borrado con copia; falta con equipos reales |
 
 ## No instalado, a propósito
 - **claude-video-editing-skills (0a0e8a4):** su instalador agrega 95 habilidades y reemplaza las que tengan el mismo nombre. Muchos estilos chocan con la ficha 1. Queda en `herramientas/repos/` como consulta.
@@ -23,3 +24,9 @@ Todo vive en D:, dentro del proyecto. Para usarlas: `. .\taller\entorno.ps1`
 
 ## Voz medida con `voz/pit.py`
 Semillas 31, 32 y 33: todas las frases terminan bajando, entre 1,5 y 5,7 semitonos. El reconocimiento de voz entendió el texto completo en las tres.
+
+## Syncthing (bóveda del canal)
+- Carpeta compartida: `guiones/`, con el identificador `canal`. Datos y clave en `herramientas/syncthing-datos/`, fuera de Git.
+- Configuración: `taller/syncthing_config.py`. Sin nube, sin intermediarios y sin abrir puertos del router. Hoy escucha solo en esta PC; `--red` lo abre a la red de casa.
+- Lo que se borra o cambia desde otro equipo queda guardado 90 días en `herramientas/syncthing-datos/versiones/`.
+- Falta: permiso del firewall para la red local, arranque con Windows, y emparejar celular y laptop.
