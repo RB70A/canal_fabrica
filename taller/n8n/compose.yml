@@ -1,5 +1,5 @@
 # n8n del canal. Solo se abre desde esta PC: http://localhost:5678
-# Sin probar todavía: falta Docker.
+# Probado el 24/12/2026 en esta PC.
 name: canal
 services:
   n8n:

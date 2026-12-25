@@ -65,7 +65,7 @@ Prueba 3, 21 s en 1080p. Calidad en VMAF, de 0 a 100, contra el video ya comprim
 | Placa (h264_amf, 20 Mbps) | 4,7 s | 52,0 MB | 90,0 |
 
 ## Sin probar todavía
-Tiempo de dibujo de los cuadros, convivencia con juegos, y Docker con n8n.
+Tiempo de dibujo de los cuadros y convivencia con juegos. (Docker y n8n ya se probaron: ver `n8n/LEEME.md`.)
 
 ## Ojo con el prototipo
 - `prueba3/` no corre tal cual: faltan las filmaciones, el mapa, la tipografía y las rutas son de otra máquina.

@@ -1,8 +1,8 @@
-# Docker y n8n: qué falta para arrancar
+# Docker y n8n: cómo se instaló
 
 1. **BIOS (Agus):** reiniciar, apretar Supr, y entrar a M.I.T. > Advanced Frequency Settings > Advanced CPU Core Settings > SVM Mode > Enabled. Guardar con F10. El nombre del menú puede variar un poco según la versión.
 2. **WSL2:** `wsl --install --no-distribution`, con administrador y reinicio.
-3. **Docker Desktop:** instalador oficial de docker.com, 620 MB. Datos en D:.
+3. **Docker Desktop:** `taller/instalar-docker.ps1` (sin administrador, datos en D:).
 4. **n8n:** `docker compose -f taller/n8n/compose.yml up -d`
 
 ## Decisiones
@@ -16,3 +16,8 @@ Fuentes: https://docs.n8n.io/deploy/host-n8n/install-options/install-with-docker
 ## Estado
 - 24/12/2026: Agus va a prender SVM Mode en la BIOS. Al volver: comprobar la virtualización, activar WSL2 y seguir con Docker.
 - 24/12/2026: virtualización prendida y funciones de WSL2 activadas; falta reiniciar. Instalador de Docker 4.103.0 en `herramientas/docker/`, firma válida. Agus aceptó los términos de Docker por chat. Al volver: terminar WSL2, instalar Docker con datos en D: y arrancar n8n.
+- 24/12/2026: **instalado y probado.** WSL2 3.0.5, Docker 4.103.0 y n8n 3.7.6. n8n conserva su clave al borrar y recrear el contenedor; desde la IP de la red local no responde.
+- La memoria que Windows le ve ocupada a WSL2 llegó a 4 GB, el tope puesto en `.wslconfig`, aunque n8n usa unos 500 MB. Antes de jugar conviene cerrar Docker (ballena > Quit Docker Desktop).
+- No aparece en el arranque automático de Windows: hay que abrir Docker Desktop, y n8n arranca con él (falta comprobarlo tras un reinicio).
+- La primera vez n8n prepara su base: no reiniciarlo hasta que `/healthz/readiness` dé 200.
+- Falta: que Agus cree la cuenta de dueño en http://localhost:5678.

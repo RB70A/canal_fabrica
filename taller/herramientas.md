@@ -13,8 +13,9 @@ Todo vive en D:, dentro del proyecto. Para usarlas: `. .\taller\entorno.ps1`
 | n8n-mcp | 2.109.0 | Armar flujos de n8n | Responde; falta conectarlo a n8n |
 | xurl | 1.3.4 | Publicar en X | Abre; sin cuenta ni claves |
 | real-music | cb36ccb | Música con instrumentos CC0 | Sí: 36 s de música en 12 s |
-| WSL2 | - | Motor de Docker | Activado; falta terminar y reiniciar |
-| Docker Desktop | 4.103.0 | n8n | Bajado, firma válida; falta instalar |
+| WSL2 | 3.0.5 | Motor de Docker | Sí; tope de 4 GB y 4 hilos en `C:\Users\Usuario\.wslconfig` |
+| Docker Desktop | 4.103.0 | n8n | Sí: motor 29.10.2, datos en `herramientas/docker/datos` |
+| n8n | 3.7.6 | Manejar el proceso | Sí: abre, conserva los datos y está cerrado a esta PC; falta la cuenta de Agus |
 
 ## No instalado, a propósito
 - **claude-video-editing-skills (0a0e8a4):** su instalador agrega 95 habilidades y reemplaza las que tengan el mismo nombre. Muchos estilos chocan con la ficha 1. Queda en `herramientas/repos/` como consulta.
