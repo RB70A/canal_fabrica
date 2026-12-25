@@ -16,7 +16,7 @@ Todo vive en D:, dentro del proyecto. Para usarlas: `. .\taller\entorno.ps1`
 | WSL2 | 3.0.5 | Motor de Docker | Sí; tope de 4 GB y 4 hilos en `C:\Users\Usuario\.wslconfig` |
 | Docker Desktop | 4.103.0 | n8n | Sí: motor 29.10.2, datos en `herramientas/docker/datos` |
 | n8n | 3.7.6 | Manejar el proceso | Sí: abre, conserva los datos y está cerrado a esta PC; cuenta creada |
-| Syncthing | 2.2.0 | Traer la bóveda del celular y la laptop | Sí, con un equipo simulado: ida, vuelta y borrado con copia; falta con equipos reales |
+| Syncthing | 2.2.0 | Traer la bóveda del celular y la laptop | Sí, con el celular de Agus: por Wi-Fi y por datos móviles; falta la laptop |
 
 ## No instalado, a propósito
 - **claude-video-editing-skills (0a0e8a4):** su instalador agrega 95 habilidades y reemplaza las que tengan el mismo nombre. Muchos estilos chocan con la ficha 1. Queda en `herramientas/repos/` como consulta.
@@ -30,4 +30,5 @@ Semillas 31, 32 y 33: todas las frases terminan bajando, entre 1,5 y 5,7 semiton
 - Configuración: `taller/syncthing_config.py --afuera`. Funciona en casa y afuera, usando los servidores públicos de Syncthing para encontrarse (OK de Agus, 24/12/2026). Las notas viajan cifradas. No abre puertos en el router.
 - Firewall y arranque con Windows: `taller/syncthing-permisos.ps1`, aplicado. Solo entra lo que viene de la red local.
 - Lo que se borra o cambia desde otro equipo queda guardado 90 días en `herramientas/syncthing-datos/versiones/`.
-- Falta: emparejar celular y laptop, y probar desde afuera con datos móviles.
+- Celular emparejado y probado el 24/12/2026. En Syncthing-Fork hay que activar "Ejecutar con datos móviles" y reiniciar la app para que tome el cambio.
+- Falta: emparejar la laptop.
