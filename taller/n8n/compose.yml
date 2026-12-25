@@ -14,7 +14,7 @@ services:
       N8N_DIAGNOSTICS_ENABLED: "false"
       N8N_COMMUNITY_PACKAGES_ENABLED: "true"    # nodos de la comunidad
       N8N_VERIFIED_PACKAGES_ENABLED: "true"     # los revisados por n8n
-      N8N_UNVERIFIED_PACKAGES_ENABLED: "false"  # sin revisar: solo con OK de Agus
+      N8N_UNVERIFIED_PACKAGES_ENABLED: "true"   # sin revisar por n8n: OK de Agus, 24/12/2026
     volumes:
       - n8n_data:/home/node/.n8n
     mem_limit: 1g
