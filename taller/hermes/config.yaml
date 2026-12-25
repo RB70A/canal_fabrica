@@ -1,0 +1,10 @@
+# El modelo corre en Windows, en la placa: taller/hermes/modelo.ps1
+model:
+  provider: custom
+  default: qwen3.5-4b-abliterated
+  base_url: http://host.docker.internal:8081/v1
+  api_key: "none"
+  context_length: 64000
+agent:
+  # Fuera todo lo que pueda ejecutar, navegar o publicar. Se reabre una cosa por vez, con OK de Agus.
+  disabled_toolsets: [terminal, code_execution, browser, web, computer_use, messaging, cronjob, delegation]

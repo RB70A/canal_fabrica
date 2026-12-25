@@ -1,0 +1,19 @@
+# Hermes 1.1.1, apagado salvo cuando se lo llama. Sin puertos, sin carpetas de la PC y sin claves de X.
+# Red propia: no comparte red con n8n.
+name: canal-hermes
+services:
+  hermes:
+    image: nousresearch/hermes-agent@sha256:ddd4943cdf27b97202d3d045490bc4413cddfffd7d91ba7b04f06964b977ec6f
+    restart: "no"
+    volumes:
+      - hermes_data:/opt/data
+      - ./config.yaml:/config-canal.yaml:ro
+    environment:
+      TZ: America/Argentina/Buenos_Aires
+    mem_limit: 2g
+    cpus: 2
+    security_opt:
+      - no-new-privileges:true
+volumes:
+  hermes_data:
+    name: canal_hermes_data
