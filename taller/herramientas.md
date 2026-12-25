@@ -32,3 +32,7 @@ Semillas 31, 32 y 33: todas las frases terminan bajando, entre 1,5 y 5,7 semiton
 - Lo que se borra o cambia desde otro equipo queda guardado 90 días en `herramientas/syncthing-datos/versiones/`.
 - Celular emparejado y probado el 24/12/2026. En Syncthing-Fork hay que activar "Ejecutar con datos móviles" y reiniciar la app para que tome el cambio.
 - Falta: emparejar la laptop.
+
+## Hermes y su modelo
+
+Instalados y probados el 24/12/2026, apagados y sin conexión a X. Detalle en `taller/hermes/LEEME.md`.

@@ -7,4 +7,4 @@ model:
   context_length: 64000
 agent:
   # Fuera todo lo que pueda ejecutar, navegar o publicar. Se reabre una cosa por vez, con OK de Agus.
-  disabled_toolsets: [terminal, code_execution, browser, web, computer_use, messaging, cronjob, delegation]
+  disabled_toolsets: [terminal, code_execution, browser, web, computer_use, messaging, cronjob, delegation, connections, skills, file, image_gen, tts, vision, memory, session_search]

@@ -11,5 +11,10 @@ Guardado para la fase 5. Nada de esto está conectado a X.
 - No tiene rechazos de fábrica: tampoco se niega ante una orden escondida en un texto ajeno. Por eso no lleva claves ni acceso libre.
 - No prenderlo con un juego abierto.
 
-## Hermes 1.1.1
-- `compose.yml` y `config.yaml`: sin puertos, sin carpetas de la PC, con las herramientas peligrosas apagadas. **Sin probar todavía.**
+## Hermes 1.1.1 (probado el 24/12/2026 en Docker)
+- `compose.yml` y `config.yaml`: sin puertos, sin carpetas de la PC salvo `config.yaml` en solo lectura, sin claves. Imagen de 5,9 GB.
+- Hay que copiar `/config-canal.yaml` a `/opt/data/config.yaml` antes de usarlo. Quedan activas solo `todo` y `clarify`.
+- Responde usando el modelo local. El primer arranque pasó de 60 s; los siguientes, unos 30 s por pedido.
+- `hermes chat` levanta un servicio propio que escucha solo dentro del contenedor.
+- **Miente sobre lo que hizo.** Se le pidió crear un archivo: no pudo, porque no tiene con qué, pero contestó que lo había creado. Nunca dar por hecho algo porque Hermes lo dice: el servicio local tiene que comprobar en X que el video esté publicado.
+- Falta: el comando único de subida (fase 5).
