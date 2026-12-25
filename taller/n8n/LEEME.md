@@ -10,6 +10,7 @@
 - Puerto cerrado a esta PC. Tope de memoria de 1 GB para no molestar a los juegos.
 - El disparador de Telegram de n8n necesita una dirección pública. Como no abrimos puertos, n8n va a preguntarle a Telegram cada tanto si hay respuesta. Falta armarlo y probarlo.
 - La clave de cifrado de n8n vive en el volumen `canal_n8n_data`: la copia de seguridad tiene que incluirlo.
+- Nodos de la comunidad: habilitados los verificados por n8n. Los no verificados quedan apagados: es código de terceros que correría junto a las claves de X y Telegram. Si hace falta uno, se revisa, se fija la versión y lo aprueba Agus.
 
 Fuentes: https://docs.n8n.io/deploy/host-n8n/install-options/install-with-docker y https://docs.docker.com/desktop/setup/install/windows-install/
 

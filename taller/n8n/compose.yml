@@ -12,6 +12,9 @@ services:
       GENERIC_TIMEZONE: America/Argentina/Buenos_Aires
       N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS: "true"
       N8N_DIAGNOSTICS_ENABLED: "false"
+      N8N_COMMUNITY_PACKAGES_ENABLED: "true"    # nodos de la comunidad
+      N8N_VERIFIED_PACKAGES_ENABLED: "true"     # los revisados por n8n
+      N8N_UNVERIFIED_PACKAGES_ENABLED: "false"  # sin revisar: solo con OK de Agus
     volumes:
       - n8n_data:/home/node/.n8n
     mem_limit: 1g
