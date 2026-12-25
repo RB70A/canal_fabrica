@@ -1,0 +1,3 @@
+El peronismo te robo todo y nunca te diste cuenta.
+Los juguetes que nunca pudiste tener, cuantos videos de hijos regalándole a sus padres el juguete de mazinger o lo que sea de su epoca que eran importados y no podían tenerlos? Cuantos años pasamos de ver cosas que despues no podiamos tener por culpa del peronismo?
+Buscar evidencia de las cosas que el peronismo no dejo que los chicos tengan por querer cuidar una industria nacional que era en realidad un acomodo de amigos del poder y empresarios prebendarios y no dejar que la gente tenga lo que quería o siempre solo tener.
