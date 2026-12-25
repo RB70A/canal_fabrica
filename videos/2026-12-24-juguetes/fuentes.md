@@ -34,3 +34,7 @@ Agus aprobó ampliar el foco: no un partido, sino quién decide qué se puede co
 - Si los juguetes estaban en las listas de 1984 y en los anexos de 2015 (los anexos no se leen en la página).
 - Leer el fallo "El Brujo" original y el Decreto 4070/84.
 - Apertura de los noventa: buscar los datos del CEP en su informe original.
+
+# Foco final: 2005-2015 (decisión de Agus, 24/12/2026)
+
+Borrador en `guiones/guiones/Juguetes 2005-2015.md`, con sus fuentes. El enfoque sobre toda la política queda descartado para este video.
