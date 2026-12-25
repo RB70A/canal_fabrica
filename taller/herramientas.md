@@ -27,6 +27,7 @@ Semillas 31, 32 y 33: todas las frases terminan bajando, entre 1,5 y 5,7 semiton
 
 ## Syncthing (bóveda del canal)
 - Carpeta compartida: `guiones/`, con el identificador `canal`. Datos y clave en `herramientas/syncthing-datos/`, fuera de Git.
-- Configuración: `taller/syncthing_config.py`. Sin nube, sin intermediarios y sin abrir puertos del router. Hoy escucha solo en esta PC; `--red` lo abre a la red de casa.
+- Configuración: `taller/syncthing_config.py --afuera`. Funciona en casa y afuera, usando los servidores públicos de Syncthing para encontrarse (OK de Agus, 24/12/2026). Las notas viajan cifradas. No abre puertos en el router.
+- Firewall y arranque con Windows: `taller/syncthing-permisos.ps1`, aplicado. Solo entra lo que viene de la red local.
 - Lo que se borra o cambia desde otro equipo queda guardado 90 días en `herramientas/syncthing-datos/versiones/`.
-- Falta: permiso del firewall para la red local, arranque con Windows, y emparejar celular y laptop.
+- Falta: emparejar celular y laptop, y probar desde afuera con datos móviles.

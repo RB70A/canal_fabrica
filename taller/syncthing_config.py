@@ -1,6 +1,8 @@
-"""Configura Syncthing de esta PC: solo red local, sin nube, sin intermediarios.
-Uso: python syncthing_config.py [--red]   (--red: acepta conexiones de la red de casa)
-Sin --red solo escucha en esta PC. Lee la clave de la API del config.xml local, no la muestra."""
+"""Configura Syncthing de esta PC. Nunca abre puertos en el router (natEnabled apagado).
+Uso: python syncthing_config.py [--red] [--afuera]
+--red: acepta conexiones de la red de casa. --afuera: ademas, encuentra equipos por internet con los
+servidores publicos de Syncthing (ven IP e identificador; las notas viajan cifradas). OK de Agus, 24/12/2026.
+Sin opciones solo escucha en esta PC. Lee la clave de la API del config.xml local, no la muestra."""
 import json, sys, urllib.request, xml.etree.ElementTree as ET
 from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
@@ -16,10 +18,14 @@ def api(metodo, ruta, cuerpo=None):
     return json.loads(t) if t.strip() else None
 
 if __name__ == "__main__":
-    red = "--red" in sys.argv
+    afuera = "--afuera" in sys.argv
+    red = afuera or "--red" in sys.argv
+    escucha = ["tcp://0.0.0.0:22000"] if red else ["tcp://127.0.0.1:22000"]
+    if afuera:
+        escucha.append("dynamic+https://relays.syncthing.net/endpoint")
     api("PATCH", "/rest/config/options", {
-        "listenAddresses": ["tcp://0.0.0.0:22000"] if red else ["tcp://127.0.0.1:22000"],
-        "globalAnnounceEnabled": False, "relaysEnabled": False, "natEnabled": False,
+        "listenAddresses": escucha,
+        "globalAnnounceEnabled": afuera, "relaysEnabled": afuera, "natEnabled": False,
         "localAnnounceEnabled": red, "urAccepted": -1, "crashReportingEnabled": False,
         "autoUpgradeIntervalH": 0, "startBrowser": False})
     yo = api("GET", "/rest/system/status")["myID"]
