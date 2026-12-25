@@ -18,3 +18,19 @@ Idea de Agus: `guiones/ideas/Idea para guión 2.md`. Primera búsqueda, 24/12/20
 - "Acomodo de amigos del poder" en juguetes: no se encontró evidencia.
 - Coimas por permisos SIRA (2022-2023): hay una investigación judicial, sin condena que hayamos visto, y no es sobre juguetes. Fuente: Chequeado, 12/5/2026, https://chequeado.com/el-explicador/que-es-el-sira-el-sistema-de-importaciones-de-la-gestion-de-alberto-fernandez-que-esta-siendo-investigado-por-la-justicia/
 - Falta: política de importación de juguetes entre 1946 y 1976, y comparación de precios con otros países.
+
+# Segunda búsqueda: enfoque sobre la política en general (24/12/2026)
+
+Agus aprobó ampliar el foco: no un partido, sino quién decide qué se puede comprar.
+
+## Se puede decir
+- Desde los años cuarenta hasta 1976 hubo fuerte proteccionismo, con máximo entre fines de los cuarenta y principios de los cincuenta. En 1976 la dictadura bajó aranceles y sacó restricciones; en julio de 1982, la misma dictadura las repuso (Resolución 33/82). Fuente: Aníbal Viguera, tesis de 1997 (años 1987-1996), capítulo sobre la economía cerrada, pág. 49 y anteriores, https://www.memoria.fahce.unlp.edu.ar/libros/pm.6069/pm.6069.pdf
+- Alfonsín continuó esa política. El Decreto 4070 de 1984 listó unas 3.800 posiciones de importación prohibida, sobre todo consumo suntuario e insumos de producción local, y 1.404 con consulta previa. En la consulta participaban las cámaras del sector y, en la práctica, se negaba el permiso si había producción nacional equivalente. En 1985 la lista prohibida pasó a la de consulta previa. Misma fuente, pág. 49 y nota 78.
+- 17/8/2007, gobierno de Kirchner: el ministro Peirano anunció ante empresarios industriales licencias no automáticas para varios sectores, entre ellos juguetes. Fuente: Enrique Barreira, nota al fallo "El Brujo", nota 536, http://www.iaea.org.ar/global/img/2013/12/E-Barreira-Las-Licencias-Previas-de-Importaci%C3%B3n.pdf
+- "El Brujo": un importador pidió por amparo la inconstitucionalidad de la Resolución 485/2005 (juguetes). Ganó en la Cámara el 26/11/2009 y perdió en la Corte el 4/9/2012. Misma fuente. Barreira es crítico del fallo.
+- 22/12/2015, gobierno de Macri: la Resolución 5/2015 mantuvo licencias no automáticas para una lista de productos. Fuente: https://www.argentina.gob.ar/normativa/nacional/norma-257251/actualizacion
+
+## Falta confirmar antes del guion
+- Si los juguetes estaban en las listas de 1984 y en los anexos de 2015 (los anexos no se leen en la página).
+- Leer el fallo "El Brujo" original y el Decreto 4070/84.
+- Apertura de los noventa: buscar los datos del CEP en su informe original.
