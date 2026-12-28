@@ -1,0 +1,260 @@
+{
+ "video": "2026-12-28-el-sable-que-lavalle-le-mostro-a-bolivar",
+ "estado": "verificado",
+ "idea": "ideas/Idea de guión.md",
+ "aclaracion": "",
+ "guion": "guiones/guiones/El sable que Lavalle le mostró a Bolívar.md",
+ "autor": "sistema",
+ "control_escritura": {
+  "guion": {
+   "resultado": "pasa",
+   "huella": "fa60e8d53f8fff5b"
+  }
+ },
+ "verificacion": {
+  "huella": "2512bccd3bfe2c81",
+  "fecha": "2026-12-28",
+  "afirmaciones": [
+   {
+    "frase": "¿Qué le contestarías a Simón Bolívar si te dijera en la cara que está acostumbrado a fusilar generales? Cuentan que Juan Lavalle, un oficial argentino con fama de temerario, le respondió que esos generales no tenían una espada como la suya. Así lo relata el historiador Adolfo Saldías [1].",
+    "fuentes": [
+     1
+    ],
+    "estado": "confirmada",
+    "motivo": "La página reproduce a Saldías con el diálogo (\"Estoy habituado a fusilar generales insubordinados\" y \"Esos generales no tenía espada como ésta\") y pinta a Lavalle como bravo e impetuoso, aunque no usa la palabra \"temerario\"."
+   },
+   {
+    "frase": "La escena es tremenda, y por eso conviene mirarla de cerca.",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es una valoración del guionista."
+   },
+   {
+    "frase": "En una versión pasa en una reunión de Estado Mayor, frente a un mapa, y Lavalle interrumpe a Bolívar para discutirle [2].",
+    "fuentes": [
+     2
+    ],
+    "estado": "confirmada",
+    "motivo": "La Nueva sitúa la escena en una reunión de Estado Mayor, frente a un mapa, con Lavalle contradiciendo a Bolívar."
+   },
+   {
+    "frase": "En otra es apenas \"una tarde\", y los amenazados son oficiales insolentes [3].",
+    "fuentes": [
+     3
+    ],
+    "estado": "confirmada",
+    "motivo": "La Prensa (contenido patrocinado) empieza con \"Una tarde\" y pone en boca de Bolívar \"He hecho fusilar a muchos oficiales insolentes y presuntuosos como usted\"."
+   },
+   {
+    "frase": "Un libro sobre Buenos Aires la introduce con una palabra muy honesta, \"refieren\", o sea, dicen que pasó [4].",
+    "fuentes": [
+     4
+    ],
+    "estado": "confirmada",
+    "motivo": "El capítulo de \"Buenos Aires en el centenario\" dice \"refieren que Lavalle, Mayor entonces, osó replicarle\"."
+   },
+   {
+    "frase": "El cruce pudo haber existido, pero las palabras exactas nos llegaron de segunda mano.",
+    "fuentes": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "estado": "confirmada",
+    "motivo": "Las fuentes citadas son relatos posteriores que difieren en las palabras, y una lo introduce con \"refieren\"."
+   },
+   {
+    "frase": "Lo que sí está documentado es de dónde venía esa fama. En abril de 1822, cerca de Riobamba, en el actual Ecuador, Lavalle iba adelante con 96 granaderos a caballo y se topó de golpe con la caballería realista. Cargó, la hizo retroceder, y cuando volvieron unos 400 jinetes cargó otra vez. Lo cuenta él mismo en su parte a San Martín [5].",
+    "fuentes": [
+     5
+    ],
+    "estado": "confirmada",
+    "motivo": "El parte del 25/04/1822 a San Martín da 96 granaderos, un encuentro repentino, dos cargas y 400 enemigos, cifra que aparece también en la segunda carga."
+   },
+   {
+    "frase": "En Riobamba el que conducía la campaña era Sucre, y fue Sucre quien lo mandó a perseguir a los realistas [6].",
+    "fuentes": [
+     6
+    ],
+    "estado": "confirmada",
+    "motivo": "Arre caballo! dice que Sucre dirigía la campaña y ordenó que Lavalle \"persiguiese a las tropas realistas del coronel Carlos Tolrá\"."
+   },
+   {
+    "frase": "Bolívar andaba más al norte, peleando su propia guerra en la zona de Pasto [7].",
+    "fuentes": [
+     7
+    ],
+    "estado": "confirmada",
+    "motivo": "La página ubica a Bolívar en abril de 1822 en la campaña de Pasto, con Bomboná el día 7 y el cruce del Mayo el 20."
+   },
+   {
+    "frase": "Y cuando Sucre creyó que los granaderos estaban perdidos, la frase que se le atribuye es que Lavalle había querido perderse, y que se perdiera solo [8].",
+    "fuentes": [
+     8
+    ],
+    "estado": "confirmada",
+    "motivo": "Infobae le atribuye \"El comandante Lavalle ha querido perderse, que se pierda solo\" al creer aniquilados a los granaderos."
+   },
+   {
+    "frase": "Sobrevivió, y el gobierno del Perú los premió con un escudo al heroico valor [8].",
+    "fuentes": [
+     8
+    ],
+    "estado": "confirmada",
+    "motivo": "Infobae cita el decreto del gobierno peruano del 7/06/1822 con el escudo \"El Perú al heroico valor en Río Bamba\"."
+   },
+   {
+    "frase": "Después vino Moquegua, en el sur del Perú, donde Lavalle, con 300 granaderos, contuvo a un ejército muy superior para cubrir la retirada [9].",
+    "fuentes": [
+     9
+    ],
+    "estado": "confirmada",
+    "motivo": "La biografía dice que en la retirada de Moquegua, con 300 granaderos, \"contuvo a un ejército varias veces superior\"."
+   },
+   {
+    "frase": "Eso fue en enero de 1823, a las órdenes del general Alvarado [10].",
+    "fuentes": [
+     10
+    ],
+    "estado": "confirmada",
+    "motivo": "La página fecha la batalla el 21/01/1823 con Rudecindo Alvarado al mando patriota, aunque no menciona a Lavalle."
+   },
+   {
+    "frase": "Bolívar recién desembarcó en el Perú en septiembre de ese año, y ahí el Congreso le dio el mando militar supremo [11].",
+    "fuentes": [
+     11
+    ],
+    "estado": "confirmada",
+    "motivo": "Arre caballo! da la llegada al Callao el 1/09/1823 y la \"suprema autoridad militar\" el 10/09."
+   },
+   {
+    "frase": "En los dos episodios que lo hicieron famoso, el que daba las órdenes en el terreno era otro.",
+    "fuentes": [
+     6,
+     10
+    ],
+    "estado": "confirmada",
+    "motivo": "Repite lo ya confirmado: en Riobamba la orden fue de Sucre y en Moquegua el mando era de Alvarado."
+   },
+   {
+    "frase": "¿Se llevaban mal? Parece que sí. Las biografías hablan de serias desavenencias [12],",
+    "fuentes": [
+     12
+    ],
+    "estado": "confirmada",
+    "motivo": "Wikipedia dice \"serias desavenencias con Simón Bolívar\", y Biografías y Vidas, consultada en una búsqueda, también habla de discrepancias."
+   },
+   {
+    "frase": "y a fines de 1823 Lavalle dejó el ejército de Bolívar y volvió a la Argentina [13].",
+    "fuentes": [
+     13
+    ],
+    "estado": "confirmada",
+    "motivo": "La Nación dice que a fines de 1823 se separó del ejército de Bolívar y volvió a la Argentina."
+   },
+   {
+    "frase": "A mí la anécdota me interesa por otra cosa. Un jefe que amenaza con fusilar al que lo contradice está diciendo que su voluntad alcanza, que no hace falta un tribunal. Y uno se pone enseguida del lado del que le planta cara. El problema es lo que hizo ese mismo hombre cuando le tocó mandar a él.",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es una reflexión en primera persona que se presenta como interpretación."
+   },
+   {
+    "frase": "Porque así llegamos a diciembre de 1828. Lavalle, ya general, tiene prisionero a Manuel Dorrego, el gobernador de Buenos Aires que él mismo había derrocado, y lo hace fusilar en Navarro sin proceso ni juicio previo. Al gobierno le informa que Dorrego fue fusilado \"por mi orden\" [1].",
+    "fuentes": [
+     1
+    ],
+    "estado": "confirmada",
+    "motivo": "La página da la revolución del 1/12/1828, el fusilamiento en Navarro el 13/12 \"sin proceso ni juicio previo\" y el parte con \"por mi orden\"."
+   },
+   {
+    "frase": "Tampoco su final fue el que uno le imaginaría a un hombre así, con el sable en la mano y en plena carga.",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es una valoración sobre lo que uno imaginaría."
+   },
+   {
+    "frase": "En 1841 venía derrotado por las tropas de Oribe en Famaillá, marchando hacia el norte con menos de 200 seguidores, y paró en una casa de Jujuy con una escolta chica [14].",
+    "fuentes": [
+     14
+    ],
+    "estado": "confirmada",
+    "motivo": "Perfil habla de la derrota en Famaillá, 168 seguidores y una casa en Jujuy con diez hombres de escolta."
+   },
+   {
+    "frase": "Al amanecer del 9 de octubre llegó una partida federal, hubo disparos, y Lavalle murió de un balazo en el cuello [14].",
+    "fuentes": [
+     14
+    ],
+    "estado": "confirmada",
+    "motivo": "Perfil fecha el hecho al amanecer del 9/10/1841 y dice que murió por una bala en el cuello."
+   },
+   {
+    "frase": "La versión más conocida dice que la bala atravesó la cerradura de la puerta [15].",
+    "fuentes": [
+     15,
+     16
+    ],
+    "estado": "confirmada",
+    "motivo": "La fuente 15 dice que una bala atravesó la cerradura y la 16 la trata como la versión oficial."
+   },
+   {
+    "frase": "También se habló de suicidio, de sus propios hombres y de Damasita Boedo, la joven que lo acompañaba [16].",
+    "fuentes": [
+     16
+    ],
+    "estado": "confirmada",
+    "motivo": "Pigna enumera las tres hipótesis: suicidio, sus propios hombres y Damasita Boedo."
+   },
+   {
+    "frase": "Son hipótesis, y ninguna quedó probada.",
+    "fuentes": [
+     16
+    ],
+    "estado": "confirmada",
+    "motivo": "La página dice que esas hipótesis son difíciles de confirmar."
+   },
+   {
+    "frase": "De Bolívar, en esa casa, no había ni rastro: hacía casi 18 años que Lavalle se había ido de su ejército.",
+    "fuentes": [
+     13,
+     14
+    ],
+    "estado": "confirmada",
+    "motivo": "De fines de 1823 a octubre de 1841 pasan casi 18 años, según las fechas ya confirmadas."
+   },
+   {
+    "frase": "Sus hombres se llevaron el cuerpo hacia Bolivia, para que el enemigo no lo profanara [14].",
+    "fuentes": [
+     14
+    ],
+    "estado": "confirmada",
+    "motivo": "Perfil dice que la escolta se llevó el cadáver para que no fuera profanado y ponerlo a salvo en Bolivia."
+   },
+   {
+    "frase": "Nos encanta el Lavalle que le muestra el sable al poderoso, y se entiende.",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es una valoración que se nota como tal."
+   },
+   {
+    "frase": "Pero pensá en Dorrego, prisionero en Navarro, sin una espada para mostrar y sin un juez a quien reclamarle.",
+    "fuentes": [
+     1
+    ],
+    "estado": "confirmada",
+    "motivo": "Es un recordatorio de lo ya confirmado: Dorrego fue fusilado en Navarro sin proceso ni juicio previo."
+   },
+   {
+    "frase": "¿De qué te sirve el coraje de un hombre frente al poder, si cuando el poder lo tiene él no hay ninguna ley que lo frene?",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es una pregunta valorativa dirigida al que mira."
+   }
+  ]
+ },
+ "notas_agus": [
+  ""
+ ],
+ "espera": "Agus, 28/12/2026: es para otro tipo de video, con otra guía de estética. Se retoma más adelante."
+}

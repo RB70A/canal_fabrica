@@ -38,3 +38,25 @@ Agus aprobó ampliar el foco: no un partido, sino quién decide qué se puede co
 # Foco final: 2005-2015 (decisión de Agus, 24/12/2026)
 
 Borrador en `guiones/guiones/Juguetes 2005-2015.md`, con sus fuentes. El enfoque sobre toda la política queda descartado para este video.
+
+# Verificación del borrador 3 (25/12/2026)
+
+- Releídas las fuentes 1, 3, 4, 5, 6 y 10. De la 2 y la 8, los pasajes citados. La 7 y la 9 (San Martín, 1984), solo por el extracto del buscador.
+- Corregido: el permiso se eliminó más de cuatro meses después del fallo de la Corte (4/9/2012 a 24/1/2013); Hasbro tampoco vendía Beyblade en Medio Oriente; faltaba decir por qué se suspendió a Mattel.
+- Nuevo: "Lyon Toys", Sala V, 19/12/2012. Demoras probadas de 407, 125, 136 y 116 días según el fallo (por sus fechas dan 413, 127, 137 y 119); el acuerdo de la OMC fija 30 o 60. El Estado no explicó la demora.
+
+# Revisión de la versión de Agus (25/12/2026)
+
+Sin respaldo suficiente; falta decidir antes de dar el guion por verificado:
+- "Los Legos, los Hot Wheels, las Barbies, los Beyblades" volvieron en 2013: la fuente 6 dice que creció la importación, sin nombrar esas marcas.
+- "Solo aquellos que permitía el Estado": en 2011 entró el mismo volumen de importados que el año anterior (fuente 3).
+- "Nadie quería perderse el negoción" [2]: la fuente 2 habla de un anuncio de 2007 ante industriales, no de 2005.
+- "Empresario prebendario o amigo del poder" [1]: es opinión; la fuente 1 solo respalda el motivo oficial.
+- "De un día para el otro no se conseguían" [9]: la fuente 9 es sobre el caballito, no sobre la falta de trompos.
+
+Archivo del tramo 1: la foto de Kirchner es de noviembre de 2007 y de otro acto (obras de agua). El puerto es el de Cork, Irlanda. Los dos figuran así en pantalla o en el índice.
+
+- "Cuando lo veías en Cartoon Network": Doblaje Wiki dice que la primera serie Beyblade en Cartoon Network Latinoamérica fue Burst, en 2017 (https://doblaje.fandom.com/es/wiki/Beyblade_Burst, leído solo en el extracto del buscador). En una tanda de Jetix de agosto de 2004 figura Beyblade en la programación. Agus decidió decir Jetix (26/12/2026).
+
+## Voz y crédito
+Narración: voz B grave, generada en esta PC con Qwen3-TTS a partir de `voz/voz_B_referencia.wav`. Origen: Agus la pidió en un chat de Claude y cree que la inventó un programa; sin confirmar (28/12/2026). El crédito de OpenSLR 61 ya no corresponde: era de la voz Argentina 5.

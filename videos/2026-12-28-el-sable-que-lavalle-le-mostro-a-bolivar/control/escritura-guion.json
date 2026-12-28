@@ -1,0 +1,46 @@
+{
+ "archivo": "El sable que Lavalle le mostró a Bolívar.md",
+ "tipo": "guion",
+ "autor": "sistema",
+ "huella": "fa60e8d53f8fff5b",
+ "vueltas": [
+  {
+   "marcas": [],
+   "preguntas": [
+    {
+     "numero": 1,
+     "falla": false,
+     "motivo": "Las frases aportan hechos, atribuciones o una reflexión concreta ligada al relato."
+    },
+    {
+     "numero": 2,
+     "falla": false,
+     "motivo": "El relato sigue un hilo claro: la anécdota, lo documentado, la relación con Bolívar, Dorrego y la muerte de Lavalle."
+    },
+    {
+     "numero": 3,
+     "falla": false,
+     "motivo": "No hay ningún recurso retórico repetido más de dos veces como fórmula."
+    },
+    {
+     "numero": 4,
+     "falla": false,
+     "motivo": "El cierre suma una pregunta sobre el poder sin ley a partir del caso de Dorrego, sin limitarse a resumir."
+    },
+    {
+     "numero": 5,
+     "falla": false,
+     "motivo": "No hay fragmentos sueltos puestos solo para generar drama."
+    }
+   ],
+   "fallas": [],
+   "consumo": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 2619,
+    "cache_read_input_tokens": 2708,
+    "output_tokens": 1031
+   }
+  }
+ ],
+ "resultado": "pasa"
+}

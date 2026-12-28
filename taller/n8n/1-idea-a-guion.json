@@ -1,0 +1,702 @@
+[
+ {
+  "id": "canalguion000001",
+  "name": "Canal 1: de la idea al guion",
+  "active": false,
+  "nodes": [
+   {
+    "id": "c1-00",
+    "name": "Cartel 0",
+    "type": "n8n-nodes-base.stickyNote",
+    "typeVersion": 1,
+    "position": [
+     -60,
+     -260
+    ],
+    "parameters": {
+     "content": "## De la idea al guion\nAbrilo en http://localhost:5678/form/canal-ideas\n**Rojo:** decidís vos. Si cerrás la página a mitad de camino, abrila de nuevo y elegí la misma idea: sigue donde quedó.",
+     "width": 2300,
+     "height": 820,
+     "color": 7
+    }
+   },
+   {
+    "id": "c1-17",
+    "name": "Cartel 17",
+    "type": "n8n-nodes-base.stickyNote",
+    "typeVersion": 1,
+    "position": [
+     410,
+     -60
+    ],
+    "parameters": {
+     "content": "**ACÁ DECIDÍS VOS**",
+     "width": 200,
+     "height": 210,
+     "color": 3
+    }
+   },
+   {
+    "id": "c1-18",
+    "name": "Cartel 18",
+    "type": "n8n-nodes-base.stickyNote",
+    "typeVersion": 1,
+    "position": [
+     1790,
+     -60
+    ],
+    "parameters": {
+     "content": "**ACÁ DECIDÍS VOS**",
+     "width": 200,
+     "height": 210,
+     "color": 3
+    }
+   },
+   {
+    "id": "c1-19",
+    "name": "Cartel 19",
+    "type": "n8n-nodes-base.stickyNote",
+    "typeVersion": 1,
+    "position": [
+     1330,
+     200
+    ],
+    "parameters": {
+     "content": "**ACÁ DECIDÍS VOS**",
+     "width": 200,
+     "height": 210,
+     "color": 3
+    }
+   },
+   {
+    "id": "c1-01",
+    "name": "Abrir",
+    "type": "n8n-nodes-base.formTrigger",
+    "typeVersion": 2.2,
+    "position": [
+     0,
+     0
+    ],
+    "parameters": {
+     "formTitle": "Canal: de la idea al guion",
+     "formDescription": "Trae las ideas de tu bóveda para que elijas una.",
+     "formFields": {
+      "values": []
+     },
+     "options": {
+      "path": "canal-ideas",
+      "buttonLabel": "Ver ideas",
+      "appendAttribution": false
+     }
+    },
+    "webhookId": "canal-ideas"
+   },
+   {
+    "id": "c1-02",
+    "name": "Traer ideas de la bóveda",
+    "type": "n8n-nodes-base.httpRequest",
+    "typeVersion": 4.2,
+    "position": [
+     230,
+     0
+    ],
+    "parameters": {
+     "method": "POST",
+     "url": "http://host.docker.internal:8765/accion/ideas",
+     "authentication": "genericCredentialType",
+     "genericAuthType": "httpHeaderAuth",
+     "sendBody": true,
+     "specifyBody": "json",
+     "jsonBody": "={{ {} }}",
+     "options": {
+      "timeout": 5400000
+     }
+    },
+    "credentials": {
+     "httpHeaderAuth": {
+      "id": "canalservicio001",
+      "name": "Servicio local del canal"
+     }
+    },
+    "retryOnFail": true,
+    "maxTries": 2,
+    "waitBetweenTries": 5000
+   },
+   {
+    "id": "c1-03",
+    "name": "VOS: ¿qué idea va?",
+    "type": "n8n-nodes-base.form",
+    "typeVersion": 2.3,
+    "position": [
+     460,
+     0
+    ],
+    "parameters": {
+     "operation": "page",
+     "defineForm": "json",
+     "jsonOutput": "={{ JSON.stringify([\n { fieldType: 'html', elementName: 'lista', html: $json.elegibles.map(i => '<b>' + i.titulo.replace(/</g,'&lt;') + '</b> (' + i.estado + ')<br>' + i.texto.slice(0,250).replace(/</g,'&lt;')).join('<br><br>') },\n { fieldLabel: 'Idea', fieldType: 'dropdown', fieldOptions: { values: $json.elegibles.map(i => ({ option: i.idea })) }, requiredField: true },\n { fieldLabel: 'Aclaracion', fieldType: 'textarea', placeholder: 'Opcional: qué te interesa contar', requiredField: false }\n]) }}",
+     "options": {
+      "formTitle": "¿Qué idea va?",
+      "buttonLabel": "Que Claude escriba el guion"
+     }
+    },
+    "webhookId": "canal-3"
+   },
+   {
+    "id": "c1-04",
+    "name": "Escribir guion y fuentes",
+    "type": "n8n-nodes-base.httpRequest",
+    "typeVersion": 4.2,
+    "position": [
+     690,
+     0
+    ],
+    "parameters": {
+     "method": "POST",
+     "url": "http://host.docker.internal:8765/accion/guion",
+     "authentication": "genericCredentialType",
+     "genericAuthType": "httpHeaderAuth",
+     "sendBody": true,
+     "specifyBody": "json",
+     "jsonBody": "={{ { idea: $json.Idea, aclaracion: $json.Aclaracion || '' } }}",
+     "options": {
+      "timeout": 5400000
+     }
+    },
+    "credentials": {
+     "httpHeaderAuth": {
+      "id": "canalservicio001",
+      "name": "Servicio local del canal"
+     }
+    },
+    "retryOnFail": true,
+    "maxTries": 2,
+    "waitBetweenTries": 5000
+   },
+   {
+    "id": "c1-05",
+    "name": "Control de escritura",
+    "type": "n8n-nodes-base.httpRequest",
+    "typeVersion": 4.2,
+    "position": [
+     920,
+     0
+    ],
+    "parameters": {
+     "method": "POST",
+     "url": "http://host.docker.internal:8765/accion/control_guion",
+     "authentication": "genericCredentialType",
+     "genericAuthType": "httpHeaderAuth",
+     "sendBody": true,
+     "specifyBody": "json",
+     "jsonBody": "={{ { video: $json.video } }}",
+     "options": {
+      "timeout": 5400000
+     }
+    },
+    "credentials": {
+     "httpHeaderAuth": {
+      "id": "canalservicio001",
+      "name": "Servicio local del canal"
+     }
+    },
+    "retryOnFail": true,
+    "maxTries": 2,
+    "waitBetweenTries": 5000
+   },
+   {
+    "id": "c1-06",
+    "name": "¿Pasa las reglas?",
+    "type": "n8n-nodes-base.if",
+    "typeVersion": 2.2,
+    "position": [
+     1150,
+     0
+    ],
+    "parameters": {
+     "conditions": {
+      "options": {
+       "caseSensitive": true,
+       "leftValue": "",
+       "typeValidation": "strict",
+       "version": 2
+      },
+      "combinator": "and",
+      "conditions": [
+       {
+        "id": "a",
+        "leftValue": "={{ $json.pasa }}",
+        "rightValue": "",
+        "operator": {
+         "type": "boolean",
+         "operation": "true",
+         "singleValue": true
+        }
+       }
+      ]
+     },
+     "options": {}
+    }
+   },
+   {
+    "id": "c1-07",
+    "name": "Verificar cada dato",
+    "type": "n8n-nodes-base.httpRequest",
+    "typeVersion": 4.2,
+    "position": [
+     1380,
+     0
+    ],
+    "parameters": {
+     "method": "POST",
+     "url": "http://host.docker.internal:8765/accion/verificar",
+     "authentication": "genericCredentialType",
+     "genericAuthType": "httpHeaderAuth",
+     "sendBody": true,
+     "specifyBody": "json",
+     "jsonBody": "={{ { video: $json.video } }}",
+     "options": {
+      "timeout": 5400000
+     }
+    },
+    "credentials": {
+     "httpHeaderAuth": {
+      "id": "canalservicio001",
+      "name": "Servicio local del canal"
+     }
+    },
+    "retryOnFail": true,
+    "maxTries": 2,
+    "waitBetweenTries": 5000
+   },
+   {
+    "id": "c1-08",
+    "name": "¿Todo con fuente?",
+    "type": "n8n-nodes-base.if",
+    "typeVersion": 2.2,
+    "position": [
+     1610,
+     0
+    ],
+    "parameters": {
+     "conditions": {
+      "options": {
+       "caseSensitive": true,
+       "leftValue": "",
+       "typeValidation": "strict",
+       "version": 2
+      },
+      "combinator": "and",
+      "conditions": [
+       {
+        "id": "a",
+        "leftValue": "={{ $json.pasa }}",
+        "rightValue": "",
+        "operator": {
+         "type": "boolean",
+         "operation": "true",
+         "singleValue": true
+        }
+       }
+      ]
+     },
+     "options": {}
+    }
+   },
+   {
+    "id": "c1-09",
+    "name": "VOS: ¿aprobás el guion?",
+    "type": "n8n-nodes-base.form",
+    "typeVersion": 2.3,
+    "position": [
+     1840,
+     0
+    ],
+    "parameters": {
+     "operation": "page",
+     "defineForm": "json",
+     "jsonOutput": "={{ JSON.stringify([\n { fieldType: 'html', elementName: 'guion', html: '<b>' + $json.titulo + '</b> · ' + $json.palabras + ' palabras · dura unos ' + $json.dura + '<br><br>' + $json.guion_html + '<br><br><b>Dudas de Claude</b><br>' + $json.dudas_html + '<br><br>También está en tu bóveda: ' + $json.nota },\n { fieldLabel: 'Respuesta', fieldType: 'dropdown', fieldOptions: { values: [{ option: 'Lo apruebo' }, { option: 'Corregir con mis notas' }] }, requiredField: true },\n { fieldLabel: 'Notas', fieldType: 'textarea', placeholder: 'Qué cambiar', requiredField: false }\n]) }}",
+     "options": {
+      "formTitle": "¿Aprobás el guion?",
+      "buttonLabel": "Enviar"
+     }
+    },
+    "webhookId": "canal-9"
+   },
+   {
+    "id": "c1-10",
+    "name": "¿Aprobado?",
+    "type": "n8n-nodes-base.if",
+    "typeVersion": 2.2,
+    "position": [
+     2070,
+     0
+    ],
+    "parameters": {
+     "conditions": {
+      "options": {
+       "caseSensitive": true,
+       "leftValue": "",
+       "typeValidation": "strict",
+       "version": 2
+      },
+      "combinator": "and",
+      "conditions": [
+       {
+        "id": "a",
+        "leftValue": "={{ $json.Respuesta === 'Lo apruebo' }}",
+        "rightValue": "",
+        "operator": {
+         "type": "boolean",
+         "operation": "true",
+         "singleValue": true
+        }
+       }
+      ]
+     },
+     "options": {}
+    }
+   },
+   {
+    "id": "c1-11",
+    "name": "Marcar guion aprobado",
+    "type": "n8n-nodes-base.httpRequest",
+    "typeVersion": 4.2,
+    "position": [
+     2070,
+     -190
+    ],
+    "parameters": {
+     "method": "POST",
+     "url": "http://host.docker.internal:8765/accion/aprobar_guion",
+     "authentication": "genericCredentialType",
+     "genericAuthType": "httpHeaderAuth",
+     "sendBody": true,
+     "specifyBody": "json",
+     "jsonBody": "={{ { video: $('Verificar cada dato').last().json.video } }}",
+     "options": {
+      "timeout": 5400000
+     }
+    },
+    "credentials": {
+     "httpHeaderAuth": {
+      "id": "canalservicio001",
+      "name": "Servicio local del canal"
+     }
+    },
+    "retryOnFail": true,
+    "maxTries": 2,
+    "waitBetweenTries": 5000
+   },
+   {
+    "id": "c1-12",
+    "name": "Fin: aprobado",
+    "type": "n8n-nodes-base.form",
+    "typeVersion": 2.3,
+    "position": [
+     2270,
+     -190
+    ],
+    "parameters": {
+     "operation": "completion",
+     "respondWith": "text",
+     "completionTitle": "Guion aprobado",
+     "completionMessage": "Queda guardado y listo para fabricar el video.",
+     "options": {}
+    },
+    "webhookId": "canal-12"
+   },
+   {
+    "id": "c1-13",
+    "name": "VOS: frenado, ¿qué hacemos?",
+    "type": "n8n-nodes-base.form",
+    "typeVersion": 2.3,
+    "position": [
+     1380,
+     260
+    ],
+    "parameters": {
+     "operation": "page",
+     "defineForm": "json",
+     "jsonOutput": "={{ JSON.stringify([\n { fieldType: 'html', elementName: 'freno', html: '<b>' + $json.titulo + '</b> quedó frenado.<br>' + String($json.motivo).replace(/</g,'&lt;') + '<br><br>' + $json.sin_confirmar_html + '<br><br><b>El guion</b><br>' + $json.guion_html },\n { fieldLabel: 'Respuesta', fieldType: 'dropdown', fieldOptions: { values: [{ option: 'Que Claude lo corrija' }, { option: 'Dejarlo frenado' }] }, requiredField: true },\n { fieldLabel: 'Notas', fieldType: 'textarea', placeholder: 'Opcional', requiredField: false }\n]) }}",
+     "options": {
+      "formTitle": "El guion quedó frenado",
+      "buttonLabel": "Enviar"
+     }
+    },
+    "webhookId": "canal-13"
+   },
+   {
+    "id": "c1-14",
+    "name": "¿Lo corrige?",
+    "type": "n8n-nodes-base.if",
+    "typeVersion": 2.2,
+    "position": [
+     1610,
+     260
+    ],
+    "parameters": {
+     "conditions": {
+      "options": {
+       "caseSensitive": true,
+       "leftValue": "",
+       "typeValidation": "strict",
+       "version": 2
+      },
+      "combinator": "and",
+      "conditions": [
+       {
+        "id": "a",
+        "leftValue": "={{ $json.Respuesta === 'Que Claude lo corrija' }}",
+        "rightValue": "",
+        "operator": {
+         "type": "boolean",
+         "operation": "true",
+         "singleValue": true
+        }
+       }
+      ]
+     },
+     "options": {}
+    }
+   },
+   {
+    "id": "c1-15",
+    "name": "Fin: frenado",
+    "type": "n8n-nodes-base.form",
+    "typeVersion": 2.3,
+    "position": [
+     1840,
+     400
+    ],
+    "parameters": {
+     "operation": "completion",
+     "respondWith": "text",
+     "completionTitle": "Queda frenado",
+     "completionMessage": "No avanza hasta que elijas la misma idea de nuevo.",
+     "options": {}
+    },
+    "webhookId": "canal-15"
+   },
+   {
+    "id": "c1-16",
+    "name": "Corregir con las notas",
+    "type": "n8n-nodes-base.httpRequest",
+    "typeVersion": 4.2,
+    "position": [
+     1840,
+     220
+    ],
+    "parameters": {
+     "method": "POST",
+     "url": "http://host.docker.internal:8765/accion/corregir",
+     "authentication": "genericCredentialType",
+     "genericAuthType": "httpHeaderAuth",
+     "sendBody": true,
+     "specifyBody": "json",
+     "jsonBody": "={{ { video: $('Control de escritura').last().json.video, notas: $json.Notas || '' } }}",
+     "options": {
+      "timeout": 5400000
+     }
+    },
+    "credentials": {
+     "httpHeaderAuth": {
+      "id": "canalservicio001",
+      "name": "Servicio local del canal"
+     }
+    },
+    "retryOnFail": true,
+    "maxTries": 2,
+    "waitBetweenTries": 5000
+   }
+  ],
+  "connections": {
+   "Abrir": {
+    "main": [
+     [
+      {
+       "node": "Traer ideas de la bóveda",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Traer ideas de la bóveda": {
+    "main": [
+     [
+      {
+       "node": "VOS: ¿qué idea va?",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "VOS: ¿qué idea va?": {
+    "main": [
+     [
+      {
+       "node": "Escribir guion y fuentes",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Escribir guion y fuentes": {
+    "main": [
+     [
+      {
+       "node": "Control de escritura",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Control de escritura": {
+    "main": [
+     [
+      {
+       "node": "¿Pasa las reglas?",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "¿Pasa las reglas?": {
+    "main": [
+     [
+      {
+       "node": "Verificar cada dato",
+       "type": "main",
+       "index": 0
+      }
+     ],
+     [
+      {
+       "node": "VOS: frenado, ¿qué hacemos?",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Verificar cada dato": {
+    "main": [
+     [
+      {
+       "node": "¿Todo con fuente?",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "¿Todo con fuente?": {
+    "main": [
+     [
+      {
+       "node": "VOS: ¿aprobás el guion?",
+       "type": "main",
+       "index": 0
+      }
+     ],
+     [
+      {
+       "node": "VOS: frenado, ¿qué hacemos?",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "VOS: ¿aprobás el guion?": {
+    "main": [
+     [
+      {
+       "node": "¿Aprobado?",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "¿Aprobado?": {
+    "main": [
+     [
+      {
+       "node": "Marcar guion aprobado",
+       "type": "main",
+       "index": 0
+      }
+     ],
+     [
+      {
+       "node": "Corregir con las notas",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Marcar guion aprobado": {
+    "main": [
+     [
+      {
+       "node": "Fin: aprobado",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "VOS: frenado, ¿qué hacemos?": {
+    "main": [
+     [
+      {
+       "node": "¿Lo corrige?",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "¿Lo corrige?": {
+    "main": [
+     [
+      {
+       "node": "Corregir con las notas",
+       "type": "main",
+       "index": 0
+      }
+     ],
+     [
+      {
+       "node": "Fin: frenado",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Corregir con las notas": {
+    "main": [
+     [
+      {
+       "node": "Control de escritura",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   }
+  },
+  "settings": {
+   "executionOrder": "v1",
+   "timezone": "America/Argentina/Buenos_Aires"
+  }
+ }
+]

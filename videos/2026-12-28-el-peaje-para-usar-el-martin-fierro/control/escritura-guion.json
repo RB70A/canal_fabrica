@@ -1,0 +1,46 @@
+{
+ "archivo": "El peaje para usar el Martín Fierro.md",
+ "tipo": "guion",
+ "autor": "sistema",
+ "huella": "a2e0fe182777c2f4",
+ "vueltas": [
+  {
+   "marcas": [],
+   "preguntas": [
+    {
+     "numero": 1,
+     "falla": false,
+     "motivo": "Las frases aportan datos, preguntas concretas o una opinión declarada como tal; las transiciones cortas son propias de la narración oral."
+    },
+    {
+     "numero": 2,
+     "falla": false,
+     "motivo": "El recorrido va de la regla a su destino, los intentos de cambio y los efectos prácticos, con relación lógica entre las ideas."
+    },
+    {
+     "numero": 3,
+     "falla": false,
+     "motivo": "Las preguntas y respuestas son parte del estilo para escuchar, y no hay otra figura repetida como fórmula."
+    },
+    {
+     "numero": 4,
+     "falla": false,
+     "motivo": "El cierre agrega una implicancia: la duda legal puede hacer que se deje de leer en voz alta a autores muertos."
+    },
+    {
+     "numero": 5,
+     "falla": false,
+     "motivo": "No hay fragmentos sueltos puestos solo para generar drama."
+    }
+   ],
+   "fallas": [],
+   "consumo": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 2507,
+    "cache_read_input_tokens": 2708,
+    "output_tokens": 695
+   }
+  }
+ ],
+ "resultado": "pasa"
+}

@@ -1,0 +1,5 @@
+{
+ "2": {"nombre": "Argentina 2", "referencia": "00610", "baja": 0.817, "tamano": 0.94, "muestra": "muestra-2.mp3"},
+ "3": {"nombre": "Argentina 3", "referencia": "08784", "baja": 1.0, "tamano": 1.0, "muestra": "muestra-3.mp3"},
+ "5": {"nombre": "Argentina 5", "referencia": "08784", "baja": 0.892, "tamano": 0.96, "muestra": "muestra-5.mp3"}
+}

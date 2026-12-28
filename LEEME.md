@@ -1,5 +1,6 @@
 # Paquete del canal
-- voz/voz_B_referencia.wav: la voz elegida. No borrarla: con este archivo se clona siempre la misma voz.
+- voz/voz_5_referencia.wav: la voz elegida. No borrarla: con este archivo se clona siempre la misma voz.
+- voz/voz_B_referencia.wav: la voz anterior, solo para el video de prueba.
 - voz/generar_voz.py: cómo se genera (Qwen3-TTS 1.7B Base). El texto que dice la referencia está en la variable R.
 - voz/pit.py y wt.py: miden el tono al final de cada frase y sacan los tiempos de cada palabra.
 - prueba3/: código de la Prueba de estética 3. Es un prototipo: tiene rutas de mi espacio de trabajo que hay que adaptar.

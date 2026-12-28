@@ -1,0 +1,8 @@
+ggml_vulkan: Found 1 Vulkan devices:
+ggml_vulkan: 0 = Radeon RX 5500 XT (AMD proprietary driver) | uma: 0 | fp16: 1 | bf16: 0 | warp size: 32 | shared memory: 32768 | int dot: 0 | matrix cores: none
+load_backend: loaded Vulkan backend from D:\Proyectos\canal\herramientas\audiocpp-0.9.9\ggml-vulkan.dll
+load_backend: loaded CPU backend from D:\Proyectos\canal\herramientas\audiocpp-0.9.9\ggml-cpu-haswell.dll
+family=qwen3_tts
+task=tts
+mode=offline
+audio_out=pruebas/voz-B2/marcas/has5.wav

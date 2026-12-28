@@ -33,3 +33,6 @@ __pycache__/
 guiones/.stfolder/
 guiones/.obsidian/workspace*.json
 guiones/.trash/
+
+# Grabaciones de voluntarios (OpenSLR 61): se bajan de nuevo
+voz/openslr61/

@@ -1,0 +1,46 @@
+{
+ "archivo": "El precio de cobrar en 48 horas.md",
+ "tipo": "guion",
+ "autor": "sistema",
+ "huella": "b964ce6b182e0017",
+ "vueltas": [
+  {
+   "marcas": [],
+   "preguntas": [
+    {
+     "numero": 1,
+     "falla": false,
+     "motivo": "Las frases aportan un dato, un hecho o una opinión identificable; las imágenes usadas ilustran algo concreto."
+    },
+    {
+     "numero": 2,
+     "falla": false,
+     "motivo": "El paso de la frase inicial al caso Favaloro y el regreso al mecanismo de los pagos tienen una relación explícita."
+    },
+    {
+     "numero": 3,
+     "falla": false,
+     "motivo": "Ningún recurso retórico se repite más de dos veces como fórmula."
+    },
+    {
+     "numero": 4,
+     "falla": false,
+     "motivo": "El cierre agrega una propuesta de publicar los pagos y una pregunta nueva para quien repita la frase."
+    },
+    {
+     "numero": 5,
+     "falla": false,
+     "motivo": "No hay fragmentos sueltos puestos solo para generar drama."
+    }
+   ],
+   "fallas": [],
+   "consumo": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 2754,
+    "cache_read_input_tokens": 2708,
+    "output_tokens": 774
+   }
+  }
+ ],
+ "resultado": "pasa"
+}

@@ -1,3 +1,4 @@
 (?d).obsidian/workspace*.json
 (?d).trash
 .gitkeep
+(?d)*.tmp

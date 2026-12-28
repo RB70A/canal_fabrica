@@ -1,0 +1,249 @@
+{
+ "video": "2026-12-28-el-precio-de-cobrar-en-48-horas",
+ "estado": "frenado",
+ "idea": "ideas/Idea de videos.md",
+ "aclaracion": "",
+ "guion": "guiones/guiones/El precio de cobrar en 48 horas.md",
+ "autor": "sistema",
+ "huella_sistema": "231baba9d4a98eef",
+ "control_escritura": {
+  "guion": {
+   "resultado": "pasa",
+   "huella": "b964ce6b182e0017"
+  }
+ },
+ "verificacion": {
+  "huella": "231baba9d4a98eef",
+  "fecha": "2026-12-28",
+  "afirmaciones": [
+   {
+    "frase": "¿Cuántas veces escuchaste \"roban, pero hacen\"? En un asado, en un taxi, quizás en tu propia casa, dicho con un suspiro, como quien acepta que llueva.",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es una pregunta y una evocación dirigida al que mira, sin un dato que verificar."
+   },
+   {
+    "frase": "En 2013 la Universidad de Belgrano lo midió en una encuesta: el 55 por ciento aceptaba a un político corrupto si mejoraba la economía, y el 40 por ciento lo rechazaba [1].",
+    "fuentes": [
+     1
+    ],
+    "estado": "confirmada",
+    "motivo": "Sitio Andino (04/06/2013) da 55% que aceptaría a un corrupto que mejore la economía o solucione problemas del país y 40% que lo rechazaría."
+   },
+   {
+    "frase": "Dos investigadores estudiaron algo parecido en elecciones municipales de Pernambuco, en Brasil, donde existe la misma frase, y encontraron que la corrupción le restaba chances de reelección a un intendente, pero que ese castigo desaparecía a medida que subía el gasto público [2].",
+    "fuentes": [
+     2
+    ],
+    "estado": "confirmada",
+    "motivo": "Pereira y Melo, sobre las elecciones de 2000 y 2004 y con \"rouba mas faz\" en el título, hallan que el efecto negativo de la corrupción desaparece al aumentar el gasto público."
+   },
+   {
+    "frase": "A mí me parece que muchas veces la frase quiere decir otra cosa: roban, pero algo me dan. Y mientras algo me llegue, prefiero no preguntar quién se quedó sin lo suyo.",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es una interpretación presentada explícitamente como propia."
+   },
+   {
+    "frase": "Esta es la historia de alguien que sí lo preguntó, y por escrito.",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es una presentación valorativa del relato que sigue."
+   },
+   {
+    "frase": "el cirujano del bypass",
+    "fuentes": [
+     3
+    ],
+    "estado": "no_confirmada",
+    "motivo": "La página citada de Río Negro habla de Favaloro y la carta, pero no menciona el bypass; conviene agregar una fuente para este dato."
+   },
+   {
+    "frase": "El 14 de agosto de 1997, René Favaloro, el cirujano del bypass, le mandó una carta a Víctor Alderete, que era el interventor del PAMI [3].",
+    "fuentes": [
+     3
+    ],
+    "estado": "confirmada",
+    "motivo": "Río Negro da la carta del 14 de agosto de 1997 a Alderete, a quien llama ex interventor del PAMI (la mención del bypass se evalúa aparte)."
+   },
+   {
+    "frase": "La obra social de los jubilados le debía plata a su Fundación, y Favaloro contaba que a sus colaboradores les habían sugerido, en varias ocasiones, cómo cobrar en 24 o 48 horas. Había que \"ponerse\": la primera vez con el 30 por ciento, la segunda con el 18 [4].",
+    "fuentes": [
+     4
+    ],
+    "estado": "confirmada",
+    "motivo": "Página/12 reproduce \"En varias ocasiones le han sugerido a mis colaboradores\", las 24 o 48 horas, \"ponerse\", el 30% y el 18%; el monto de la deuda estaba en disputa."
+   },
+   {
+    "frase": "¿Dio nombres? No, en la carta no dice quién hizo el pedido [4].",
+    "fuentes": [
+     4
+    ],
+    "estado": "confirmada",
+    "motivo": "La carta publicada por Página/12 dice que hubo sugerencias a sus colaboradores, sin identificar a quién las hizo."
+   },
+   {
+    "frase": "Alderete le contestó cinco días después, rechazó sus afirmaciones y le informó que, de los 2.800.000 pesos que reclamaba la Fundación, una consultora aconsejaba reconocerle unos 887.000 [4].",
+    "fuentes": [
+     4
+    ],
+    "estado": "confirmada",
+    "motivo": "La respuesta del 19 de agosto rechaza las acusaciones y dice que la consultora aconsejó \"verificar\" en favor de la Fundación unos $887.669 sobre un reclamo de $2.820.679."
+   },
+   {
+    "frase": "Entre 1998 y 1999 la Fundación cobró cerca de 880.000 [5]. El resto quedó en discusión.",
+    "fuentes": [
+     5
+    ],
+    "estado": "confirmada",
+    "motivo": "Página/12 dice que de un reclamo de unos 2.800.000 pesos la Fundación cobró 880.000 en 1998-1999."
+   },
+   {
+    "frase": "Y entonces cambió el gobierno. En diciembre de 1999, Fernando de la Rúa intervino el PAMI y puso al frente a tres personas: Ángel Tonietto, Cecilia Felgueras y Horacio Rodríguez Larreta [6].",
+    "fuentes": [
+     6
+    ],
+    "estado": "confirmada",
+    "motivo": "Chequeado dice que De la Rúa ordenó la intervención en diciembre de 1999 y puso al frente un triunvirato con esas tres personas."
+   },
+   {
+    "frase": "Las facturas en disputa venían de antes, de entre 1993 y 1995 [7], pero el reclamo les quedó a ellos.",
+    "fuentes": [
+     7
+    ],
+    "estado": "confirmada",
+    "motivo": "La Nación habla de un viejo reclamo de facturas de entre 1993 y 1995 que la intervención estaba tratando en 2000."
+   },
+   {
+    "frase": "Larreta sostuvo que no había una deuda verificada, porque eran 195 facturas que no figuraban en los libros del organismo, y que había que revisarlas caso por caso [7].",
+    "fuentes": [
+     7
+    ],
+    "estado": "confirmada",
+    "motivo": "La Nación cita a Larreta: no hay deuda verificada, las 195 facturas no figuran en los libros contables y hay que verificar caso por caso."
+   },
+   {
+    "frase": "La revisión contable se hizo el 18 de julio de 2000 [7].",
+    "fuentes": [
+     7
+    ],
+    "estado": "confirmada",
+    "motivo": "La Nación recoge que \"la verificación contable se hizo el 18 de julio\"."
+   },
+   {
+    "frase": "Para entonces, algunas de esas facturas tenían siete años.",
+    "fuentes": [
+     7
+    ],
+    "estado": "confirmada",
+    "motivo": "Se desprende de lo ya confirmado: las facturas más antiguas son de 1993 y la revisión fue en 2000."
+   },
+   {
+    "frase": "El PAMI era una parte del problema. En junio de ese año, Favaloro había escrito que a la Fundación le debían 18 millones de dólares, y más de 10 millones corresponderían a obras sociales sindicales y empresas de medicina prepaga [5].",
+    "fuentes": [
+     5
+    ],
+    "estado": "confirmada",
+    "motivo": "Página/12 da la carta del 22 de junio con 18 millones de dólares, de los cuales más de 10 millones correspondían a obras sociales sindicales y prepagas, con el PAMI entre los mayores deudores."
+   },
+   {
+    "frase": "El 29 de julio de 2000, Favaloro se quitó la vida [6].",
+    "fuentes": [
+     6
+    ],
+    "estado": "confirmada",
+    "motivo": "Chequeado fecha el suicidio el 29 de julio de 2000."
+   },
+   {
+    "frase": "Dejó una carta en la que volvía sobre aquella deuda del PAMI, que calculaba en 1.900.000 pesos, y decía que la habrían cobrado en 48 horas si hubieran aceptado los retornos que les pedían [8].",
+    "fuentes": [
+     8
+    ],
+    "estado": "confirmada",
+    "motivo": "Infobae reproduce la deuda de 1.900.000 pesos y que \"la hubiéramos cobrado en 48 horas\" de haber aceptado los retornos."
+   },
+   {
+    "frase": "También hablaba de sindicalistas que coimeaban con el dinero de las obras sociales y de médicos que cobraban por derivar pacientes [9].",
+    "fuentes": [
+     9
+    ],
+    "estado": "confirmada",
+    "motivo": "Infobae (2013) reproduce la denuncia de sindicalistas que \"coimean\" y de retornos a cardiólogos por derivar pacientes."
+   },
+   {
+    "frase": "No nombró a ningún funcionario del PAMI [8].",
+    "fuentes": [
+     8
+    ],
+    "estado": "confirmada",
+    "motivo": "La carta publicada por Infobae menciona al PAMI como institución, sin identificar a ningún funcionario."
+   },
+   {
+    "frase": "Escribió: \"A mí me ha derrotado esta sociedad corrupta que todo lo controla\" [8].",
+    "fuentes": [
+     8
+    ],
+    "estado": "confirmada",
+    "motivo": "La cita coincide palabra por palabra con la que publica Infobae."
+   },
+   {
+    "frase": "En 2023 volvieron a circular en redes videos y posteos que asociaban esa muerte con Rodríguez Larreta [6].",
+    "fuentes": [
+     6
+    ],
+    "estado": "confirmada",
+    "motivo": "Chequeado (27/07/2023) señala que en los meses previos circularon videos y posteos que lo vinculaban con el suicidio."
+   },
+   {
+    "frase": "Chequeado revisó el caso de Larreta y no encontró denuncias judiciales por corrupción vinculadas a la Fundación; la Oficina Anticorrupción abrió dos expedientes y los desestimó [6].",
+    "fuentes": [
+     6
+    ],
+    "estado": "confirmada",
+    "motivo": "Chequeado dice que no hubo ninguna denuncia por corrupción relacionada con la Fundación y que los dos expedientes, referidos a su gestión en general y a Concordia (no a la Fundación), fueron desestimados."
+   },
+   {
+    "frase": "Se puede discutir su gestión, y también la de quienes lo precedieron, pero ningún documento que yo haya visto permite decir que una persona mató a Favaloro.",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es un juicio del autor, acotado explícitamente a lo que él vio."
+   },
+   {
+    "frase": "Además, la Organización Mundial de la Salud señala que las causas del suicidio son múltiples [10].",
+    "fuentes": [
+     10
+    ],
+    "estado": "confirmada",
+    "motivo": "La nota de la OMS, fechada el 3 de noviembre de 2026, dice que las causas del suicidio son múltiples."
+   },
+   {
+    "frase": "Lo que sí quedó escrito es el mecanismo que él denunciaba, y ahí vuelvo a la frase del principio.",
+    "fuentes": [],
+    "estado": "confirmada",
+    "motivo": "Repite lo ya confirmado: las cartas de 1997 y 2000 describen los pedidos de retornos para cobrar."
+   },
+   {
+    "frase": "Pensá en una oficina que maneja la plata de los jubilados y decide a quién le paga hoy y a quién le paga dentro de siete años. Si nadie de afuera puede ver por qué una factura sale y otra espera, la demora empieza a tener precio. El que paga el retorno cobra, y el que se niega hace la cola.",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es un razonamiento hipotético que se presenta como invitación a pensar, no como un hecho comprobado sobre un caso."
+   },
+   {
+    "frase": "Por eso, en mi opinión, \"roban, pero hacen\" es una cuenta mal hecha. La ruta la ves, porque tiene cartel y cinta para cortar. La factura que duerme en un cajón no la ves, y tampoco ves la cama que un hospital no pudo sostener.",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es una valoración declarada como opinión, con imágenes ilustrativas."
+   },
+   {
+    "frase": "¿Qué pasaría si cada pago del Estado se publicara con su fecha, su monto y el motivo de la demora? Quizás la próxima vez que alguien diga \"roban, pero hacen\", valga la pena preguntarle cuánto tardaron en pagarle al que no quiso poner el 30.",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es una pregunta y una propuesta al que mira; el 30% ya está confirmado en la carta de 1997."
+   }
+  ]
+ },
+ "correcciones": 2,
+ "estado_anterior": "guion",
+ "frenado_por": "verificar",
+ "motivo": "1 dato sin confirmar"
+}

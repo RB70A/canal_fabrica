@@ -1,0 +1,763 @@
+[
+ {
+  "id": "canalproceso0001",
+  "name": "Canal: proceso completo (maqueta)",
+  "active": false,
+  "nodes": [
+   {
+    "id": "cartel-00",
+    "name": "Cartel 0",
+    "type": "n8n-nodes-base.stickyNote",
+    "typeVersion": 1,
+    "position": [
+     -60,
+     -140
+    ],
+    "parameters": {
+     "content": "## 1. Idea y guion",
+     "width": 1960,
+     "height": 460,
+     "color": 7
+    }
+   },
+   {
+    "id": "cartel-01",
+    "name": "Cartel 1",
+    "type": "n8n-nodes-base.stickyNote",
+    "typeVersion": 1,
+    "position": [
+     -60,
+     420
+    ],
+    "parameters": {
+     "content": "## 2. Fabricar el video\nTodo solo, en tu PC",
+     "width": 1940,
+     "height": 460,
+     "color": 7
+    }
+   },
+   {
+    "id": "cartel-02",
+    "name": "Cartel 2",
+    "type": "n8n-nodes-base.stickyNote",
+    "typeVersion": 1,
+    "position": [
+     -60,
+     980
+    ],
+    "parameters": {
+     "content": "## 3. Publicar y medir",
+     "width": 1300,
+     "height": 460,
+     "color": 7
+    }
+   },
+   {
+    "id": "canal-03",
+    "name": "Empezar",
+    "type": "n8n-nodes-base.manualTrigger",
+    "typeVersion": 1,
+    "position": [
+     0,
+     0
+    ],
+    "parameters": {}
+   },
+   {
+    "id": "canal-04",
+    "name": "Respuestas de prueba",
+    "type": "n8n-nodes-base.set",
+    "typeVersion": 3.4,
+    "position": [
+     220,
+     0
+    ],
+    "parameters": {
+     "assignments": {
+      "assignments": [
+       {
+        "id": "elijo_idea",
+        "name": "elijo_idea",
+        "type": "boolean",
+        "value": true
+       },
+       {
+        "id": "control_pasa",
+        "name": "control_pasa",
+        "type": "boolean",
+        "value": true
+       },
+       {
+        "id": "apruebo_guion",
+        "name": "apruebo_guion",
+        "type": "boolean",
+        "value": true
+       },
+       {
+        "id": "apruebo_video",
+        "name": "apruebo_video",
+        "type": "boolean",
+        "value": true
+       },
+       {
+        "id": "publico",
+        "name": "publico",
+        "type": "boolean",
+        "value": true
+       }
+      ]
+     },
+     "options": {}
+    }
+   },
+   {
+    "id": "canal-05",
+    "name": "Traer ideas de la bóveda",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     440,
+     0
+    ],
+    "parameters": {}
+   },
+   {
+    "id": "canal-06",
+    "name": "VOS: ¿va esta idea?",
+    "type": "n8n-nodes-base.if",
+    "typeVersion": 2.2,
+    "position": [
+     660,
+     0
+    ],
+    "parameters": {
+     "conditions": {
+      "options": {
+       "caseSensitive": true,
+       "leftValue": "",
+       "typeValidation": "strict",
+       "version": 2
+      },
+      "combinator": "and",
+      "conditions": [
+       {
+        "id": "elijo_idea",
+        "leftValue": "={{ $('Respuestas de prueba').first().json.elijo_idea }}",
+        "rightValue": "",
+        "operator": {
+         "type": "boolean",
+         "operation": "true",
+         "singleValue": true
+        }
+       }
+      ]
+     },
+     "options": {}
+    }
+   },
+   {
+    "id": "canal-07",
+    "name": "Escribir guion y fuentes",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     880,
+     0
+    ],
+    "parameters": {},
+    "notes": "Claude",
+    "notesInFlow": true
+   },
+   {
+    "id": "canal-08",
+    "name": "Control: ¿pasa las reglas?",
+    "type": "n8n-nodes-base.if",
+    "typeVersion": 2.2,
+    "position": [
+     1100,
+     0
+    ],
+    "parameters": {
+     "conditions": {
+      "options": {
+       "caseSensitive": true,
+       "leftValue": "",
+       "typeValidation": "strict",
+       "version": 2
+      },
+      "combinator": "and",
+      "conditions": [
+       {
+        "id": "control_pasa",
+        "leftValue": "={{ $('Respuestas de prueba').first().json.control_pasa }}",
+        "rightValue": "",
+        "operator": {
+         "type": "boolean",
+         "operation": "true",
+         "singleValue": true
+        }
+       }
+      ]
+     },
+     "options": {}
+    }
+   },
+   {
+    "id": "canal-09",
+    "name": "VOS: ¿aprobás el guion?",
+    "type": "n8n-nodes-base.if",
+    "typeVersion": 2.2,
+    "position": [
+     1320,
+     0
+    ],
+    "parameters": {
+     "conditions": {
+      "options": {
+       "caseSensitive": true,
+       "leftValue": "",
+       "typeValidation": "strict",
+       "version": 2
+      },
+      "combinator": "and",
+      "conditions": [
+       {
+        "id": "apruebo_guion",
+        "leftValue": "={{ $('Respuestas de prueba').first().json.apruebo_guion }}",
+        "rightValue": "",
+        "operator": {
+         "type": "boolean",
+         "operation": "true",
+         "singleValue": true
+        }
+       }
+      ]
+     },
+     "options": {}
+    }
+   },
+   {
+    "id": "canal-10",
+    "name": "Guardar la idea para después",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     660,
+     190
+    ],
+    "parameters": {}
+   },
+   {
+    "id": "canal-11",
+    "name": "Frenar y avisarte",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     1100,
+     190
+    ],
+    "parameters": {}
+   },
+   {
+    "id": "canal-12",
+    "name": "Corregir con tus notas",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     1340,
+     190
+    ],
+    "parameters": {},
+    "notes": "Claude",
+    "notesInFlow": true
+   },
+   {
+    "id": "canal-13",
+    "name": "Armar escenas",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     0,
+     560
+    ],
+    "parameters": {},
+    "notes": "Claude",
+    "notesInFlow": true
+   },
+   {
+    "id": "canal-14",
+    "name": "Generar la voz",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     220,
+     560
+    ],
+    "parameters": {},
+    "notes": "PC",
+    "notesInFlow": true
+   },
+   {
+    "id": "canal-15",
+    "name": "Juntar archivo",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     440,
+     560
+    ],
+    "parameters": {},
+    "notes": "PC",
+    "notesInFlow": true
+   },
+   {
+    "id": "canal-16",
+    "name": "Exportar el video",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     660,
+     560
+    ],
+    "parameters": {},
+    "notes": "PC",
+    "notesInFlow": true
+   },
+   {
+    "id": "canal-17",
+    "name": "Control del video",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     880,
+     560
+    ],
+    "parameters": {},
+    "notes": "Claude",
+    "notesInFlow": true
+   },
+   {
+    "id": "canal-18",
+    "name": "VOS: ¿aprobás el video?",
+    "type": "n8n-nodes-base.if",
+    "typeVersion": 2.2,
+    "position": [
+     1100,
+     560
+    ],
+    "parameters": {
+     "conditions": {
+      "options": {
+       "caseSensitive": true,
+       "leftValue": "",
+       "typeValidation": "strict",
+       "version": 2
+      },
+      "combinator": "and",
+      "conditions": [
+       {
+        "id": "apruebo_video",
+        "leftValue": "={{ $('Respuestas de prueba').first().json.apruebo_video }}",
+        "rightValue": "",
+        "operator": {
+         "type": "boolean",
+         "operation": "true",
+         "singleValue": true
+        }
+       }
+      ]
+     },
+     "options": {}
+    }
+   },
+   {
+    "id": "canal-19",
+    "name": "Corregir el video con tus notas",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     1120,
+     750
+    ],
+    "parameters": {}
+   },
+   {
+    "id": "canal-20",
+    "name": "Preparar el post",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     0,
+     1120
+    ],
+    "parameters": {},
+    "notes": "Claude",
+    "notesInFlow": true
+   },
+   {
+    "id": "canal-21",
+    "name": "VOS: ¿lo publico?",
+    "type": "n8n-nodes-base.if",
+    "typeVersion": 2.2,
+    "position": [
+     220,
+     1120
+    ],
+    "parameters": {
+     "conditions": {
+      "options": {
+       "caseSensitive": true,
+       "leftValue": "",
+       "typeValidation": "strict",
+       "version": 2
+      },
+      "combinator": "and",
+      "conditions": [
+       {
+        "id": "publico",
+        "leftValue": "={{ $('Respuestas de prueba').first().json.publico }}",
+        "rightValue": "",
+        "operator": {
+         "type": "boolean",
+         "operation": "true",
+         "singleValue": true
+        }
+       }
+      ]
+     },
+     "options": {}
+    }
+   },
+   {
+    "id": "canal-22",
+    "name": "Publicar en X",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     440,
+     1120
+    ],
+    "parameters": {}
+   },
+   {
+    "id": "canal-23",
+    "name": "Medir resultados",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     660,
+     1120
+    ],
+    "parameters": {}
+   },
+   {
+    "id": "canal-24",
+    "name": "Queda guardado, sin publicar",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     220,
+     1310
+    ],
+    "parameters": {}
+   },
+   {
+    "id": "cartel-25",
+    "name": "Cartel 25",
+    "type": "n8n-nodes-base.stickyNote",
+    "typeVersion": 1,
+    "position": [
+     610,
+     -60
+    ],
+    "parameters": {
+     "content": "**ACÁ DECIDÍS VOS**",
+     "width": 200,
+     "height": 215,
+     "color": 3
+    }
+   },
+   {
+    "id": "cartel-26",
+    "name": "Cartel 26",
+    "type": "n8n-nodes-base.stickyNote",
+    "typeVersion": 1,
+    "position": [
+     1270,
+     -60
+    ],
+    "parameters": {
+     "content": "**ACÁ DECIDÍS VOS**",
+     "width": 200,
+     "height": 215,
+     "color": 3
+    }
+   },
+   {
+    "id": "cartel-27",
+    "name": "Cartel 27",
+    "type": "n8n-nodes-base.stickyNote",
+    "typeVersion": 1,
+    "position": [
+     1050,
+     500
+    ],
+    "parameters": {
+     "content": "**ACÁ DECIDÍS VOS**",
+     "width": 200,
+     "height": 215,
+     "color": 3
+    }
+   },
+   {
+    "id": "cartel-28",
+    "name": "Cartel 28",
+    "type": "n8n-nodes-base.stickyNote",
+    "typeVersion": 1,
+    "position": [
+     170,
+     1060
+    ],
+    "parameters": {
+     "content": "**ACÁ DECIDÍS VOS**",
+     "width": 200,
+     "height": 215,
+     "color": 3
+    }
+   },
+   {
+    "id": "cartel-29",
+    "name": "Cartel 29",
+    "type": "n8n-nodes-base.stickyNote",
+    "typeVersion": 1,
+    "position": [
+     -460,
+     -140
+    ],
+    "parameters": {
+     "content": "### Cómo leerlo\n**Rojo:** acá decidís vos.\nLa salida **true** es sí; **false** es no.\n\n**Es una maqueta:** los pasos todavía no hacen nada. Para probar otros caminos, cambiá las respuestas en \"Respuestas de prueba\" y tocá \"Execute workflow\".",
+     "width": 360,
+     "height": 300,
+     "color": 5
+    }
+   }
+  ],
+  "connections": {
+   "Empezar": {
+    "main": [
+     [
+      {
+       "node": "Respuestas de prueba",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Respuestas de prueba": {
+    "main": [
+     [
+      {
+       "node": "Traer ideas de la bóveda",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Traer ideas de la bóveda": {
+    "main": [
+     [
+      {
+       "node": "VOS: ¿va esta idea?",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "VOS: ¿va esta idea?": {
+    "main": [
+     [
+      {
+       "node": "Escribir guion y fuentes",
+       "type": "main",
+       "index": 0
+      }
+     ],
+     [
+      {
+       "node": "Guardar la idea para después",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Escribir guion y fuentes": {
+    "main": [
+     [
+      {
+       "node": "Control: ¿pasa las reglas?",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Control: ¿pasa las reglas?": {
+    "main": [
+     [
+      {
+       "node": "VOS: ¿aprobás el guion?",
+       "type": "main",
+       "index": 0
+      }
+     ],
+     [
+      {
+       "node": "Frenar y avisarte",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "VOS: ¿aprobás el guion?": {
+    "main": [
+     [
+      {
+       "node": "Armar escenas",
+       "type": "main",
+       "index": 0
+      }
+     ],
+     [
+      {
+       "node": "Corregir con tus notas",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Armar escenas": {
+    "main": [
+     [
+      {
+       "node": "Generar la voz",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Generar la voz": {
+    "main": [
+     [
+      {
+       "node": "Juntar archivo",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Juntar archivo": {
+    "main": [
+     [
+      {
+       "node": "Exportar el video",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Exportar el video": {
+    "main": [
+     [
+      {
+       "node": "Control del video",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Control del video": {
+    "main": [
+     [
+      {
+       "node": "VOS: ¿aprobás el video?",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "VOS: ¿aprobás el video?": {
+    "main": [
+     [
+      {
+       "node": "Preparar el post",
+       "type": "main",
+       "index": 0
+      }
+     ],
+     [
+      {
+       "node": "Corregir el video con tus notas",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Preparar el post": {
+    "main": [
+     [
+      {
+       "node": "VOS: ¿lo publico?",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "VOS: ¿lo publico?": {
+    "main": [
+     [
+      {
+       "node": "Publicar en X",
+       "type": "main",
+       "index": 0
+      }
+     ],
+     [
+      {
+       "node": "Queda guardado, sin publicar",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Publicar en X": {
+    "main": [
+     [
+      {
+       "node": "Medir resultados",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   }
+  },
+  "settings": {
+   "executionOrder": "v1"
+  },
+  "pinData": {}
+ }
+]

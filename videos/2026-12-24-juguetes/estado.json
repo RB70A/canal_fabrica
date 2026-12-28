@@ -1,1 +1,15 @@
-{"video":"2026-12-24-juguetes","estado":"guion","guion":"guiones/guiones/Juguetes 2005-2015.md","borrador":2}
+{
+ "video": "2026-12-24-juguetes",
+ "estado": "video_ok",
+ "guion": "guiones/guiones/Juguetes 2005-2015.md",
+ "borrador": "version de Agus 2026-12-25",
+ "nota": "render/video-v7.mp4 (4:20): aprobado por Agus el 28/12/2026, con la voz B grave. Agus dio el guion por corroborado el mismo día. No publicar sin su OK expreso. Música propia, de cajita y piano. Las citas quedan a la izquierda en este video; desde el próximo van arriba a la derecha y en APA corto.",
+ "control_escritura": {
+  "guion": {
+   "resultado": "pasa",
+   "huella": "f1362254908c11fd"
+  }
+ },
+ "voz": "b-grave",
+ "idea": "ideas/Idea para guión 2.md"
+}

@@ -7,12 +7,18 @@ Videos para X de análisis político e histórico. Tono sobrio y neutral en la f
 
 Dos formatos (propuesta, falta que Agus la confirme):
 - Ensayo: 3 a 6 minutos, un solo tema.
-- Clip: 20 a 90 segundos, sacado del ensayo, horizontal y vertical.
+- Clip: 30 a 90 segundos, sacado del ensayo, horizontal y vertical.
 
 Reglas de escritura de Agus:
 1. No importa lo que uno dice, importa lo que el otro entiende.
 2. Precisión, corto y contundente.
 3. Sin furcios: ningún dato sin fuente.
+
+Obligatorio: antes de escribir o corregir cualquier texto que se diga o se lea como de una persona (guion, pantalla, título, post), leé `fichas/reglas-escritura.md` y pasá su chequeo final. Vale en todos los niveles.
+
+Antes de escribir o corregir un guion, leé también `fichas/guion-agus.md`: así debe sonar la narración, en todos los niveles. Si chocan, mandan las reglas de escritura.
+
+Gancho, en todo guion: la narración tiene que iniciar inmediatamente con una pregunta que suscite curiosidad o una declaración impactante.
 
 ## Quién hace qué
 - n8n maneja el proceso: disparadores, cola, estados, avisos, publicación, métricas.
@@ -22,17 +28,22 @@ Reglas de escritura de Agus:
 - Hermes, si se suma, solo sube videos ya aprobados, con un único comando cerrado. Sin acceso libre a la cuenta.
 
 ## Estética (ficha 1, basada en la Prueba de estética 3)
-- La filmación y las fotos reales de archivo llevan el peso. Blanco y negro, oscuro, con grano.
+- Mucho archivo gráfico: filmaciones, fotos, diarios, avisos y documentos reales llevan el peso, argentinos siempre que se pueda. Blanco y negro, oscuro, con grano.
 - Fondos plenos rojo oscuro o negro. Un solo acento: rojo. Texto color crema.
 - La imagen cambia cada 1 o 2 segundos cuando el ritmo lo pide. Acercamiento lento, fundidos cortos.
 - Todo lo dibujado parece hecho por una persona no muy talentosa: lápiz, pulso flojo, trazos que no cierran.
+- Lo dibujado se mueve suave, como en la Prueba 3: se traza solo, tiembla apenas y se funde. Dibujar no hace ruido.
+- Calco: el dibujo rastrea la silueta del objeto del que trata el video, y de otros parecidos si son importantes, en fotos y en filmaciones (ahí el dibujo sigue al objeto). Sin abusar. La imagen va en el fondo y el dibujo aparece encima. No tiene que ser exacto: trazos tranquilos, como en la Prueba 3. Nunca se rastrea a una persona. Tampoco paisajes, tomas aéreas ni panorámicas.
 - Una línea dibujada recorre todo el video y une las ideas. Si dos cosas se contraponen, una va arriba y la otra abajo.
-- Subtítulos siempre, porque en X el video arranca en silencio. Los primeros 2 segundos se diseñan aparte.
+- En pantalla, arriba, se cita solo un texto (documento, libro, nota periodística), un programa de televisión o una cuenta de red social. El origen de fotos y filmaciones nunca va en pantalla: va en `material.csv`, en la carpeta del video.
+- Subtítulos siempre, porque en X el video arranca en silencio. Todo video arranca con la portada.
+- Portada: es el primer cuadro del video, ya completa, con el gancho escrito a mano y el título debajo. La voz arranca ahí mismo diciendo el gancho, sin silencio antes, y no lee el título.
 
 Prohibido: piezas que vuelan, rebotan o se acomodan solas; mapas que se parten; papel arrugado; sonido de lápiz; cualquier cosa que parezca hecha por IA. Nada de logos ni material de otros canales.
 
 ## Voz y sonido
-- Voz B, clonada de `voz/voz_B_referencia.wav` con Qwen3-TTS Base. Grave, clara, sobria. Nunca sube al final de la frase: medilo con `voz/pit.py`.
+- Voz: B grave, elegida por Agus el 27/12/2026 (`fichas/voces/voz-b-grave.md`, con la forma de escribir las marcas). Se genera en esta PC. La juzga Agus de oído, en su celular: ninguna medición decide si suena humana. Va al video tal cual, sin cambiarle tono ni velocidad. Sube al final solo en las preguntas. No proponer locutores ni servicios de voz de internet.
+- Música: sale del objeto del guion, con una ambientación propia para cada video (`fichas/musica.md`).
 - Música y efectos sin licencias que reclamen. Guardá link y licencia de cada uno. No repitas siempre el mismo efecto.
 
 ## Carpetas
@@ -48,7 +59,7 @@ idea > guion > verificado > guion_ok > escenas > audio > archivo > render > cont
 Más `frenado`, con el motivo. Cada paso lee y escribe `estado.json`, se puede repetir sin duplicar nada y retoma donde quedó si se corta la luz. Nunca publiques dos veces el mismo video.
 
 ## Cómo se conecta n8n
-n8n corre en Docker. No le des acceso a la consola de la PC. Armá en `taller/` un servicio local chico, solo accesible desde esta máquina y con clave, con una lista cerrada de acciones: guion, verificar, escenas, voz, archivo, render, control, publicar, metricas. n8n llama a esas acciones; el servicio lanza `claude -p` o el programa que corresponda. No abras puertos a internet.
+n8n corre en Docker. No le des acceso a la consola de la PC. Armá en `taller/` un servicio local chico, solo accesible desde esta máquina y con clave, con una lista cerrada de acciones: guion, verificar, escenas, voz, archivo, render, control, publicar, metricas. n8n llama a esas acciones; el servicio lanza `claude -p` o el programa que corresponda. Las acciones que escriben (guion, escenas, publicar) le pasan siempre `fichas/reglas-escritura.md` entero. No abras puertos a internet.
 
 ## Niveles de automatización
 1. Agus aprueba guion y video.
@@ -56,7 +67,7 @@ n8n corre en Docker. No le des acceso a la consola de la PC. Armá en `taller/` 
 3. El guion también se genera solo. Agus recibe un aviso y tiempo para frenarlo.
 Se sube de nivel solo si Agus lo decide. Propuesta: después de 10 videos seguidos sin correcciones. Antes del nivel 3, revisar si X pide la etiqueta de cuenta automatizada.
 
-En todos los niveles: un dato sin fuente frena el video y avisa.
+En todos los niveles: un dato sin fuente frena el video y avisa. Ningún texto llega a la voz ni al post sin pasar el control de `fichas/reglas-escritura.md`.
 
 ## Límites
 - Claves de X y Telegram: en el almacén de credenciales, nunca en la bóveda, en este archivo ni en Git. Las carga Agus.
@@ -80,6 +91,8 @@ Agus define: tono del guion, tema del primer video, nombre/foto/bio de la cuenta
 Falta en el sistema: prueba de voz y render en esta PC, convivencia con juegos, cola y estados, biblioteca de archivo, origen de los temas automáticos, aprendizaje con aprobación, claves aparte, plan para errores ya publicados (cómo se corrige y quién decide si se borra).
 
 ## Herramientas
+Antes de programar una parte del taller o de empezar un video, revisá repos.md. Si hay un candidato para ese paso, proponé probarlo primero. Instalá de a uno, con versión fija y con el OK de Agus.
+
 Empezá con: Viprasol-Tech/claude-video-editing-skills, steveruizok/perfect-freehand, wish-motion/skills (real-music), czlonkowski/n8n-mcp, xdevplatform/xurl.
 Sumá solo si hacen falta: heygen-com/hyperframes o remotion-dev/remotion (uno, no los dos), kepano/obsidian-skills, soundza/soundkit, sergree/matchering, k4yt3x/video2x, m-bain/whisperX, edenfunf/reelmimic, NiazMorshed2007/reanimate, JensHeitmann/youtube-to-agent, mattpocock/skills, garrytan/gstack, backnotprop/pstack, apify/apify-mcp-server.
 Segundo cerebro: patrón LLM Wiki de Karpathy, gist.github.com/karpathy/442a6bf555914893e9891c11519de94f

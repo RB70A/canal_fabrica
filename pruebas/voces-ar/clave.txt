@@ -1,0 +1,7 @@
+Clave de la escucha del 27/12/2026. No abrir antes de elegir.
+1: 07049_a_33
+2: 00610_grave_33
+3: 08784_a_33
+4: 01523_a_31
+5: 08784_grave_33
+6: 00610_a_33

@@ -1,0 +1,57 @@
+{
+ "archivo": "Juguetes 2005-2015.md",
+ "tipo": "guion",
+ "autor": "agus",
+ "huella": "f1362254908c11fd",
+ "vueltas": [
+  {
+   "marcas": [
+    {
+     "regla": 1,
+     "frase": "no era la disponibilidad del producto, la materia prima, los recursos humanos o la logística necesaria para traerlo. Todo eso estaba. Lo único",
+     "marca": "antítesis por negación"
+    },
+    {
+     "regla": 9,
+     "frase": "¿Te acordás de Beyblade?",
+     "marca": "3 frases empiezan con \"te acordás\""
+    }
+   ],
+   "preguntas": [
+    {
+     "numero": 1,
+     "falla": false,
+     "motivo": "Las frases aportan hechos o una idea concreta. El cierre distingue entre quién daba el permiso y quién compraba."
+    },
+    {
+     "numero": 2,
+     "falla": false,
+     "motivo": "El relato avanza en orden, y cada salto (Rasti, los fallos judiciales, la declaración previa, Beyblade) se conecta con las trabas a la importación."
+    },
+    {
+     "numero": 3,
+     "falla": false,
+     "motivo": "Las preguntas con \"te acordás\" forman una sola anáfora de apertura, propia de la narración oral. La antítesis por negación aparece de forma puntual, cerca del final."
+    },
+    {
+     "numero": 4,
+     "falla": false,
+     "motivo": "El párrafo final retoma la idea de las trabas, pero la última línea agrega una vuelta: quien decidía no era quien compraba."
+    },
+    {
+     "numero": 5,
+     "falla": false,
+     "motivo": "\"Un día había. Al otro día, no.\" es una frase corta con ritmo que se apoya en la cita anterior."
+    }
+   ],
+   "fallas": [],
+   "consumo": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 2619,
+    "cache_read_input_tokens": 2708,
+    "output_tokens": 1211
+   }
+  }
+ ],
+ "resultado": "pasa"
+}

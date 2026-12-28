@@ -1,0 +1,5 @@
+has1|31|En dos mil trece, un directivo de la empresa que representaba a Hasbro en Argentina lo explicó así:
+has2|31|En dos mil trece, un directivo de la empresa que representaba a Jásbro en Argentina lo explicó así:
+has3|31|En dos mil trece, un directivo de la empresa que representaba a Jas-bro en Argentina lo explicó así:
+has4|31|En dos mil trece, un directivo de la empresa que representaba a Jassbro en Argentina lo explicó así:
+has5|31|En dos mil trece, un directivo de la empresa que representaba a Hásbro en Argentina lo explicó así:

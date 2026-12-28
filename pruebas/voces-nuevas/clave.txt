@@ -1,0 +1,10 @@
+Clave de la escucha a ciegas del 27/12/2026. No abrir antes de elegir.
+
+Voz 1: qwen_a_31_vox_31.wav
+Voz 2: qwen_a_31_qwen_31.wav
+Voz 3: qwen_c_32_qwen_31.wav
+Voz 4: qwen_b_33_qwen_31.wav
+Voz 5: qwen_b_31_vox_31.wav
+Voz 6: qwen_c_32_vox_31.wav
+Voz 7: vozB_qwen_31.wav
+Voz 8: qwen_b_31_qwen_31.wav
