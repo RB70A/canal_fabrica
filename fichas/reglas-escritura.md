@@ -1,5 +1,7 @@
 # Reglas de escritura humana
 
+Al escribir cualquier texto, estas reglas de estilo son obligatorias e irrenunciables.
+
 Estado: **obligatorias, dadas por Agus el 27/12/2026.** Valen para todas las líneas y todos los niveles.
 Se aplican a todo texto que se diga o se lea como de una persona: guion, texto en pantalla, título y post.
 El texto de las tres primeras secciones es de Agus. Solo él lo cambia.
@@ -39,7 +41,7 @@ Si la respuesta a alguna es sí, reescribí antes de entregar.
 - **Ritmo:** en la narración pesa el ritmo. Un remate que retoma lo dicho vale si la última línea agrega algo (Agus, 27/12/2026, por el cierre de juguetes).
 - **Orden de mando:** ningún dato sin fuente, después estas reglas, después `fichas/guion-agus.md`.
 - **Qué no toca:** citas textuales, nombres, fechas, números ni grado de certeza. Al reescribir no se agrega ningún dato.
-- **Texto escrito por Agus:** se señala lo que choca y decide él.
+- **Texto escrito o editado por Agus:** se revisa igual, pero no se cambia nada. El bot le muestra cada frase que choca, por qué, y qué pondría la IA. Él elige: aprobar como está, cambiar con IA o editar en Obsidian (Agus, 28/12/2026).
 
 ### Control en el taller, antes de la voz
 Programa: `taller/control_escritura.py`. Uso y resultados: `taller/herramientas.md`.

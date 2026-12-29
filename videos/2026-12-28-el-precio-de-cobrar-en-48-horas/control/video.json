@@ -1,0 +1,32 @@
+[
+ {
+  "vuelta": 1,
+  "graves": [],
+  "saber": [
+   "8 filmaciones de 46 imágenes",
+   "1 veces hay dos imágenes de afuera seguidas: 7"
+  ],
+  "malas": [
+   {
+    "escena": 39,
+    "regla": "La ficha dice que es otra cosa",
+    "motivo": "Hospital Fernández, ajeno al PAMI, queda señalado como parte del problema."
+   },
+   {
+    "escena": 62,
+    "regla": "No ayuda a entender la frase",
+    "motivo": "Una puerta cualquiera no muestra nada sobre pagar retornos."
+   }
+  ]
+ },
+ {
+  "vuelta": 2,
+  "graves": [],
+  "saber": [
+   "1 escenas sin imagen",
+   "8 filmaciones de 44 imágenes",
+   "1 veces hay dos imágenes de afuera seguidas: 7"
+  ],
+  "malas": []
+ }
+]

@@ -1,0 +1,1664 @@
+{
+ "objeto": "La factura impaga: el reclamo de la Fundación Favaloro al PAMI y las cartas que lo cuentan",
+ "linea": "Nace subrayando «roban» en la portada. Pasa por la máquina de escribir y las cartas de Favaloro, subraya las pruebas en cada documento y une la factura con el reloj y el buzón. En el tramo final separa la factura que se paga hoy de la que espera siete años, se cierra en el círculo del dinero y sale de él para subrayar la fecha, el monto y el motivo de la demora. Termina al lado del retrato de Favaloro, con los puntos conectados.",
+ "epoca": {
+  "desde": 1993,
+  "hasta": 2000
+ },
+ "personas": [
+  {
+   "nombre": "René Favaloro",
+   "papel": "protagonista"
+  },
+  {
+   "nombre": "Víctor Alderete",
+   "papel": "politica"
+  },
+  {
+   "nombre": "Fernando de la Rúa",
+   "papel": "politica"
+  },
+  {
+   "nombre": "Ángel Tonietto",
+   "papel": "politica"
+  },
+  {
+   "nombre": "Cecilia Felgueras",
+   "papel": "politica"
+  },
+  {
+   "nombre": "Horacio Rodríguez Larreta",
+   "papel": "politica"
+  }
+ ],
+ "portada": {
+  "fondo": "Multitud de un acto peronista de los años 90, de noche y de lejos, oscura y desenfocada, con banderas sin texto legible",
+  "busquedas": [
+   "acto peronista",
+   "Partido Justicialista",
+   "Peronist rally"
+  ],
+  "palabra_subrayada": "roban",
+  "gancho": "¿Cuántas veces escuchaste la frase \"roban, pero hacen\"?",
+  "titulo": "El precio de cobrar en 48 horas"
+ },
+ "escenas": [
+  {
+   "bloque": 0,
+   "empieza": "¿Cuántas veces escuchaste",
+   "idea": "La frase habla de la política y todos la conocemos",
+   "tipo": "foto",
+   "se_ve": "Acto peronista de los años 90 visto de lejos, con multitud y banderas, oscuro y sin carteles legibles",
+   "busquedas": [
+    "acto peronista",
+    "Partido Justicialista"
+   ],
+   "archivos": [
+    "Peronismo y PJ",
+    "Marchas y protestas argentinas"
+   ],
+   "dibujo": "La línea roja nace y subraya «roban» en el título a mano",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 0.0,
+   "hasta": 3.77
+  },
+  {
+   "bloque": 0,
+   "empieza": "Ya sea en un asado",
+   "idea": "Se dice en la mesa, entre amigos y familia",
+   "tipo": "foto",
+   "se_ve": "Asado argentino: parrilla con carne y gente reunida alrededor",
+   "busquedas": [
+    "asado",
+    "parrilla"
+   ],
+   "archivos": [
+    "Campo argentino"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 3.77,
+   "hasta": 5.13
+  },
+  {
+   "bloque": 0,
+   "empieza": "en un taxi",
+   "idea": "También se escucha en la calle, de boca de cualquiera",
+   "tipo": "foto",
+   "se_ve": "Taxis negros y amarillos andando por una avenida de Buenos Aires en los años 90 o 2000",
+   "busquedas": [
+    "taxi Buenos Aires",
+    "taxi"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 5.13,
+   "hasta": 8.79
+  },
+  {
+   "bloque": 0,
+   "empieza": "como quien acepta",
+   "idea": "El robo se toma como algo inevitable, como el clima",
+   "tipo": "foto",
+   "se_ve": "Lluvia sobre una calle porteña, gente con paraguas que sigue caminando",
+   "busquedas": [
+    "lluvia Buenos Aires",
+    "Buenos Aires rain"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 8.79,
+   "hasta": 11.73
+  },
+  {
+   "bloque": 1,
+   "empieza": "En 2013 la Universidad",
+   "idea": "Una universidad argentina midió cuánto se acepta la corrupción",
+   "tipo": "dibujo",
+   "se_ve": "Edificio de la Universidad de Belgrano, en Buenos Aires",
+   "busquedas": [
+    "Universidad de Belgrano",
+    "Belgrano"
+   ],
+   "archivos": [
+    "Calles de Buenos Aires"
+   ],
+   "dibujo": "Una hoja de encuesta a mano sobre rojo pleno, con una pregunta y casillas; las cruces se van marcando una por una",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 11.73,
+   "hasta": 16.03
+  },
+  {
+   "bloque": 1,
+   "empieza": "el 55 por ciento",
+   "idea": "Más de la mitad toleraba al corrupto si había bonanza",
+   "tipo": "documento",
+   "se_ve": "Nota de Sitio Andino del 4 de junio de 2013 sobre la encuesta, en el pasaje que da el 55 por ciento que aceptaría a un político corrupto si mejora la economía",
+   "busquedas": [
+    "encuesta corrupción Belgrano",
+    "Sitio Andino corrupción"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase completa del 55 por ciento",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "(Sitio Andino, 2013)",
+   "color": false,
+   "personas": [],
+   "desde": 16.03,
+   "hasta": 21.09
+  },
+  {
+   "bloque": 1,
+   "empieza": "y el 40 por ciento",
+   "idea": "Los que lo rechazaban eran menos",
+   "tipo": "filmacion",
+   "se_ve": "Peatones que se cruzan en la calle Florida, en Buenos Aires, vistos de lejos",
+   "busquedas": [
+    "calle Florida",
+    "Buenos Aires pedestrians"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "40 por ciento",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 21.09,
+   "hasta": 23.75
+  },
+  {
+   "bloque": 2,
+   "empieza": "Dos investigadores estudiaron",
+   "idea": "El mismo fenómeno se estudió en un estado de Brasil",
+   "tipo": "foto",
+   "se_ve": "Vista de Recife, capital de Pernambuco, alrededor del año 2000",
+   "busquedas": [
+    "Recife Pernambuco",
+    "Recife city"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 23.75,
+   "hasta": 29.27
+  },
+  {
+   "bloque": 2,
+   "empieza": "donde existe la misma frase",
+   "idea": "La frase también existe en portugués: «rouba, mas faz»",
+   "tipo": "documento",
+   "se_ve": "Primera página del estudio de Pereira y Melo en Latin American Research Review, con el título que incluye «Rouba, mas faz»",
+   "busquedas": [
+    "Pereira Melo reelecting",
+    "rouba mas faz"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya «Rouba, mas faz» en el título",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "(Pereira y Melo, 2015)",
+   "color": false,
+   "personas": [],
+   "desde": 29.27,
+   "hasta": 31.99
+  },
+  {
+   "bloque": 2,
+   "empieza": "la corrupción le restaba",
+   "idea": "En las urnas, el votante castigaba al corrupto",
+   "tipo": "foto",
+   "se_ve": "Votantes que ponen el sobre en la urna en una escuela argentina",
+   "busquedas": [
+    "urna",
+    "elecciones",
+    "voto"
+   ],
+   "archivos": [
+    "Política argentina"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 31.99,
+   "hasta": 35.75
+  },
+  {
+   "bloque": 2,
+   "empieza": "ese castigo desaparecía",
+   "idea": "Con más obra a la vista, el castigo se borraba",
+   "tipo": "foto",
+   "se_ve": "Obra pública argentina: máquinas que pavimentan una calle o una ruta",
+   "busquedas": [
+    "obra pública",
+    "pavimentación"
+   ],
+   "archivos": [
+    "Gobierno argentino",
+    "Argentina oficial"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 35.75,
+   "hasta": 39.91
+  },
+  {
+   "bloque": 3,
+   "empieza": "A mí me parece",
+   "idea": "Quien defiende la frase recibe algo de esa política",
+   "tipo": "filmacion",
+   "se_ve": "Acto del Partido Justicialista de los años 90, con bombos y banderas, visto de lejos",
+   "busquedas": [
+    "acto justicialista",
+    "Peronist rally Argentina"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 39.91,
+   "hasta": 45.2
+  },
+  {
+   "bloque": 3,
+   "empieza": "La premisa es",
+   "idea": "El favor recibido tapa lo que falta",
+   "tipo": "foto",
+   "se_ve": "Local partidario peronista, una unidad básica de barrio con los retratos de Perón y Evita",
+   "busquedas": [
+    "unidad básica",
+    "peronismo"
+   ],
+   "archivos": [
+    "Peronismo y PJ",
+    "Perón"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 45.2,
+   "hasta": 48.88
+  },
+  {
+   "bloque": 3,
+   "empieza": "Y mientras algo me llegue",
+   "idea": "Cada uno mira su lugar en la fila y calla",
+   "tipo": "filmacion",
+   "se_ve": "Fila larga de gente que espera en una vereda de Buenos Aires",
+   "busquedas": [
+    "fila Buenos Aires",
+    "Argentina people queue"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 48.88,
+   "hasta": 51.54
+  },
+  {
+   "bloque": 3,
+   "empieza": "quién se quedó sin",
+   "idea": "Siempre hay alguien que se queda sin lo suyo",
+   "tipo": "foto",
+   "se_ve": "Jubilados argentinos que esperan atención en un hospital público",
+   "busquedas": [
+    "jubilados",
+    "sala de espera"
+   ],
+   "archivos": [
+    "Hospitales argentinos",
+    "Salud argentina"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 51.54,
+   "hasta": 54.1
+  },
+  {
+   "bloque": 4,
+   "empieza": "Esta es la historia",
+   "idea": "Este es el hombre que hizo la pregunta incómoda",
+   "tipo": "foto",
+   "se_ve": "Retrato de René Favaloro de los años 90, serio, de guardapolvo o de traje, solo en el cuadro",
+   "busquedas": [
+    "René Favaloro",
+    "Favaloro"
+   ],
+   "archivos": [
+    "Salud argentina",
+    "Argentina histórica"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [
+    "René Favaloro"
+   ],
+   "desde": 54.1,
+   "hasta": 60.32
+  },
+  {
+   "bloque": 5,
+   "empieza": "El 14 de agosto",
+   "idea": "Todo empieza con una carta fechada",
+   "tipo": "filmacion",
+   "se_ve": "Máquina de escribir grande y entera sobre una mesa, con el carro que avanza despacio mientras se escribe una carta, sin texto legible",
+   "busquedas": [
+    "máquina de escribir",
+    "typewriter typing"
+   ],
+   "archivos": [
+    "Gobierno de Estados Unidos"
+   ],
+   "dibujo": "",
+   "calco": "máquina de escribir",
+   "en_pantalla": "14 de agosto de 1997",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 60.32,
+   "hasta": 63.41
+  },
+  {
+   "bloque": 5,
+   "empieza": "René Favaloro, el creador",
+   "idea": "Quien reclama es el cirujano que cambió la cardiología",
+   "tipo": "filmacion",
+   "se_ve": "Favaloro en el quirófano o explicando el bypass con un corazón o una pizarra",
+   "busquedas": [
+    "Favaloro bypass",
+    "Favaloro surgeon"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [
+    "René Favaloro"
+   ],
+   "desde": 63.41,
+   "hasta": 67.65
+  },
+  {
+   "bloque": 5,
+   "empieza": "a Víctor Alderete",
+   "idea": "El destinatario era quien manejaba el PAMI",
+   "tipo": "foto",
+   "se_ve": "Víctor Alderete en su época de interventor del PAMI, a fines de los 90",
+   "busquedas": [
+    "Víctor Alderete",
+    "Alderete PAMI"
+   ],
+   "archivos": [
+    "Gobierno argentino"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [
+    "Víctor Alderete"
+   ],
+   "desde": 67.65,
+   "hasta": 71.18
+  },
+  {
+   "bloque": 6,
+   "empieza": "La obra social de",
+   "idea": "El deudor es la obra social de los jubilados",
+   "tipo": "foto",
+   "se_ve": "Fachada de un edificio del PAMI en Buenos Aires",
+   "busquedas": [
+    "PAMI",
+    "edificio PAMI"
+   ],
+   "archivos": [
+    "Salud argentina",
+    "Gobierno argentino"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 71.18,
+   "hasta": 72.67
+  },
+  {
+   "bloque": 6,
+   "empieza": "le debía plata a",
+   "idea": "El acreedor es un hospital que ya había atendido",
+   "tipo": "foto",
+   "se_ve": "Edificio de la Fundación Favaloro sobre la avenida Belgrano",
+   "busquedas": [
+    "Fundación Favaloro",
+    "Favaloro"
+   ],
+   "archivos": [
+    "Hospitales argentinos",
+    "Salud argentina"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 72.67,
+   "hasta": 74.25
+  },
+  {
+   "bloque": 6,
+   "empieza": "y Favaloro contaba",
+   "idea": "Favaloro lo denuncia con su propia voz",
+   "tipo": "filmacion",
+   "se_ve": "Favaloro habla en una entrevista de los años 90, en primer plano",
+   "busquedas": [
+    "Favaloro entrevista",
+    "Favaloro interview"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [
+    "René Favaloro"
+   ],
+   "desde": 74.25,
+   "hasta": 79.79
+  },
+  {
+   "bloque": 6,
+   "empieza": "cómo cobrar en 24",
+   "idea": "Existía un atajo para cobrar enseguida",
+   "tipo": "documento",
+   "se_ve": "Página/12 del 13 de septiembre de 2000, texto de la carta de 1997, en el pasaje de las 24 o 48 horas",
+   "busquedas": [
+    "carta Favaloro Alderete",
+    "Página/12 Favaloro"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase completa de las 24 o 48 horas",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "(Página/12, 2000)",
+   "color": false,
+   "personas": [],
+   "desde": 79.79,
+   "hasta": 83.33
+  },
+  {
+   "bloque": 7,
+   "empieza": "Había que \"ponerse\"",
+   "idea": "El atajo tenía tarifa: una parte de lo cobrado",
+   "tipo": "dibujo",
+   "se_ve": "Dos pilas de billetes a mano sobre rojo pleno, una por cada vez, con la porción que se saca de cada una",
+   "busquedas": [],
+   "archivos": [],
+   "dibujo": "El lápiz crema traza una pila de billetes y al lado «30 por ciento», después otra y al lado «18»; la línea roja separa la porción que se va de cada pila y une las dos",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 83.33,
+   "hasta": 89.48
+  },
+  {
+   "bloque": 8,
+   "empieza": "Alderete le contestó",
+   "idea": "El funcionario responde rápido y por escrito",
+   "tipo": "foto",
+   "se_ve": "Carta o expediente con sello o firma, o una oficina pública argentina; nunca la cara de otra persona",
+   "busquedas": [
+    "carta",
+    "escritorio",
+    "sello"
+   ],
+   "archivos": [
+    "Economía argentina"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 89.48,
+   "hasta": 92.3
+  },
+  {
+   "bloque": 8,
+   "empieza": "rechazó sus afirmaciones",
+   "idea": "La respuesta oficial niega lo que decía Favaloro",
+   "tipo": "documento",
+   "se_ve": "Página/12 del 13 de septiembre de 2000, en el pasaje de la respuesta del 19 de agosto donde Alderete rechaza las afirmaciones",
+   "busquedas": [
+    "respuesta Alderete Favaloro",
+    "Página/12 Alderete"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase del rechazo",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "(Página/12, 2000)",
+   "color": false,
+   "personas": [],
+   "desde": 92.3,
+   "hasta": 95.16
+  },
+  {
+   "bloque": 8,
+   "empieza": "de los 2.800.000 pesos",
+   "idea": "Lo reclamado era trabajo médico ya hecho",
+   "tipo": "filmacion",
+   "se_ve": "Equipo de cirugía que opera en un quirófano argentino de los años 90, sin mostrar heridas",
+   "busquedas": [
+    "quirófano",
+    "Argentina heart surgery"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "2.800.000 pesos",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 95.16,
+   "hasta": 99.2
+  },
+  {
+   "bloque": 8,
+   "empieza": "una consultora aconsejaba",
+   "idea": "Le reconocían menos de un tercio de lo reclamado",
+   "tipo": "dibujo",
+   "se_ve": "Dos barras a mano sobre rojo pleno: arriba la larga, lo reclamado; abajo la corta, lo aconsejado",
+   "busquedas": [],
+   "archivos": [],
+   "dibujo": "El lápiz crema traza arriba una barra larga con «2.800.000» y abajo una corta con «887.000»; la línea roja marca el tramo que falta entre las dos",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 99.2,
+   "hasta": 103.8
+  },
+  {
+   "bloque": 8,
+   "empieza": "Entre 1998 y 1999",
+   "idea": "Pasan dos años más hasta cobrar una parte",
+   "tipo": "filmacion",
+   "se_ve": "Frente del Banco Nación junto a Plaza de Mayo, a fines de los 90, con gente y colectivos que pasan",
+   "busquedas": [
+    "Banco Nación",
+    "Buenos Aires bank street"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "1998 y 1999",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 103.8,
+   "hasta": 107.3
+  },
+  {
+   "bloque": 8,
+   "empieza": "la Fundación cobró cerca",
+   "idea": "Cobró solo una parte de lo que reclamaba",
+   "tipo": "documento",
+   "se_ve": "Página/12 del 31 de julio de 2000, en el pasaje sobre los 880.000 pesos cobrados entre 1998 y 1999",
+   "busquedas": [
+    "Favaloro deuda PAMI",
+    "Página/12 Fundación Favaloro"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase de los 880.000 pesos",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "(Página/12, 2000)",
+   "color": false,
+   "personas": [],
+   "desde": 107.3,
+   "hasta": 111.74
+  },
+  {
+   "bloque": 8,
+   "empieza": "El resto quedó",
+   "idea": "La diferencia queda trabada entre papeles",
+   "tipo": "foto",
+   "se_ve": "Pila de expedientes atados, grande y entera, sobre un escritorio de una oficina pública argentina",
+   "busquedas": [
+    "expedientes",
+    "archivo expedientes"
+   ],
+   "archivos": [
+    "Gobierno argentino",
+    "Argentina histórica"
+   ],
+   "dibujo": "",
+   "calco": "pila de expedientes",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 111.74,
+   "hasta": 114.64
+  },
+  {
+   "bloque": 9,
+   "empieza": "El reclamo seguía abierto",
+   "idea": "Cambia el gobierno y la deuda sigue ahí",
+   "tipo": "filmacion",
+   "se_ve": "Plaza de Mayo y Casa Rosada a fines de los 90, con gente que pasa",
+   "busquedas": [
+    "Casa Rosada",
+    "Plaza de Mayo 1999"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "diciembre de 1999",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 114.64,
+   "hasta": 118.63
+  },
+  {
+   "bloque": 9,
+   "empieza": "cuando Fernando de la Rúa",
+   "idea": "El nuevo presidente toma el control del PAMI",
+   "tipo": "filmacion",
+   "se_ve": "Fernando de la Rúa en un acto oficial, al comienzo de su presidencia",
+   "busquedas": [
+    "De la Rúa",
+    "De la Rua president"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [
+    "Fernando de la Rúa"
+   ],
+   "desde": 118.63,
+   "hasta": 120.93
+  },
+  {
+   "bloque": 9,
+   "empieza": "y puso al frente",
+   "idea": "La intervención del PAMI quedó anunciada en los diarios",
+   "tipo": "documento",
+   "se_ve": "La Nación del 14 de diciembre de 1999, titular y pasaje sobre la intervención al PAMI",
+   "busquedas": [
+    "intervención PAMI 1999",
+    "La Nación PAMI"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase que anuncia la intervención",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "(La Nación, 1999)",
+   "color": false,
+   "personas": [],
+   "desde": 120.93,
+   "hasta": 123.23
+  },
+  {
+   "bloque": 9,
+   "empieza": "Ángel Tonietto, Cecilia Felgueras",
+   "idea": "Estas tres personas pasan a tener la decisión",
+   "tipo": "collage",
+   "se_ve": "Tonietto, Felgueras y Rodríguez Larreta recortados uno al lado del otro, en el orden en que se los nombra, con fotos de alrededor de 2000",
+   "busquedas": [
+    "Cecilia Felgueras",
+    "Rodríguez Larreta",
+    "Ángel Tonietto"
+   ],
+   "archivos": [
+    "Gobierno argentino"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [
+    "Ángel Tonietto",
+    "Cecilia Felgueras",
+    "Horacio Rodríguez Larreta"
+   ],
+   "desde": 123.23,
+   "hasta": 127.49
+  },
+  {
+   "bloque": 9,
+   "empieza": "Eran facturas de entre",
+   "idea": "Se discutían facturas que ya eran viejas",
+   "tipo": "dibujo",
+   "se_ve": "Una factura argentina de papel de los años 90, entera y vista de frente, sin datos personales legibles",
+   "busquedas": [
+    "factura",
+    "factura argentina"
+   ],
+   "archivos": [
+    "Comercios argentinos",
+    "Argentina histórica"
+   ],
+   "dibujo": "Una lista a mano sobre rojo pleno: tres facturas viejas, una debajo de la otra, con 1993, 1994 y 1995; ninguna tiene tilde",
+   "calco": "",
+   "en_pantalla": "1993 y 1995",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 127.49,
+   "hasta": 132.25
+  },
+  {
+   "bloque": 9,
+   "empieza": "y ahora la respuesta",
+   "idea": "La respuesta estaba en manos de los nuevos interventores",
+   "tipo": "documento",
+   "se_ve": "La Nación del 2 de diciembre de 2000, en el pasaje que nombra a los tres primeros interventores designados por el Gobierno",
+   "busquedas": [
+    "interventores PAMI 2000",
+    "La Nación interventores"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase que nombra a los interventores",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "(La Nación, 2000)",
+   "color": false,
+   "personas": [],
+   "desde": 132.25,
+   "hasta": 135.39
+  },
+  {
+   "bloque": 10,
+   "empieza": "La revisión contable se",
+   "idea": "Recién en julio de 2000 revisaron las cuentas",
+   "tipo": "documento",
+   "se_ve": "La Nación del 4 de agosto de 2000, en el pasaje sobre la verificación contable del 18 de julio",
+   "busquedas": [
+    "negociación PAMI Favaloro",
+    "La Nación Favaloro"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase del 18 de julio",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "(La Nación, 2000)",
+   "color": false,
+   "personas": [],
+   "desde": 135.39,
+   "hasta": 140.31
+  },
+  {
+   "bloque": 10,
+   "empieza": "algunas de esas facturas",
+   "idea": "Siete años de espera acumulados en un estante",
+   "tipo": "filmacion",
+   "se_ve": "Estantes llenos de carpetas en un archivo público argentino, recorridos despacio",
+   "busquedas": [
+    "archivo público",
+    "archive shelves files"
+   ],
+   "archivos": [
+    "Gobierno de Estados Unidos"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "siete años",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 140.31,
+   "hasta": 143.73
+  },
+  {
+   "bloque": 11,
+   "empieza": "El PAMI era una",
+   "idea": "La deuda venía también de otros lados",
+   "tipo": "filmacion",
+   "se_ve": "Entrada y pasillos de un hospital de Buenos Aires con gente que circula",
+   "busquedas": [
+    "hospital Buenos Aires",
+    "Argentina hospital"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 143.73,
+   "hasta": 146.22
+  },
+  {
+   "bloque": 11,
+   "empieza": "En junio de ese año",
+   "idea": "Favaloro puso por escrito el tamaño total de la deuda",
+   "tipo": "documento",
+   "se_ve": "Página/12 del 31 de julio de 2000, en el pasaje de la carta del 22 de junio que habla de unos 18 millones de dólares, distinto del que ya se mostró",
+   "busquedas": [
+    "carta junio Favaloro",
+    "Favaloro 18 millones"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase de los 18 millones",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "(Página/12, 2000)",
+   "color": false,
+   "personas": [],
+   "desde": 146.22,
+   "hasta": 150.76
+  },
+  {
+   "bloque": 11,
+   "empieza": "a su Fundación",
+   "idea": "Toda esa deuda recaía sobre un solo hospital",
+   "tipo": "foto",
+   "se_ve": "Hall, sala o cartel de entrada de la Fundación Favaloro, en una foto distinta de la fachada ya mostrada",
+   "busquedas": [
+    "Fundación Favaloro",
+    "Instituto Cardiología"
+   ],
+   "archivos": [
+    "Hospitales argentinos",
+    "Salud argentina"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 150.76,
+   "hasta": 153.0
+  },
+  {
+   "bloque": 11,
+   "empieza": "corresponderían a obras sociales",
+   "idea": "Buena parte la debían obras sociales de sindicatos",
+   "tipo": "foto",
+   "se_ve": "Sede de la CGT en la calle Azopardo, en Buenos Aires",
+   "busquedas": [
+    "CGT",
+    "sede sindical"
+   ],
+   "archivos": [
+    "Sindicatos argentinos"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 153.0,
+   "hasta": 155.34
+  },
+  {
+   "bloque": 11,
+   "empieza": "y empresas de medicina prepaga",
+   "idea": "Las empresas privadas de salud también debían",
+   "tipo": "foto",
+   "se_ve": "Fachada de un sanatorio privado de Buenos Aires, sin marca destacada",
+   "busquedas": [
+    "sanatorio",
+    "clínica privada"
+   ],
+   "archivos": [
+    "Hospitales argentinos",
+    "Salud argentina"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 155.34,
+   "hasta": 158.12
+  },
+  {
+   "bloque": 12,
+   "empieza": "El 29 de julio",
+   "idea": "El país pierde a Favaloro",
+   "tipo": "foto",
+   "se_ve": "Retrato quieto y digno de Favaloro, mirando a cámara o de perfil, distinto del primero",
+   "busquedas": [
+    "Favaloro retrato",
+    "René Favaloro"
+   ],
+   "archivos": [
+    "Salud argentina",
+    "Argentina histórica"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [
+    "René Favaloro"
+   ],
+   "desde": 158.12,
+   "hasta": 162.13
+  },
+  {
+   "bloque": 12,
+   "empieza": "Dejó una carta en",
+   "idea": "En su última carta vuelve a la deuda del PAMI",
+   "tipo": "documento",
+   "se_ve": "Texto de la carta final publicado por Infobae el 29 de julio de 2020, solo el pasaje de la deuda del PAMI de 1.900.000 pesos, sin título ni fotos de la nota",
+   "busquedas": [
+    "carta final Favaloro",
+    "Infobae Favaloro"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase de la deuda del PAMI",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "(Infobae, 2020)",
+   "color": false,
+   "personas": [],
+   "desde": 162.13,
+   "hasta": 168.55
+  },
+  {
+   "bloque": 12,
+   "empieza": "la habrían cobrado en",
+   "idea": "Lo que tardó años podía resolverse en dos días",
+   "tipo": "filmacion",
+   "se_ve": "Reloj de pared redondo, grande y entero, con las agujas que avanzan",
+   "busquedas": [
+    "reloj de pared",
+    "wall clock"
+   ],
+   "archivos": [
+    "Prelinger",
+    "Gobierno de Estados Unidos"
+   ],
+   "dibujo": "",
+   "calco": "reloj",
+   "en_pantalla": "48 horas",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 168.55,
+   "hasta": 170.47
+  },
+  {
+   "bloque": 12,
+   "empieza": "si hubieran aceptado los",
+   "idea": "La condición para cobrar era pagar el retorno",
+   "tipo": "documento",
+   "se_ve": "Carta final en Infobae, 2020, en el renglón siguiente, el que habla de aceptar los retornos",
+   "busquedas": [
+    "carta Favaloro retornos",
+    "Infobae carta Favaloro"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase de los retornos",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "(Infobae, 2020)",
+   "color": false,
+   "personas": [],
+   "desde": 170.47,
+   "hasta": 174.13
+  },
+  {
+   "bloque": 13,
+   "empieza": "También hablaba de sindicalistas",
+   "idea": "La denuncia alcanzaba al mundo sindical",
+   "tipo": "filmacion",
+   "se_ve": "Marcha sindical de los años 90 con banderas gremiales y bombos, de lejos y sin caras reconocibles",
+   "busquedas": [
+    "marcha CGT",
+    "Argentina union march"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 174.13,
+   "hasta": 177.95
+  },
+  {
+   "bloque": 13,
+   "empieza": "y de médicos que",
+   "idea": "También señalaba a colegas que cobraban por derivar",
+   "tipo": "documento",
+   "se_ve": "Carta final publicada por Infobae el 9 de octubre de 2013, solo el pasaje sobre los retornos a médicos por derivar pacientes",
+   "busquedas": [
+    "última carta Favaloro",
+    "Infobae 2013 Favaloro"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase sobre los médicos",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "(Infobae, 2013)",
+   "color": false,
+   "personas": [],
+   "desde": 177.95,
+   "hasta": 181.84
+  },
+  {
+   "bloque": 14,
+   "empieza": "Contaba que había mandado",
+   "idea": "Pidió ayuda por carta a todos los que podían darla",
+   "tipo": "foto",
+   "se_ve": "Buzón rojo del Correo Argentino, entero y grande, en una vereda",
+   "busquedas": [
+    "buzón",
+    "correo argentino"
+   ],
+   "archivos": [
+    "Calles de Buenos Aires",
+    "Argentina histórica"
+   ],
+   "dibujo": "",
+   "calco": "buzón",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 181.84,
+   "hasta": 184.63
+  },
+  {
+   "bloque": 14,
+   "empieza": "a entidades nacionales, provinciales",
+   "idea": "Nadie le contestó",
+   "tipo": "documento",
+   "se_ve": "Carta final en Infobae, 2020, en el pasaje de las cartas desesperadas a entidades nacionales, provinciales y empresarios",
+   "busquedas": [
+    "cartas desesperadas Favaloro",
+    "Infobae Favaloro"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase completa hasta «sin recibir respuesta»",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "(Infobae, 2020)",
+   "color": false,
+   "personas": [],
+   "desde": 184.63,
+   "hasta": 190.09
+  },
+  {
+   "bloque": 14,
+   "empieza": "Escribió: \"A mí me",
+   "idea": "Un hombre íntegro se declara vencido por la corrupción",
+   "tipo": "documento",
+   "se_ve": "Carta final en Infobae, 2020, en el renglón «A mí me ha derrotado esta sociedad corrupta que todo lo controla»",
+   "busquedas": [
+    "sociedad corrupta Favaloro",
+    "carta Favaloro"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase entera",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "(Infobae, 2020)",
+   "color": false,
+   "personas": [],
+   "desde": 190.09,
+   "hasta": 195.91
+  },
+  {
+   "bloque": 15,
+   "empieza": "Yo leo esa carta",
+   "idea": "La carta apunta a la política",
+   "tipo": "filmacion",
+   "se_ve": "Congreso o acto partidario del Partido Justicialista de los años 90, palco y público vistos de lejos",
+   "busquedas": [
+    "congreso justicialista",
+    "Peronism Argentina 1990s"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 195.91,
+   "hasta": 198.99
+  },
+  {
+   "bloque": 15,
+   "empieza": "que tuvo el reclamo",
+   "idea": "La política tuvo años para resolverlo y no lo hizo",
+   "tipo": "foto",
+   "se_ve": "Sede del Partido Justicialista en la calle Matheu, con el escudo en la fachada",
+   "busquedas": [
+    "sede PJ",
+    "Partido Justicialista"
+   ],
+   "archivos": [
+    "Peronismo y PJ"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 198.99,
+   "hasta": 202.61
+  },
+  {
+   "bloque": 15,
+   "empieza": "Dejar esperando a un",
+   "idea": "Mientras no pagan, el hospital sigue atendiendo",
+   "tipo": "foto",
+   "se_ve": "Médicos y enfermeras que trabajan en una sala de un hospital argentino",
+   "busquedas": [
+    "médicos hospital",
+    "Argentina doctors hospital"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 202.61,
+   "hasta": 205.85
+  },
+  {
+   "bloque": 15,
+   "empieza": "y para mí esa decisión",
+   "idea": "El peso de esa espera cayó sobre una persona",
+   "tipo": "foto",
+   "se_ve": "Favaloro solo, pensativo, en su despacho o en un pasillo de la Fundación",
+   "busquedas": [
+    "Favaloro Fundación",
+    "doctor Favaloro"
+   ],
+   "archivos": [
+    "Salud argentina"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [
+    "René Favaloro"
+   ],
+   "desde": 205.85,
+   "hasta": 210.02
+  },
+  {
+   "bloque": 16,
+   "empieza": "Lo que quedó escrito",
+   "idea": "Queda registrado cómo funcionaba el pedido de retornos",
+   "tipo": "documento",
+   "se_ve": "Diario Río Negro del 14 de septiembre de 2000, en el pasaje que cuenta la carta de 1997 por los pedidos de retornos",
+   "busquedas": [
+    "Río Negro Favaloro",
+    "retornos PAMI"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase sobre los pedidos de retornos",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "(Río Negro, 2000)",
+   "color": false,
+   "personas": [],
+   "desde": 210.02,
+   "hasta": 215.79
+  },
+  {
+   "bloque": 16,
+   "empieza": "Pensá en una oficina",
+   "idea": "Una oficina administra la plata de los jubilados",
+   "tipo": "foto",
+   "se_ve": "Oficina pública o ventanilla argentina de los años 90 o 2000, o el frente de un edificio donde se hacen trámites",
+   "busquedas": [
+    "oficina",
+    "ANSES",
+    "correo"
+   ],
+   "archivos": [
+    "Economía argentina"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 215.79,
+   "hasta": 218.53
+  },
+  {
+   "bloque": 16,
+   "empieza": "y decide a quién",
+   "idea": "Quien decide el orden de pago tiene el poder",
+   "tipo": "dibujo",
+   "se_ve": "Dos facturas iguales a mano sobre rojo pleno que salen de una ventanilla: una por arriba, otra por abajo",
+   "busquedas": [],
+   "archivos": [],
+   "dibujo": "El lápiz crema traza una ventanilla y dos facturas iguales; arriba un camino corto con «hoy», abajo uno largo con «siete años»; la línea roja recorre los dos",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 218.53,
+   "hasta": 223.27
+  },
+  {
+   "bloque": 17,
+   "empieza": "Si nadie de afuera",
+   "idea": "Desde afuera no se ve cómo se decide",
+   "tipo": "foto",
+   "se_ve": "Puerta cerrada o pasillo vacío de un ministerio u oficina pública de Buenos Aires",
+   "busquedas": [
+    "ministerio",
+    "edificio público"
+   ],
+   "archivos": [
+    "Gobierno argentino",
+    "Calles de Buenos Aires"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 223.27,
+   "hasta": 227.47
+  },
+  {
+   "bloque": 17,
+   "empieza": "la demora empieza a",
+   "idea": "Apurar un pago se vuelve algo que se vende",
+   "tipo": "dibujo",
+   "se_ve": "Fajo de pesos argentinos de los años 90, grande y entero, que alguien cuenta despacio",
+   "busquedas": [
+    "billetes pesos",
+    "Argentine pesos counting"
+   ],
+   "archivos": [],
+   "dibujo": "Un fajo de billetes a mano sobre rojo pleno que pasa de una mano a otra por una ventanilla",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 227.47,
+   "hasta": 230.07
+  },
+  {
+   "bloque": 17,
+   "empieza": "Pero el que paga",
+   "idea": "Al que paga el retorno se le abren las puertas",
+   "tipo": "dibujo",
+   "se_ve": "Puerta o entrada de un edificio público del centro porteño",
+   "busquedas": [
+    "puerta",
+    "ministerio",
+    "edificio público"
+   ],
+   "archivos": [
+    "Gobierno argentino"
+   ],
+   "dibujo": "El lápiz crema traza una puerta cerrada que se abre de a poco cuando el billete llega al umbral; la línea roja entra por la puerta",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 230.07,
+   "hasta": 232.81
+  },
+  {
+   "bloque": 17,
+   "empieza": "y el que lo recibe",
+   "idea": "El que se beneficia usa la frase como excusa",
+   "tipo": "dibujo",
+   "se_ve": "Bombos y banderas con el escudo justicialista en un festejo, de cerca y sin caras reconocibles",
+   "busquedas": [
+    "bombo peronista",
+    "escudo justicialista"
+   ],
+   "archivos": [
+    "Peronismo y PJ",
+    "Marchas y protestas argentinas"
+   ],
+   "dibujo": "El lápiz crema traza una mano que recibe un billete y, al lado, un globo de historieta vacío que sale de esa misma persona; la línea roja une la mano con el globo",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 232.81,
+   "hasta": 237.91
+  },
+  {
+   "bloque": 18,
+   "empieza": "Por eso, en mi opinión",
+   "idea": "El daño alcanza a todos, también al que no opina",
+   "tipo": "filmacion",
+   "se_ve": "Multitud que baja del tren en Constitución o Retiro en hora pico",
+   "busquedas": [
+    "estación Constitución",
+    "Buenos Aires train station"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 237.91,
+   "hasta": 244.45
+  },
+  {
+   "bloque": 18,
+   "empieza": "El que la dice",
+   "idea": "Defender la frase es defender la parte propia",
+   "tipo": "foto",
+   "se_ve": "Monumento o mural de Perón y Evita en un barrio, con gente que pasa",
+   "busquedas": [
+    "mural Evita",
+    "monumento Perón"
+   ],
+   "archivos": [
+    "Perón",
+    "Peronismo y PJ"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 244.45,
+   "hasta": 246.49
+  },
+  {
+   "bloque": 18,
+   "empieza": "y acepta que la cuenta",
+   "idea": "La cuenta la termina pagando el más débil",
+   "tipo": "foto",
+   "se_ve": "Marcha de jubilados frente al Congreso en los años 90",
+   "busquedas": [
+    "marcha jubilados",
+    "jubilados Congreso"
+   ],
+   "archivos": [
+    "Marchas y protestas argentinas"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 246.49,
+   "hasta": 249.61
+  },
+  {
+   "bloque": 19,
+   "empieza": "La ruta del dinero",
+   "idea": "La plata gira siempre entre los mismos",
+   "tipo": "dibujo",
+   "se_ve": "Círculo a mano sobre rojo pleno: oficina, factura, billetes y mano que recibe, unidos en ronda",
+   "busquedas": [],
+   "archivos": [],
+   "dibujo": "El lápiz crema traza una oficina, una factura, un fajo y una mano abierta; la línea roja los une en un círculo que vuelve a la oficina, y afuera queda un hospital sin conectar",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 249.61,
+   "hasta": 254.96
+  },
+  {
+   "bloque": 19,
+   "empieza": "a nuestros probos",
+   "idea": "Los honestos quedan afuera de ese círculo",
+   "tipo": "foto",
+   "se_ve": "Favaloro con sus pacientes o su equipo médico, en una foto distinta de las anteriores",
+   "busquedas": [
+    "Favaloro médicos",
+    "Favaloro pacientes"
+   ],
+   "archivos": [
+    "Salud argentina",
+    "Hospitales argentinos"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [
+    "René Favaloro"
+   ],
+   "desde": 254.96,
+   "hasta": 258.11
+  },
+  {
+   "bloque": 20,
+   "empieza": "¿Qué pasaría si cada",
+   "idea": "Con cada pago a la vista, la demora se explica",
+   "tipo": "dibujo",
+   "se_ve": "Una factura grande a mano sobre rojo pleno, con tres renglones que se completan",
+   "busquedas": [],
+   "archivos": [],
+   "dibujo": "El lápiz crema traza una factura grande y escribe «fecha», «monto» y «motivo de la demora» cuando la voz los nombra; la línea roja subraya el último renglón",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 258.11,
+   "hasta": 264.3
+  },
+  {
+   "bloque": 20,
+   "empieza": "Quizás la próxima vez",
+   "idea": "La frase va a volver en cualquier charla cotidiana",
+   "tipo": "filmacion",
+   "se_ve": "Gente que conversa en las mesas de un bar de Buenos Aires",
+   "busquedas": [
+    "bar Buenos Aires",
+    "Buenos Aires cafe"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 264.3,
+   "hasta": 267.67
+  },
+  {
+   "bloque": 20,
+   "empieza": "valga la pena preguntarle",
+   "idea": "La pregunta de Favaloro queda en manos del que mira",
+   "tipo": "foto",
+   "se_ve": "Favaloro en una conferencia o entrevista, en un gesto final de silencio o mirando al público, toma distinta de las anteriores",
+   "busquedas": [
+    "Favaloro conferencia",
+    "Favaloro lecture"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja llega al último punto, al lado de Favaloro y sin tocarle la cara, y deja todo conectado",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [
+    "René Favaloro"
+   ],
+   "desde": 267.67,
+   "hasta": 271.08
+  }
+ ],
+ "musica": {
+  "epoca_y_lugar": "Argentina, de 1993 a 2000. Se sugiere con pocos instrumentos acústicos, sin postal ni tango.",
+  "sonido_propio": "Ninguno: no llegó una lista de sonidos de donde elegir. El tema se sugiere con un piano repetitivo, como un trámite que no avanza.",
+  "tramos": [
+   {
+    "desde_bloque": 0,
+    "clima": "Curioso y tranquilo, una costumbre que se empieza a mirar de cerca",
+    "instrumentos": "Piano suave y cuerdas pulsadas",
+    "animos": [
+     "Mysterious",
+     "Relaxed"
+    ],
+    "timbres": [
+     "Piano",
+     "Guitar"
+    ],
+    "pulso": "medio",
+    "nivel": "normal"
+   },
+   {
+    "desde_bloque": 4,
+    "clima": "Sobrio, con la tensión contenida de un trámite que se demora",
+    "instrumentos": "Piano repetitivo, contrabajo y cuerdas pulsadas",
+    "animos": [
+     "Somber",
+     "Mysterious"
+    ],
+    "timbres": [
+     "Piano",
+     "Bass",
+     "Strings"
+    ],
+    "pulso": "medio",
+    "nivel": "normal"
+   },
+   {
+    "desde_bloque": 12,
+    "clima": "La voz queda sola con el hecho",
+    "instrumentos": "Ninguno",
+    "animos": [
+     "Somber"
+    ],
+    "timbres": [
+     "Piano"
+    ],
+    "pulso": "lento",
+    "nivel": "silencio"
+   },
+   {
+    "desde_bloque": 13,
+    "clima": "Vuelve baja y sobria, sin subrayar la tristeza",
+    "instrumentos": "Piano solo, con notas espaciadas",
+    "animos": [
+     "Somber",
+     "Calming"
+    ],
+    "timbres": [
+     "Piano"
+    ],
+    "pulso": "lento",
+    "nivel": "bajo"
+   },
+   {
+    "desde_bloque": 16,
+    "clima": "Reflexivo, sigue el mecanismo paso a paso y queda abierto",
+    "instrumentos": "Piano repetitivo, cuerdas pulsadas y contrabajo",
+    "animos": [
+     "Mysterious",
+     "Somber"
+    ],
+    "timbres": [
+     "Piano",
+     "Guitar",
+     "Bass"
+    ],
+    "pulso": "medio",
+    "nivel": "normal"
+   }
+  ],
+  "sonidos": [],
+  "evitar": "Épica, tono de villano, violines llorosos, golpes de suspenso, tango de postal, voces cantadas, latidos, sirenas y cualquier sonido que aluda a la muerte"
+ },
+ "avisos": []
+}

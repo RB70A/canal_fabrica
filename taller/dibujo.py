@@ -59,7 +59,7 @@ def denso(p, st=3.):
 
 class Trazo:  # un trazo a mano, con 3 versiones que se alternan para que tiemble apenas
     def __init__(s, p, t0, t1, w=9, pulso=4, tiembla=1.2, sm=5):
-        p = denso(p); n = len(p); m = lambda k: (lambda a: a / max(a.std(), .12))(gf(R.normal(0, 1, n), k, mode='nearest'))
+        p = denso(p); n = len(p); m = lambda k: (lambda a: (a - a.mean()) / max(a.std(), .12) + np.clip(a.mean() / max(a.std(), .12), -1.2, 1.2))(gf(R.normal(0, 1, n), k, mode='nearest'))     # un trazo corto tiembla, pero no se corre de lugar: si no, la H se lee «TI»
         p = np.c_[gf(p[:, 0], sm, mode='nearest'), gf(p[:, 1], sm, mode='nearest')] + np.c_[m(22), m(22)] * pulso
         e = np.minimum(np.arange(n), n - 1 - np.arange(n)) / 8; s.t0, s.t1, s.v = t0, t1, []
         for _ in range(3): s.v.append((p + np.c_[m(7), m(7)] * tiembla, np.clip(np.clip(w * (1 + .24 * m(12)), w * .6, w * 1.4) * np.clip(.55 + .45 * e, 0, 1), 2, None)))
@@ -112,9 +112,10 @@ def letra(s, tam, x, y, ancla='mm', negrita=False):  # máscara de texto
     if k not in _f:
         im = Image.new('L', (W, H)); ImageDraw.Draw(im).text((x, y), s, font=ImageFont.truetype('C:/Windows/Fonts/georgiab.ttf' if negrita else 'C:/Windows/Fonts/georgia.ttf', tam), fill=255, anchor=ancla); _f[k] = np.array(im)
     return _f[k]
-def subtitulo(f, s):
-    m = letra(s, 54, W // 2, 965); som = cv2.GaussianBlur(cv2.dilate(m, np.ones((9, 9), np.uint8)), (0, 0), 9)
-    return sobre(sobre(f, (0, 0, 0), cv2.convertScaleAbs(som, alpha=.8)), (240, 232, 214), m)
+_so = {}
+def subtitulo(f, s):     # la sombra se calcula una vez por frase, y solo se toca la franja donde va el texto
+    if s not in _so: m = letra(s, 54, W // 2, 965); _so[s] = m[880:], cv2.convertScaleAbs(cv2.GaussianBlur(cv2.dilate(m, np.ones((9, 9), np.uint8)), (0, 0), 9), alpha=.8)[880:]
+    m, som = _so[s]; f = f.copy(); f[880:] = sobre(sobre(f[880:], (0, 0, 0), som), (240, 232, 214), m); return f
 
 # Letras agregadas después
 LET.update({'R': [[(.16, .02), (.14, 1)], [(.13, .04), (.72, .07), (.76, .42), (.16, .52), (.86, 1)]], 'N': [[(.14, 1), (.14, .03), (.84, .97), (.86, .02)]], 'M': [[(.08, 1), (.14, .03), (.5, .62), (.86, .03), (.93, 1)]],
@@ -169,3 +170,28 @@ def rastro(el, t0, dt, w=9, internos=((.62, .0, -.02),), sale=None, cual=0):  # 
         for x, v in T: x.v = [(p @ R2.T + c, g) for p, g in v]
         return tinta(fr, [x for x, _ in T], t, op=.95 * (1 - float(suave((t - sale) / .3)) if sale else 1))
     return f
+
+# Letras que faltaban: con estas se escribe a mano cualquier gancho en mayúsculas
+LET.update({'K': [[(.16, .02), (.14, 1)], [(.8, .04), (.18, .55)], [(.32, .46), (.86, 1)]], 'V': [[(.06, .03), (.48, .99), (.92, .02)]], 'W': [[(.03, .03), (.26, .98), (.5, .3), (.74, .98), (.97, .02)]],
+ 'X': [[(.1, .03), (.88, .99)], [(.88, .02), (.1, 1)]], 'Y': [[(.08, .03), (.48, .5)], [(.9, .02), (.48, .5), (.46, 1)]], 'Z': [[(.1, .05), (.86, .04), (.12, .96), (.9, .95)]],
+ '3': [[(.16, .1), (.5, .0), (.76, .2), (.42, .45), (.82, .66), (.62, .97), (.14, .9)]], '7': [[(.1, .05), (.86, .04), (.42, 1)]], '8': [arco(.5, .25, .28, .23, -80, 270, 18), arco(.5, .73, .36, .27, -90, 265, 20)],
+ '.': [[(.12, .95), (.18, 1.), (.13, .99)]], ',': [[(.2, .92), (.18, 1.04), (.06, 1.16)]], ':': [[(.14, .4), (.18, .45)], [(.14, .92), (.18, .97)]], '%': [[(.86, .03), (.12, .99)], arco(.24, .2, .17, .16, 0, 350, 12), arco(.76, .8, .17, .16, 0, 350, 12)],
+ '$': [[(.82, .2), (.5, .1), (.18, .28), (.5, .5), (.8, .7), (.5, .92), (.14, .82)], [(.5, -.04), (.48, 1.08)]], '-': [[(.16, .54), (.8, .52)]], '/': [[(.84, .02), (.14, 1)]], '¡': [[(.3, .14), (.3, .2)], [(.3, .38), (.28, 1.14)]], '!': [[(.3, .0), (.29, .7)], [(.28, .93), (.29, .99)]],
+ "'": [[(.3, .0), (.26, .2)]], '(': [[(.6, -.05), (.3, .5), (.6, 1.08)]], ')': [[(.3, -.05), (.6, .5), (.3, 1.08)]]})
+LET.update({'Á': LET['A'] + [[(.44, -.1), (.7, -.3)]], 'Ú': LET['U'] + [[(.42, -.1), (.7, -.3)]], 'Ü': LET['U'] + [[(.3, -.16), (.33, -.12)], [(.66, -.16), (.69, -.12)]], 'Ñ': LET['N'] + [[(.2, -.14), (.4, -.24), (.58, -.12), (.8, -.22)]]})
+FINAS = {'.': .3, ',': .3, ':': .3, "'": .4, '!': .4, '¡': .4, '(': .6, ')': .6, 'I': .4, 'Í': .4}
+def a_mano(s, x, y, h, t0, dt, w=9, centro=True, tope=None, pulso=2.5):  # un renglón escrito a mano; centro: x es el medio. Si no entra en «tope», se achica
+    s = ''.join(c for c in s.upper() if c in LET and c != "'" or c == ' ').strip()
+    if not s: return []
+    an = lambda: sum(h * .45 if c == ' ' else h * (.62 * FINAS.get(c, 1) + .22) for c in s)
+    if tope and an() > tope: h *= tope / an()
+    T, t, n = [], t0, sum(len(LET[c]) for c in s if c != ' '); x = x - an() / 2 if centro else x
+    for c in s:
+        if c == ' ': x += h * .45; continue
+        cw = h * .62 * FINAS.get(c, 1); dy = R.normal(0, h * .035); a = np.radians(R.normal(-2, 3))
+        for st in LET[c]:
+            p = np.array(st, float) * [cw, h]; p = np.c_[p[:, 0] * np.cos(a) - p[:, 1] * np.sin(a), p[:, 0] * np.sin(a) + p[:, 1] * np.cos(a)] + [x, y + dy]
+            T.append(Trazo(p, t, t + dt / n * .85, w, pulso, 1.2, sm=max(2, h / 90))); t += dt / n
+        x += cw + h * .22 * R.uniform(.85, 1.15)
+    return T
+def ancho_a_mano(s, h): return sum(h * .45 if c == ' ' else h * (.62 * FINAS.get(c, 1) + .22) for c in s.upper() if c in LET or c == ' ')

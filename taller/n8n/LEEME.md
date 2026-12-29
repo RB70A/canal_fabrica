@@ -40,15 +40,42 @@ Fuentes: https://docs.n8n.io/deploy/host-n8n/install-options/install-with-docker
 
 ## Manejo desde Obsidian (pedido de Agus, 28/12/2026)
 - Flujo «Canal 2: manejado desde Obsidian» (`2-obsidian.json`, lo arma `armar_obsidian.py`, id `canalobsidian001`). Cada minuto pide `pendientes` al servicio y llama a Claude solo si hay algo para crear.
-- Agus pone `#guion` en una idea, y en el guion marca `aprobar` o `corregir`. Los pedidos de cambio van en «Tus notas». El estado general está en `guiones/Canal.md`, que escribe el sistema.
-- Hace una tarea por vez. Si un dato queda sin confirmar, Claude corrige solo hasta dos veces y después frena. Si Agus editó el texto, no lo reescribe: solo lo revisa.
+- Una nota cuenta solo si está en su carpeta: ideas en `ideas/`, guiones en `guiones/`.
+- Se decide solo por Telegram (28/12/2026): las notas ya no llevan casillas. Los cambios de un guion se escriben en Obsidian, en «Tus notas», y el bot nunca manda el guion entero. Lo decidido queda en `estado.json` (`pedido`, `pospuesto`, `canal`, `decisiones`) y, para las ideas, en `herramientas/servicio/ideas.json`.
+- `guiones/Canales.md` (la edita Agus) une cada canal con su guía de `fichas/lineas/`. Canal sin guía: no avanza.
+- La cabecera de cada guía dice `orientada_a` y a dónde sale cada formato (`ensayo`, `clip`). El flujo tiene un nodo por guía y desde ahí reparte a X, YouTube, Instagram y TikTok. Los destinos están sin conectar: no publican.
+- Al sumar una guía: correr `armar_obsidian.py`, importar, `n8n publish:workflow --id=canalobsidian001` y reiniciar el contenedor. Si solo cambian los destinos de una guía, no hace falta.
+- «estado» en el bot muestra guiones e ideas con botones: escribir guion, aprobar, corregir con mis notas, dejar para después, retomar y cambiar canal. Si Telegram no anda, `#guion` en una idea sigue sirviendo. El estado general está también en `guiones/Canal.md`, que escribe el sistema.
+- Fuentes (28/12/2026): lo sabido no pide fuente; el botón «Aprobar sin fuente» aparece, solo para Agus, cuando un guion se frena por eso, y lo aceptado queda en `estado.json`; `guiones/Fuentes vetadas.md` es la lista negra de Agus.
+- Si el texto cambia después de tocar un botón, el pedido no corre y el bot manda el guion de nuevo.
+- Hace una tarea por vez. Si una frase queda sin fuente, frena y avisa sin gastar otra corrección: el bot lista solo esas frases. «Aprobar sin fuente» las acepta al instante, sin Claude, y el guion queda esperando el «Aprobar». Por estilo, Claude corrige solo hasta dos veces. Si Agus editó el texto, no lo reescribe: solo lo revisa.
 - Si algo falla, reintenta a la media hora, cinco veces como máximo, y lo anota en `Canal.md`. Si se corta la luz, retoma a los 40 minutos.
-- Un video con `espera` en su `estado.json` no se toca.
-- Telegram va después de «Avisar en Obsidian». Falta que Agus cree el bot y cargue la clave en n8n.
+- Un video pospuesto, o con `espera` en su `estado.json` no se toca.
+- La estructura del guion sale de la guía de su canal. Si el canal cambia después de escrito, el guion se frena y se adapta con el botón «Adaptarlo al canal».
+- Guion aprobado: sigue solo con «Generar la voz» (`taller/voz.py`, en esta PC, sin Claude) y «Armar las escenas» (`taller/escenas.py`, una llamada a Opus, dos si no pasa el control). El resultado queda en `guiones/escenas/`. La voz espera si hay un programa a pantalla completa.
+- Después sigue «Buscar y elegir el archivo» (`taller/archivo.py`): busca en Wikimedia Commons, Internet Archive y Openverse, solo material libre; captura las fuentes del guion con Edge; Sonnet mira láminas y elige, sin preguntar nada. Deja `archivo.json`, `material.csv`, una fila por archivo en `biblioteca/indice.csv` y la lámina en `guiones/escenas/`. Commons corta si se le pide más de uno por segundo: por eso tarda varios minutos, sin gastar Claude.
+- Dónde se busca: `fichas/archivos.md`. Claude elige hasta dos archivos por escena en la misma llamada que arma las escenas; el programa busca primero ahí y después en general. Un renglón nuevo en la tabla se usa solo, si está en Commons, Internet Archive o Wellcome.
+- «Elegir la música» (`taller/musica.py`): apenas están las escenas, elige sola la música en `biblioteca/musica/indice.csv`, con lo que Claude pidió siguiendo la guía de estilo. No le pregunta nada a Agus. Lo elegido queda en `musica.json`, en la carpeta del video.
+- «Poner la música»: con el video armado, mezcla la música elegida, suma los sonidos del tema en las pausas y anota el crédito en `post.md`. Deja `render/video-musica.mp4`.
+- Sumar temas al catálogo: `taller/musica.py catalogo 60` (Incompetech, CC BY 4.0).
+- «Armar el video» (`taller/armado.py`): dibuja con la estética del video de juguetes, por partes de 12 segundos, cinco a la vez y con prioridad baja. Con un juego abierto no empieza partes nuevas; si se corta, sigue desde la parte que faltaba. Claude interviene en dos llamadas a Sonnet: los dibujos y dónde está el objeto que se calca. El texto de los documentos lo lee Windows (`taller/ocr.ps1`), gratis. Deja `render/video.mp4` en alta calidad y `render/video-celular.mp4`, que es la que manda el bot.
+- Personas, documentos y banco (28/12/2026): toda persona nombrada se busca aparte, en Commons e Internet Archive; si no tiene foto libre, se recorta la de la nota citada, y si tampoco hay, va el papel con su nombre. De cada documento, Claude elige el pasaje sobre el texto leído por Windows, y un pasaje no se usa dos veces. Las filmaciones salen de un banco de hasta 20 películas, de las que se miran 24 cuadros.
+- «Control de las imágenes» y «Control final» (`taller/control.py`, acción `control`, 28/12/2026): **nada le llega a Agus sin pasarlos.** El primero va antes de armar: cuenta escenas vacías y filmaciones, y Sonnet mira un cuadro de cada toma con la línea editorial de la guía. Las malas se buscan de nuevo, tres vueltas como máximo. El segundo mide el archivo terminado: duración, volumen, tramos negros y silencios. Si no pasa, el estado queda en `control` y el bot manda el motivo, sin el video, con «Rehacer lo que falló» y «Seguir igual», solo para Agus. Lo que vio queda en la carpeta `control/` del video.
+- Época y medios (28/12/2026): «Buscar y elegir el archivo» busca solo en los años del tema, con 10 para cada lado, y suma archivo de medios citado en pantalla: Internet Archive y la carpeta `biblioteca/medios`. El control frena el video si queda una imagen de otra época.
+- Barra de avance (`taller/avance.py`, 28/12/2026): un solo mensaje a Agus, sin sonido, que se edita mientras se hace el video. El paso y el porcentaje salen de lo que ya está en el disco. Los porcentajes de cada paso son aproximados y están en `PASOS`. No necesita nodos en n8n; si Telegram falla, el video sigue.
+- Los nodos que dicen «Falta» son el resto de la fábrica, dibujado en su lugar. No hacen nada.
+- Balance: 5 filmaciones de cada 10 imágenes entre filmaciones y fotos (los documentos van aparte), y de 4 a 8 calcos repartidos entre las dos. Lo controla `balance()` en `taller/escenas.py`.
+- Consumo: `herramientas/servicio/consumo.csv` anota cada llamada a Claude para guion, verificación y escenas. Medido el 28/12/2026 con el guion de juguetes: 12.512 tokens de entrada, 15.158 de salida, 108 segundos, 78 escenas. Fue sin pasarle las fuentes; ahora van, así que la entrada es algo mayor.
+- Telegram (`taller/telegram.py`): va después de «Avisar en Obsidian», con los botones para decidir. La clave la carga Agus con `.venv\Scripts\python.exe taller\telegram.py clave` y queda en el Administrador de credenciales de Windows, no en n8n. El bot es @canal_private_n8n_bot, con dos personas (28/12/2026).
+- Notas nuevas: el bot avisa a los dos cuando llega una idea, o un guion que no escribió el sistema. Espera un minuto sin cambios y no avisa las ediciones. Un guion escrito a mano solo se avisa: el sistema no lo procesa.
+- Segunda persona en el bot: Agus escribe «sumar» al bot y le pasa el código; con «sacar» y el nombre, la saca. Los avisos de guiones van a los dos y las fallas técnicas solo a Agus. Quién decidió qué por Telegram queda en `decisiones`, en `estado.json`.
+- Fallas: el flujo «Canal: alarma» (`3-alarma.json`, id `canalalarma00001`) avisa si «Canal 2» se corta. La misma falla se avisa una vez por hora como máximo. Si se apaga el servicio no hay aviso, porque es el que manda los mensajes; Windows intenta volver a prenderlo.
+- Checklist de n8n: quedó hecho el aviso de errores. Se descartaron el tiempo ahorrado (corre cada minuto y daría un número falso) y el acceso MCP (abre un acceso que no se usa).
 
 ### Prender
-1. `docker desktop start`
-2. `.venv/Scripts/python.exe taller/servicio.py`
+Arrancan solos al iniciar sesión en Windows (`taller/arranque.ps1`; con `-Sacar` se desinstala). Falta probarlo reiniciando la PC. A mano:
+1. `docker desktop start`, y minimizar su ventana (pedido de Agus)
+2. `Start-ScheduledTask 'Canal Servicio'`
 
 ### Apagar
-1. Parar el servicio. 2. `docker desktop stop`. 3. `wsl --shutdown`
+1. `Stop-ScheduledTask 'Canal Servicio'`. 2. `docker desktop stop`. 3. `wsl --shutdown`

@@ -3,16 +3,28 @@
 Esta nota la escribe el sistema. Lo que cambies acá se pierde.
 
 ## Cómo se usa
-- **Pedir un guion:** escribí `#guion` en cualquier parte de la nota de la idea.
-- **Aprobar:** abrí el guion y marcá la casilla `aprobar`.
-- **Pedir cambios:** escribilos en «Tus notas», dentro del guion, y marcá `corregir`.
-- **Cambiarlo vos:** editá el texto del guion y marcá `aprobar`. Se vuelve a verificar antes de darlo por aprobado.
+- **Una idea nueva:** creá una nota en `ideas/`. El bot de Telegram avisa que llegó.
+- **Decidir:** todo se hace con los botones del bot. Escribile «estado» para ver los guiones y las ideas.
+- **Pedir cambios en un guion:** escribilos en «Tus notas», dentro del guion, y tocá «Corregir con mis notas» en el bot.
+- **Cambiar un guion a mano:** editá el texto acá y aprobalo en Telegram. Se vuelve a verificar.
+- **Fuentes que no se usan:** anotalas en [[Fuentes vetadas]].
 
 ## Guiones y videos
+
+### Principal
+Guía 01-archivo-rojo-lapiz: ensayo a X; clip a X.
 - [[Juguetes 2005-2015]]: video aprobado
 - [[El peaje para usar el Martín Fierro]]: espera tu respuesta
-- [[El precio de cobrar en 48 horas]]: frenado: 1 dato sin confirmar
-- [[El sable que Lavalle le mostró a Bolívar]]: para más adelante
+
+### Próceres
+Sin guía de estilo: sus guiones no avanzan.
+Nada por ahora.
 
 ## Ideas
-- [[Idea el mito de los falcon verdes]]: sin pedir
+- [[Idea conicet sistema de grants americano]]: sin pedir
+
+## Pospuestos
+- [[El precio de cobrar en 48 horas]]: guion, canal Principal
+- [[El sable que Lavalle le mostró a Bolívar]]: guion, canal Próceres
+- [[Por qué el Falcon verde da miedo]]: guion, canal Principal
+- [[Idea Bolivia]]: idea, canal Principal

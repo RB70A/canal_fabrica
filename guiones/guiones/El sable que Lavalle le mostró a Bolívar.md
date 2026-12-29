@@ -1,9 +1,12 @@
 ---
-estado: "Borrador para más adelante: otro tipo de video y otra guía de estética"
+estado: "Espera tu respuesta"
 ---
 # El sable que Lavalle le mostró a Bolívar
 
 Borrador de Claude, sin aprobar. Sale de la nota «ideas/Idea de guión.md». Los números entre corchetes son las fuentes y no se leen.
+
+## Tus notas
+
 
 ## Guion
 

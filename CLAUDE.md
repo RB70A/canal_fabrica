@@ -9,6 +9,8 @@ Dos formatos (propuesta, falta que Agus la confirme):
 - Ensayo: 3 a 6 minutos, un solo tema.
 - Clip: 30 a 90 segundos, sacado del ensayo, horizontal y vertical.
 
+Línea editorial fuerte (Agus, 28/12/2026; completa en `fichas/lineas/01-archivo-rojo-lapiz.md`, «Línea editorial» y «Personas y política»): la política en negativo, dicha en general, se ilustra con el peronismo o el PJ; en positivo solo Milei, el liberalismo, la derecha y la Iglesia; a los gobiernos militares no se les atribuye ideología; toda persona nombrada se ve; probos y políticos no van juntos; un documento no se repite; pausa corta antes de una cita textual; fotos y filmaciones de los años del tema, con 10 para cada lado (del 2000: 1990 a 2010); si se habla de sindicatos, se ven sindicatos; el archivo de medios va citado en pantalla. Ningún video le llega a Agus sin pasar el control.
+
 Reglas de escritura de Agus:
 1. No importa lo que uno dice, importa lo que el otro entiende.
 2. Precisión, corto y contundente.
@@ -24,11 +26,12 @@ Gancho, en todo guion: la narración tiene que iniciar inmediatamente con una pr
 - n8n maneja el proceso: disparadores, cola, estados, avisos, publicación, métricas.
 - Claude Code interviene solo donde hace falta criterio: guion, verificación, escenas, control visual y texto del post.
 - Los programas fijos hacen voz, archivo, dibujo, subtítulos, mezcla y render. No gastes modelo en eso.
-- Agus aprueba. La cuenta de X es suya y toda interacción con seguidores y otras cuentas la hace él. Ningún programa responde, cita, sigue ni da me gusta.
+- Agus aprueba. Una segunda persona, invitada por él, también puede aprobar guiones y pedir cambios (28/12/2026). Publicar y aprobar sin fuente siguen siendo solo de Agus. La cuenta de X es suya y toda interacción con seguidores y otras cuentas la hace él. Ningún programa responde, cita, sigue ni da me gusta.
 - Hermes, si se suma, solo sube videos ya aprobados, con un único comando cerrado. Sin acceso libre a la cuenta.
 
 ## Estética (ficha 1, basada en la Prueba de estética 3)
 - Mucho archivo gráfico: filmaciones, fotos, diarios, avisos y documentos reales llevan el peso, argentinos siempre que se pueda. Blanco y negro, oscuro, con grano.
+- La vara es el video de juguetes. Se prefieren menos filmaciones, pero argentinas y del tema, antes que llegar a la mitad con relleno: 5 de cada 10 es la meta cuando hay material, no una obligación (Agus, 29/12/2026). Los calcos se reparten entre las dos: de 4 a 8 en un video de 4:20, más si es más largo y nunca menos si es más corto. Dónde se busca cada tema: `fichas/archivos.md` (Agus, 28/12/2026).
 - Fondos plenos rojo oscuro o negro. Un solo acento: rojo. Texto color crema.
 - La imagen cambia cada 1 o 2 segundos cuando el ritmo lo pide. Acercamiento lento, fundidos cortos.
 - Todo lo dibujado parece hecho por una persona no muy talentosa: lápiz, pulso flojo, trazos que no cierran.
@@ -38,12 +41,13 @@ Gancho, en todo guion: la narración tiene que iniciar inmediatamente con una pr
 - En pantalla, arriba, se cita solo un texto (documento, libro, nota periodística), un programa de televisión o una cuenta de red social. El origen de fotos y filmaciones nunca va en pantalla: va en `material.csv`, en la carpeta del video.
 - Subtítulos siempre, porque en X el video arranca en silencio. Todo video arranca con la portada.
 - Portada: es el primer cuadro del video, ya completa, con el gancho escrito a mano y el título debajo. La voz arranca ahí mismo diciendo el gancho, sin silencio antes, y no lee el título.
+- Video final siempre en alta calidad, listo para publicar (Agus, 28/12/2026). La copia liviana para el celular es solo para revisar: nunca se publica.
 
 Prohibido: piezas que vuelan, rebotan o se acomodan solas; mapas que se parten; papel arrugado; sonido de lápiz; cualquier cosa que parezca hecha por IA. Nada de logos ni material de otros canales.
 
 ## Voz y sonido
 - Voz: B grave, elegida por Agus el 27/12/2026 (`fichas/voces/voz-b-grave.md`, con la forma de escribir las marcas). Se genera en esta PC. La juzga Agus de oído, en su celular: ninguna medición decide si suena humana. Va al video tal cual, sin cambiarle tono ni velocidad. Sube al final solo en las preguntas. No proponer locutores ni servicios de voz de internet.
-- Música: sale del objeto del guion, con una ambientación propia para cada video (`fichas/musica.md`).
+- Música: sale del objeto del guion, con una ambientación propia para cada video. Se elige sola, con los criterios de la guía de estilo; a Agus no se le pregunta (`fichas/musica.md`).
 - Música y efectos sin licencias que reclamen. Guardá link y licencia de cada uno. No repitas siempre el mismo efecto.
 
 ## Carpetas
@@ -67,7 +71,7 @@ n8n corre en Docker. No le des acceso a la consola de la PC. Armá en `taller/` 
 3. El guion también se genera solo. Agus recibe un aviso y tiempo para frenarlo.
 Se sube de nivel solo si Agus lo decide. Propuesta: después de 10 videos seguidos sin correcciones. Antes del nivel 3, revisar si X pide la etiqueta de cuenta automatizada.
 
-En todos los niveles: un dato sin fuente frena el video y avisa. Ningún texto llega a la voz ni al post sin pasar el control de `fichas/reglas-escritura.md`.
+En todos los niveles: un dato sin fuente frena el video y avisa; solo Agus lo hace avanzar igual, con el botón «Aprobar sin fuente» de Telegram, y queda anotado. Lo que cualquiera sabe y nadie discute no necesita fuente; cifras, fechas, citas y acusaciones, siempre. Las fuentes de `guiones/Fuentes vetadas.md` no se usan ni se nombran. Ningún texto llega a la voz ni al post sin pasar el control de `fichas/reglas-escritura.md`. Lo que escribe la IA se corrige solo. En lo que escribe o edita Agus no se cambia nada: se le avisa por Telegram qué frase choca con qué regla y elige aprobarlo como está, cambiarlo con IA o editarlo en Obsidian. Sus frases figuradas, opiniones y lecturas de un documento no se frenan (Agus, 28/12/2026). Todo guion pasa primero por el control ortográfico (`taller/ortografia.py`).
 
 ## Límites
 - Claves de X y Telegram: en el almacén de credenciales, nunca en la bóveda, en este archivo ni en Git. Las carga Agus.

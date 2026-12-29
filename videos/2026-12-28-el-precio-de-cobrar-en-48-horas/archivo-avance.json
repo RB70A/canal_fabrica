@@ -1,0 +1,940 @@
+{
+ "huella": "b494ca59b248d358",
+ "hecho": {
+  "51": {
+   "id": "https://www.infobae.com/sociedad/2020/07/29/favaloro-su-desesperada-carta-de-despedida-estoy-cansado-de-luchar-a-mi-me-ha-derrotado-esta-sociedad-corrupta/",
+   "titulo": "Fuente 10: www.infobae.com",
+   "autor": "www.infobae.com",
+   "licencia": "de terceros, captura usada como cita",
+   "fecha": "",
+   "enlace": "https://www.infobae.com/sociedad/2020/07/29/favaloro-su-desesperada-carta-de-despedida-estoy-cansado-de-luchar-a-mi-me-ha-derrotado-esta-sociedad-corrupta/",
+   "origen": "captura de la fuente del guion",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/fuente-10-www-infobae-com-ceb17d-aaa31e.png",
+   "clase": "documento",
+   "motivo": "pasaje",
+   "subraya": "cartas desesperadas a entidades nacionales, provinciales, empresarios, sin recibir respuesta",
+   "pasaje": [
+    1010,
+    8,
+    9
+   ],
+   "cita": "(Infobae, 2020)"
+  },
+  "52": {
+   "id": "https://www.infobae.com/sociedad/2023/07/12/favaloro-sus-24-horas-antes-de-morir-pedidos-de-auxilio-sin-respuesta-y-una-bala-en-el-corazon/",
+   "titulo": "Fuente 9: www.infobae.com",
+   "autor": "www.infobae.com",
+   "licencia": "de terceros, captura usada como cita",
+   "fecha": "",
+   "enlace": "https://www.infobae.com/sociedad/2023/07/12/favaloro-sus-24-horas-antes-de-morir-pedidos-de-auxilio-sin-respuesta-y-una-bala-en-el-corazon/",
+   "origen": "captura de la fuente del guion",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/fuente-9-www-infobae-com-f879b8-07ad17.png",
+   "clase": "documento",
+   "motivo": "pasaje",
+   "subraya": "A mí me ha derrotado esta sociedad corrupta que todo lo controla",
+   "pasaje": [
+    1009,
+    8,
+    9
+   ],
+   "cita": "(Infobae, 2023)"
+  },
+  "5": {
+   "id": "https://www.sitioandino.com.ar/n/79035-mas-de-la-mitad-de-los-argentinos-tolera-la-corrupcion-si-la-gestion-es-buena",
+   "titulo": "Fuente 1: www.sitioandino.com.ar",
+   "autor": "www.sitioandino.com.ar",
+   "licencia": "de terceros, captura usada como cita",
+   "fecha": "",
+   "enlace": "https://www.sitioandino.com.ar/n/79035-mas-de-la-mitad-de-los-argentinos-tolera-la-corrupcion-si-la-gestion-es-buena",
+   "origen": "captura de la fuente del guion",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/fuente-1-www-sitioandino-com-ar-ee74a8-bf4415.png",
+   "clase": "documento",
+   "motivo": "pasaje",
+   "subraya": "55% aceptaría a lun político que mejore la economía",
+   "pasaje": [
+    1,
+    28,
+    30
+   ],
+   "cita": "(Sitio Andino, 2013)"
+  },
+  "8": {
+   "id": "https://www.cambridge.org/core/journals/latin-american-research-review/article/reelecting-corrupt-incumbents-in-exchange-for-public-goods-rouba-mas-faz-in-brazil/76C427C1AEC0ED3EDB6A96B821913A14",
+   "titulo": "Fuente 2: www.cambridge.org",
+   "autor": "www.cambridge.org",
+   "licencia": "de terceros, captura usada como cita",
+   "fecha": "",
+   "enlace": "https://www.cambridge.org/core/journals/latin-american-research-review/article/reelecting-corrupt-incumbents-in-exchange-for-public-goods-rouba-mas-faz-in-brazil/76C427C1AEC0ED3EDB6A96B821913A14",
+   "origen": "captura de la fuente del guion",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/fuente-2-www-cambridge-org-f9d9ff-366c02.png",
+   "clase": "documento",
+   "motivo": "pasaje",
+   "subraya": "Reelecting Corrupt Incumbents in Exchange for Public Goods: Rouba mas faz",
+   "pasaje": [
+    2,
+    7,
+    9
+   ],
+   "cita": "(Pereira y Melo, 2015)"
+  },
+  "22": {
+   "id": "https://www.pagina12.com.ar/2000/00-09/00-09-13/pag03.htm",
+   "titulo": "Fuente 4: www.pagina12.com.ar",
+   "autor": "www.pagina12.com.ar",
+   "licencia": "de terceros, captura usada como cita",
+   "fecha": "",
+   "enlace": "https://www.pagina12.com.ar/2000/00-09/00-09-13/pag03.htm",
+   "origen": "captura de la fuente del guion",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/fuente-4-www-pagina12-com-ar-7c9118-76b5eb.png",
+   "clase": "documento",
+   "motivo": "pasaje",
+   "subraya": "\"Si ustedes quieren cobrar en 24 0 48 horas hay que \"ponerse\"",
+   "pasaje": [
+    4,
+    219,
+    221
+   ],
+   "cita": "(Página/12, 2000)"
+  },
+  "25": {
+   "id": "https://www.pagina12.com.ar/2000/00-09/00-09-13/pag03.htm",
+   "titulo": "Fuente 4: www.pagina12.com.ar",
+   "autor": "www.pagina12.com.ar",
+   "licencia": "de terceros, captura usada como cita",
+   "fecha": "",
+   "enlace": "https://www.pagina12.com.ar/2000/00-09/00-09-13/pag03.htm",
+   "origen": "captura de la fuente del guion",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/fuente-4-www-pagina12-com-ar-7c9118-9d31aa.png",
+   "clase": "documento",
+   "motivo": "pasaje",
+   "subraya": "no puedo menos que rechazar enfáticamente las afirmaciones vertidas en la misma",
+   "pasaje": [
+    4,
+    174,
+    176
+   ],
+   "cita": "(Página/12, 2000)"
+  },
+  "29": {
+   "id": "https://www.pagina12.com.ar/2000/00-07/00-07-31/pag15.htm",
+   "titulo": "Fuente 5: www.pagina12.com.ar",
+   "autor": "www.pagina12.com.ar",
+   "licencia": "de terceros, captura usada como cita",
+   "fecha": "",
+   "enlace": "https://www.pagina12.com.ar/2000/00-07/00-07-31/pag15.htm",
+   "origen": "captura de la fuente del guion",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/fuente-5-www-pagina12-com-ar-c94674-3d70a8.png",
+   "clase": "documento",
+   "motivo": "pasaje",
+   "subraya": "Fundación Favaloro cobró 880.000 pesos sobre su reclamo de unos 2.800.000",
+   "pasaje": [
+    5,
+    67,
+    68
+   ],
+   "cita": "(Página/12, 2000)"
+  },
+  "33": {
+   "id": "https://www.lanacion.com.ar/politica/ponen-plazo-a-la-intervencion-al-pami-nid164908/",
+   "titulo": "Fuente 6: www.lanacion.com.ar",
+   "autor": "www.lanacion.com.ar",
+   "licencia": "de terceros, captura usada como cita",
+   "fecha": "",
+   "enlace": "https://www.lanacion.com.ar/politica/ponen-plazo-a-la-intervencion-al-pami-nid164908/",
+   "origen": "captura de la fuente del guion",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/fuente-6-www-lanacion-com-ar-d7a1e3-de9b05.png",
+   "clase": "documento",
+   "motivo": "pasaje",
+   "subraya": "junto con Felgueras serán designados un dirigente justicialista, Horacio Rodríguez Larreta, y otro del Frepaso, Angel Tognetto",
+   "pasaje": [
+    6,
+    84,
+    86
+   ],
+   "cita": "(La Nación, 1999)"
+  },
+  "36": {
+   "id": "https://www.lanacion.com.ar/sociedad/que-hicieron-hasta-hoy-los-interventores-nid43251/",
+   "titulo": "Fuente 7: www.lanacion.com.ar",
+   "autor": "www.lanacion.com.ar",
+   "licencia": "de terceros, captura usada como cita",
+   "fecha": "",
+   "enlace": "https://www.lanacion.com.ar/sociedad/que-hicieron-hasta-hoy-los-interventores-nid43251/",
+   "origen": "captura de la fuente del guion",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/fuente-7-www-lanacion-com-ar-8ee99f-ca1e11.png",
+   "clase": "documento",
+   "motivo": "pasaje",
+   "subraya": "interventores designados por el Gobierno, Cecilia Felgueras, Angel Tonietto y Horacio Rodríguez Larreta",
+   "pasaje": [
+    7,
+    26,
+    27
+   ],
+   "cita": "(La Nación, 2000)"
+  },
+  "40": {
+   "id": "https://www.pagina12.com.ar/2000/00-07/00-07-31/pag15.htm",
+   "titulo": "Fuente 5: www.pagina12.com.ar",
+   "autor": "www.pagina12.com.ar",
+   "licencia": "de terceros, captura usada como cita",
+   "fecha": "",
+   "enlace": "https://www.pagina12.com.ar/2000/00-07/00-07-31/pag15.htm",
+   "origen": "captura de la fuente del guion",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/fuente-5-www-pagina12-com-ar-c94674-67baa2.png",
+   "clase": "documento",
+   "motivo": "pasaje",
+   "subraya": "\"Se nos adeudan dieciocho millones de dólares\"",
+   "pasaje": [
+    5,
+    31,
+    34
+   ],
+   "cita": "(Página/12, 2000)"
+  },
+  "45": {
+   "id": "https://www.infobae.com/sociedad/2020/07/29/favaloro-su-desesperada-carta-de-despedida-estoy-cansado-de-luchar-a-mi-me-ha-derrotado-esta-sociedad-corrupta/",
+   "titulo": "Fuente 10: www.infobae.com",
+   "autor": "www.infobae.com",
+   "licencia": "de terceros, captura usada como cita",
+   "fecha": "",
+   "enlace": "https://www.infobae.com/sociedad/2020/07/29/favaloro-su-desesperada-carta-de-despedida-estoy-cansado-de-luchar-a-mi-me-ha-derrotado-esta-sociedad-corrupta/",
+   "origen": "captura de la fuente del guion",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/fuente-10-www-infobae-com-ceb17d-17c4db.png",
+   "clase": "documento",
+   "motivo": "pasaje",
+   "subraya": "una vieja deuda con nosotros (creo desde el año 94 0 95) de 1 900 000 pesos",
+   "pasaje": [
+    10,
+    149,
+    151
+   ],
+   "cita": "(Infobae, 2020)"
+  },
+  "47": {
+   "id": "https://www.infobae.com/sociedad/2020/07/29/favaloro-su-desesperada-carta-de-despedida-estoy-cansado-de-luchar-a-mi-me-ha-derrotado-esta-sociedad-corrupta/",
+   "titulo": "Fuente 10: www.infobae.com",
+   "autor": "www.infobae.com",
+   "licencia": "de terceros, captura usada como cita",
+   "fecha": "",
+   "enlace": "https://www.infobae.com/sociedad/2020/07/29/favaloro-su-desesperada-carta-de-despedida-estoy-cansado-de-luchar-a-mi-me-ha-derrotado-esta-sociedad-corrupta/",
+   "origen": "captura de la fuente del guion",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/fuente-10-www-infobae-com-ceb17d-4b3a28.png",
+   "clase": "documento",
+   "motivo": "pasaje",
+   "subraya": "aceptado los retornos que se nos pedían",
+   "pasaje": [
+    10,
+    152,
+    153
+   ],
+   "cita": "(Infobae, 2020)"
+  },
+  "57": {
+   "id": "https://www.rionegro.com.ar/?p=21158",
+   "titulo": "Fuente 3: www.rionegro.com.ar",
+   "autor": "www.rionegro.com.ar",
+   "licencia": "de terceros, captura usada como cita",
+   "fecha": "",
+   "enlace": "https://www.rionegro.com.ar/?p=21158",
+   "origen": "captura de la fuente del guion",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/fuente-3-www-rionegro-com-ar-c390a0-9e2c9c.png",
+   "clase": "documento",
+   "motivo": "pasaje",
+   "subraya": "habrían pedido «retornos» a René Favaloro a cambio del rápido pago de la deuda",
+   "pasaje": [
+    3,
+    34,
+    36
+   ],
+   "cita": "(Río Negro, 2000)"
+  },
+  "15": {
+   "id": "ia:TheScienceOfPeaceLectureSeriesReneFavaloroMDNov.1999AHA",
+   "titulo": "The Science Of Peace Lecture Series Rene Favaloro MD Nov. 1999 AHA",
+   "autor": "sin autor indicado",
+   "licencia": "http://creativecommons.org/publicdomain/mark/1.0/",
+   "fecha": "1999-11-01",
+   "enlace": "https://archive.org/details/TheScienceOfPeaceLectureSeriesReneFavaloroMDNov.1999AHA",
+   "origen": "Internet Archive",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/the-science-of-peace-lecture-series-rene-favaloro--527725-5645.mp4",
+   "clase": "filmacion",
+   "motivo": "persona nombrada",
+   "tramo": [
+    564.6,
+    572.3
+   ],
+   "calco": ""
+  },
+  "17": {
+   "id": "ia:TheScienceOfPeaceLectureSeriesReneFavaloroMDNov.1999AHA",
+   "titulo": "The Science Of Peace Lecture Series Rene Favaloro MD Nov. 1999 AHA",
+   "autor": "sin autor indicado",
+   "licencia": "http://creativecommons.org/publicdomain/mark/1.0/",
+   "fecha": "1999-11-01",
+   "enlace": "https://archive.org/details/TheScienceOfPeaceLectureSeriesReneFavaloroMDNov.1999AHA",
+   "origen": "Internet Archive",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/the-science-of-peace-lecture-series-rene-favaloro--527725-7041.mp4",
+   "clase": "filmacion",
+   "motivo": "persona nombrada",
+   "tramo": [
+    704.1,
+    709.8
+   ],
+   "calco": ""
+  },
+  "18": {
+   "id": "https://www.pagina12.com.ar/2000/00-09/00-09-13/pag03.htm#Víctor Alderete",
+   "titulo": "Víctor Alderete, foto de la fuente 4",
+   "autor": "www.pagina12.com.ar",
+   "licencia": "de terceros, captura usada como cita",
+   "fecha": "",
+   "enlace": "https://www.pagina12.com.ar/2000/00-09/00-09-13/pag03.htm",
+   "origen": "captura de la fuente del guion",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/v-ctor-alderete-foto-de-la-fuente-4-e71066.png",
+   "clase": "foto",
+   "motivo": "persona nombrada",
+   "nombre": "Víctor Alderete",
+   "cita": "(Página/12, 2000)",
+   "vez": 0
+  },
+  "21": {
+   "id": "ia:TheScienceOfPeaceLectureSeriesReneFavaloroMDNov.1999AHA",
+   "titulo": "The Science Of Peace Lecture Series Rene Favaloro MD Nov. 1999 AHA",
+   "autor": "sin autor indicado",
+   "licencia": "http://creativecommons.org/publicdomain/mark/1.0/",
+   "fecha": "1999-11-01",
+   "enlace": "https://archive.org/details/TheScienceOfPeaceLectureSeriesReneFavaloroMDNov.1999AHA",
+   "origen": "Internet Archive",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/the-science-of-peace-lecture-series-rene-favaloro--527725-7727.mp4",
+   "clase": "filmacion",
+   "motivo": "persona nombrada",
+   "tramo": [
+    772.7,
+    779.8
+   ],
+   "calco": ""
+  },
+  "44": {
+   "id": "ia:TheScienceOfPeaceLectureSeriesReneFavaloroMDNov.1999AHA",
+   "titulo": "The Science Of Peace Lecture Series Rene Favaloro MD Nov. 1999 AHA",
+   "autor": "sin autor indicado",
+   "licencia": "http://creativecommons.org/publicdomain/mark/1.0/",
+   "fecha": "1999-11-01",
+   "enlace": "https://archive.org/details/TheScienceOfPeaceLectureSeriesReneFavaloroMDNov.1999AHA",
+   "origen": "Internet Archive",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/the-science-of-peace-lecture-series-rene-favaloro--527725-16647.mp4",
+   "clase": "filmacion",
+   "motivo": "persona nombrada",
+   "tramo": [
+    1664.7,
+    1670.2
+   ],
+   "calco": ""
+  },
+  "56": {
+   "id": "ia:TheScienceOfPeaceLectureSeriesReneFavaloroMDNov.1999AHA",
+   "titulo": "The Science Of Peace Lecture Series Rene Favaloro MD Nov. 1999 AHA",
+   "autor": "sin autor indicado",
+   "licencia": "http://creativecommons.org/publicdomain/mark/1.0/",
+   "fecha": "1999-11-01",
+   "enlace": "https://archive.org/details/TheScienceOfPeaceLectureSeriesReneFavaloroMDNov.1999AHA",
+   "origen": "Internet Archive",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/the-science-of-peace-lecture-series-rene-favaloro--527725-11844.mp4",
+   "clase": "filmacion",
+   "motivo": "persona nombrada",
+   "tramo": [
+    1184.4,
+    1190.1
+   ],
+   "calco": ""
+  },
+  "3": {
+   "id": "7a23acbe-375d-47b1-a718-bf281c640985",
+   "titulo": "Buenos Aires gris",
+   "autor": "Leandro Martinez",
+   "licencia": "CC BY 2.0",
+   "fecha": "subida a Flickr hacia 2009",
+   "enlace": "https://www.flickr.com/photos/34828795@N00/4124910208",
+   "origen": "flickr, por Openverse",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/buenos-aires-gris-2205c1.jpg",
+   "clase": "foto",
+   "aca": true,
+   "motivo": "elegida a mano",
+   "calco": ""
+  },
+  "0": {
+   "id": "File:MarchaApoyoCristina-1abr08.JPG",
+   "titulo": "MarchaApoyoCristina-1abr08",
+   "autor": "Roblespepe",
+   "licencia": "CC BY-SA 4.0",
+   "fecha": "2008-04-01",
+   "enlace": "https://commons.wikimedia.org/wiki/File:MarchaApoyoCristina-1abr08.JPG",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/marchaapoyocristina-1abr08-5d666d.jpg",
+   "clase": "foto",
+   "motivo": "Multitud peronista lejana, distinta a la portada"
+  },
+  "-1": {
+   "id": "File:Justicialismo Mercedes.JPG",
+   "titulo": "Justicialismo Mercedes",
+   "autor": "Thialfi",
+   "licencia": "Public domain",
+   "fecha": "2008-01-30",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Justicialismo_Mercedes.JPG",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/justicialismo-mercedes-5353f4.jpg",
+   "clase": "foto",
+   "motivo": "Carteles en local no; multitud peronista sirve oscurecida"
+  },
+  "11": {
+   "id": "File:Museo del Bicentenario - Billetera peronista.jpg",
+   "titulo": "Museo del Bicentenario - Billetera peronista",
+   "autor": "Museo del Bicentenario",
+   "licencia": "CC BY-SA 3.0",
+   "fecha": "2005-08-20 23:47:10",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Museo_del_Bicentenario_-_Billetera_peronista.jpg",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/museo-del-bicentenario-billetera-peronista-9c483a.jpg",
+   "clase": "foto",
+   "motivo": "Billetera peronista: beneficio, sin acusar caras"
+  },
+  "1": {
+   "id": "File:Gaucho preparando el asado en San Antonio de Areco, Argentina (2360383807).jpg",
+   "titulo": "Gaucho preparando el asado en San Antonio de Areco, Argentina (2360383807)",
+   "autor": "Carlos Adampol Galindo from DF, México",
+   "licencia": "CC BY-SA 2.0",
+   "fecha": "2008-03-21 11:50",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Gaucho_preparando_el_asado_en_San_Antonio_de_Areco,_Argentina_(2360383807).jpg",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/gaucho-preparando-el-asado-en-san-antonio-de-areco-33e04d.jpg",
+   "clase": "foto",
+   "aca": true,
+   "motivo": "Asado argentino; la primera muestra gente"
+  },
+  "42": {
+   "id": "File:Hall acceso a la CGT.JPG",
+   "titulo": "Hall acceso a la CGT",
+   "autor": "Emiliorisoli",
+   "licencia": "CC BY-SA 3.0",
+   "fecha": "2008-11-07 09:09:10",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Hall_acceso_a_la_CGT.JPG",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/hall-acceso-a-la-cgt-5d2701.jpg",
+   "clase": "foto",
+   "motivo": "CGT con cartel legible, símbolo sindical"
+  },
+  "14": {
+   "id": "File:DefPuebloCABA - Hospital Zubizarreta (1).jpg",
+   "titulo": "DefPuebloCABA - Hospital Zubizarreta (1)",
+   "autor": "Defensoría del Pueblo de la Ciudad de Buenos Aires",
+   "licencia": "CC BY-SA 4.0",
+   "fecha": "2009-03-27 13:27:08",
+   "enlace": "https://commons.wikimedia.org/wiki/File:DefPuebloCABA_-_Hospital_Zubizarreta_(1).jpg",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/defpueblocaba-hospital-zubizarreta-1-3a7137.jpg",
+   "clase": "foto",
+   "aca": true,
+   "motivo": "Gente en la entrada de un hospital público"
+  },
+  "48": {
+   "id": "File:Puerta principal CGT 01.JPG",
+   "titulo": "Puerta principal CGT 01",
+   "autor": "Emiliorisoli",
+   "licencia": "CC BY-SA 3.0",
+   "fecha": "2008-11-07 09:09:10",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Puerta_principal_CGT_01.JPG",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/puerta-principal-cgt-01-e21dbf.jpg",
+   "clase": "foto",
+   "motivo": "Sede sindical general, sin caras señaladas"
+  },
+  "32": {
+   "id": "File:Fernando de la Rúa 1999.jpg",
+   "titulo": "Fernando de la Rúa 1999",
+   "autor": "Unknown author Unknown author",
+   "licencia": "CC0",
+   "fecha": "10 de diciembre de 1999",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Fernando_de_la_R%C3%BAa_1999.jpg",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/fernando-de-la-r-a-1999-2f249e.jpg",
+   "clase": "foto",
+   "motivo": "De la Rúa al asumir, identificado y fechado"
+  },
+  "50": {
+   "id": "File:Red mail drop box Buenos Aires.jpg",
+   "titulo": "Red mail drop box Buenos Aires",
+   "autor": "John Spooner",
+   "licencia": "CC BY 2.0",
+   "fecha": "2008-02-10 07:33:06",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Red_mail_drop_box_Buenos_Aires.jpg",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/red-mail-drop-box-buenos-aires-7623b6.jpg",
+   "clase": "foto",
+   "aca": true,
+   "motivo": "Buzón porteño rojo, entero y grande"
+  },
+  "60": {
+   "id": "File:Palacio de Hacienda (Ministerio de Economía).JPG",
+   "titulo": "Palacio de Hacienda (Ministerio de Economía)",
+   "autor": "Elsapucai",
+   "licencia": "Public domain",
+   "fecha": "2010-12-14",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Palacio_de_Hacienda_(Ministerio_de_Econom%C3%ADa).JPG",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/palacio-de-hacienda-ministerio-de-econom-a-03c5a7.jpg",
+   "clase": "foto",
+   "aca": true,
+   "motivo": "Edificios ministeriales porteños, sobrios y reconocibles."
+  },
+  "46": {
+   "id": "File:RelojParedAgujas.JPG",
+   "titulo": "RelojParedAgujas",
+   "autor": "Luispihormiguero",
+   "licencia": "Public domain",
+   "fecha": "2010-05-23",
+   "enlace": "https://commons.wikimedia.org/wiki/File:RelojParedAgujas.JPG",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/relojparedagujas-8793b9.jpg",
+   "clase": "foto",
+   "motivo": "Reloj entero, limpio y legible"
+  },
+  "6": {
+   "id": "File:20060128 - Calle Florida.jpg",
+   "titulo": "20060128 - Calle Florida",
+   "autor": "Mr. Tickle",
+   "licencia": "Public domain",
+   "fecha": "2006-01-28",
+   "enlace": "https://commons.wikimedia.org/wiki/File:20060128_-_Calle_Florida.jpg",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/20060128-calle-florida-380113.jpg",
+   "clase": "foto",
+   "motivo": "Peatonales porteñas con gente, sin acusar a nadie"
+  },
+  "28": {
+   "id": "File:Buenos Aires-2672f-Banco de la Nación Argentina.jpg",
+   "titulo": "Buenos Aires-2672f-Banco de la Nación Argentina",
+   "autor": "Barcex",
+   "licencia": "CC BY-SA 2.5",
+   "fecha": "2005-12-12",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Buenos_Aires-2672f-Banco_de_la_Naci%C3%B3n_Argentina.jpg",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/buenos-aires-2672f-banco-de-la-naci-n-argentina-413e58.jpg",
+   "clase": "foto",
+   "motivo": "Casa Central del Banco Nación, Plaza de Mayo"
+  },
+  "68": {
+   "id": "File:Junín Plaza Favaloro 001.jpg",
+   "titulo": "Junín Plaza Favaloro 001",
+   "autor": "Germanramos",
+   "licencia": "Public domain",
+   "fecha": "Marzo/March 2007",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Jun%C3%ADn_Plaza_Favaloro_001.jpg",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/jun-n-plaza-favaloro-001-daa57c.jpg",
+   "clase": "foto",
+   "aca": true,
+   "motivo": "Cartel argentino con el nombre de Favaloro"
+  },
+  "38": {
+   "id": "ia:gov.frb.pa.today",
+   "titulo": "The Fed Today",
+   "autor": "Federal Reserve Bank of Philadelphia",
+   "licencia": "Dominio público, según Internet Archive",
+   "fecha": "2001-01-01",
+   "enlace": "https://archive.org/details/gov.frb.pa.today",
+   "origen": "Internet Archive",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/the-fed-today-4a5b13-7287.mp4",
+   "clase": "filmacion",
+   "motivo": "Papeles apilados, sin marcas de país",
+   "tramo": [
+    728.8,
+    731.6
+   ],
+   "calco": ""
+  },
+  "30": {
+   "id": "ia:gov.frb.pa.today",
+   "titulo": "The Fed Today",
+   "autor": "Federal Reserve Bank of Philadelphia",
+   "licencia": "Dominio público, según Internet Archive",
+   "fecha": "2001-01-01",
+   "enlace": "https://archive.org/details/gov.frb.pa.today",
+   "origen": "Internet Archive",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/the-fed-today-4a5b13-6303.mp4",
+   "clase": "filmacion",
+   "motivo": "Sin expedientes argentinos; bandejas neutras",
+   "tramo": [
+    630.4,
+    632.3
+   ],
+   "calco": ""
+  },
+  "64": {
+   "id": "ia:C.E.PriceDarkClouds",
+   "titulo": "Dark Clouds",
+   "autor": "C. E. Price",
+   "licencia": "Dominio público, según Internet Archive",
+   "fecha": "2006-01-01",
+   "enlace": "https://archive.org/details/C.E.PriceDarkClouds",
+   "origen": "Internet Archive",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/dark-clouds-7742f4-86.mp4",
+   "clase": "filmacion",
+   "motivo": "Tormenta o multitud acompañan sin acusar.",
+   "tramo": [
+    8.6,
+    16.7
+   ],
+   "calco": ""
+  },
+  "55": {
+   "id": "File:Hospital de Clínicas de Buenos Aires (Av. Córdoba).JPG",
+   "titulo": "Hospital de Clínicas de Buenos Aires (Av. Córdoba)",
+   "autor": "Elsapucai",
+   "licencia": "Public domain",
+   "fecha": "2010-05-05",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Hospital_de_Cl%C3%ADnicas_de_Buenos_Aires_(Av._C%C3%B3rdoba).JPG",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/hospital-de-cl-nicas-de-buenos-aires-av-c-rdoba-84075f.jpg",
+   "clase": "foto",
+   "aca": true,
+   "motivo": "elegida a mano",
+   "calco": ""
+  },
+  "12": {
+   "id": "File:MarchaApoyoCristina-1abr08(9).JPG",
+   "titulo": "MarchaApoyoCristina-1abr08(9)",
+   "autor": "Roblespepe",
+   "licencia": "CC BY-SA 4.0",
+   "fecha": "2008-04-01",
+   "enlace": "https://commons.wikimedia.org/wiki/File:MarchaApoyoCristina-1abr08(9).JPG",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/marchaapoyocristina-1abr08-9-b57791.jpg",
+   "clase": "foto",
+   "motivo": "Acto peronista sin señalar a nadie en particular"
+  },
+  "16": {
+   "id": "380a8fa8-a584-4ca8-acf3-bc2211c94d9e",
+   "titulo": "Máquina de escribir Underwood",
+   "autor": "Almorca",
+   "licencia": "CC BY 2.0",
+   "fecha": "subida a Flickr hacia 2009",
+   "enlace": "https://www.flickr.com/photos/86253391@N00/3241506306",
+   "origen": "flickr, por Openverse",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/m-quina-de-escribir-underwood-92cfc0.jpg",
+   "clase": "foto",
+   "motivo": "Máquina entera y despegada del fondo"
+  },
+  "26": {
+   "id": "File:Quirófano mayor Cirugia 3 FOUBA.JPG",
+   "titulo": "Quirófano mayor Cirugia 3 FOUBA",
+   "autor": "L.enriquez",
+   "licencia": "CC BY-SA 4.0",
+   "fecha": "2010-01-31 14:19:55",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Quir%C3%B3fano_mayor_Cirugia_3_FOUBA.JPG",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/quir-fano-mayor-cirugia-3-fouba-67aad5.jpg",
+   "clase": "foto",
+   "aca": true,
+   "motivo": "Quirófano argentino, sin heridas a la vista"
+  },
+  "13": {
+   "id": "File:Opening time at the bank, Recoleta, Buenos Aires, Argentina, 28th. Dec. 2010 - Flickr - PhillipC.jpg",
+   "titulo": "Opening time at the bank, Recoleta, Buenos Aires, Argentina, 28th. Dec. 2010 - Flickr - PhillipC",
+   "autor": "Phillip Capper from Wellington, New Zealand Alejandro Bustillo (1889–1982) (building)",
+   "licencia": "CC BY 2.0",
+   "fecha": "2010-12-29 01:01",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Opening_time_at_the_bank,_Recoleta,_Buenos_Aires,_Argentina,_28th._Dec._2010_-_Flickr_-_PhillipC.jpg",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/opening-time-at-the-bank-recoleta-buenos-aires-arg-3cc2ab.jpg",
+   "clase": "foto",
+   "aca": true,
+   "motivo": "Filas cotidianas en Buenos Aires, sin duelo"
+  },
+  "31": {
+   "id": "File:Casa Rosada (3900060466).jpg",
+   "titulo": "Casa Rosada (3900060466)",
+   "autor": "Diego Torres Silvestre from Sao Paulo, Brazil",
+   "licencia": "CC BY 2.0",
+   "fecha": "2009-08-21 17:45",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Casa_Rosada_(3900060466).jpg",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/casa-rosada-3900060466-162309.jpg",
+   "clase": "foto",
+   "aca": true,
+   "motivo": "Casa Rosada con gente que pasa"
+  },
+  "53": {
+   "id": "File:Frente Justicialista para la Victoria (3662810825).jpg",
+   "titulo": "Frente Justicialista para la Victoria (3662810825)",
+   "autor": "Mariano Pernicone from Adrogué, Argentina",
+   "licencia": "CC BY 2.0",
+   "fecha": "2009-06-25 15:27",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Frente_Justicialista_para_la_Victoria_(3662810825).jpg",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/frente-justicialista-para-la-victoria-3662810825-dd6f5e.jpg",
+   "clase": "foto",
+   "aca": true,
+   "motivo": "Acto justicialista amplio, sin protagonista individual."
+  },
+  "70": {
+   "id": "File:Bar en San Telmo, Buenos Aires ARG.jpg",
+   "titulo": "Bar en San Telmo, Buenos Aires ARG",
+   "autor": "Stefano Vigorelli",
+   "licencia": "CC BY-SA 4.0",
+   "fecha": "2006-12-02 19:37:55",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Bar_en_San_Telmo,_Buenos_Aires_ARG.jpg",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/bar-en-san-telmo-buenos-aires-arg-ad20a5.jpg",
+   "clase": "foto",
+   "aca": true,
+   "motivo": "Bar porteño clásico, toma limpia y reconocible"
+  },
+  "34": {
+   "id": "File:10-03-05 Rodriguez Larreta - Entrega de diplomas de la Policía Metropolitana (4417722062).jpg",
+   "titulo": "10-03-05 Rodriguez Larreta - Entrega de diplomas de la Policía Metropolitana (4417722062)",
+   "autor": "Gobierno de la Ciudad de Buenos Aires from Ciudad Autónoma de Buenos Aires, Argentina",
+   "licencia": "CC BY 2.0",
+   "fecha": "2010-03-05 09:13",
+   "enlace": "https://commons.wikimedia.org/wiki/File:10-03-05_Rodriguez_Larreta_-_Entrega_de_diplomas_de_la_Polic%C3%ADa_Metropolitana_(4417722062).jpg",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/10-03-05-rodriguez-larreta-entrega-de-diplomas-de--fd05ee.jpg",
+   "clase": "foto",
+   "aca": true,
+   "motivo": "Larreta identificado, fácil de recortar"
+  },
+  "7": {
+   "id": "File:Recife-PonteNassau.jpg",
+   "titulo": "Recife-PonteNassau",
+   "autor": "Mateus Morais from Recife",
+   "licencia": "CC BY 2.0",
+   "fecha": "2006-09-29 12:12",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Recife-PonteNassau.jpg",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/recife-pontenassau-e0213a.jpg",
+   "clase": "foto",
+   "aca": false,
+   "motivo": "elegida a mano",
+   "calco": ""
+  },
+  "10": {
+   "id": "File:Construcción en Córdoba 2008-09-26.jpg",
+   "titulo": "Construcción en Córdoba 2008-09-26",
+   "autor": "https://www.flickr.com/photos/30859901@N03/",
+   "licencia": "CC BY-SA 2.0",
+   "fecha": "2008-09-26",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Construcci%C3%B3n_en_C%C3%B3rdoba_2008-09-26.jpg",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/construcci-n-en-c-rdoba-2008-09-26-a0c010.jpg",
+   "clase": "foto",
+   "aca": true,
+   "motivo": "elegida a mano",
+   "calco": ""
+  },
+  "20": {
+   "id": "File:Entrega de diploma por parte de la UNLP a los doctores René Favaloro y Francisco Ítalo Curcio 01.jpg",
+   "titulo": "Entrega de diploma por parte de la UNLP a los doctores René Favaloro y Francisco Ítalo Curcio 01",
+   "autor": "National University of La Plata",
+   "licencia": "CC BY-SA 4.0",
+   "fecha": "1979-11-21",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Entrega_de_diploma_por_parte_de_la_UNLP_a_los_doctores_Ren%C3%A9_Favaloro_y_Francisco_%C3%8Dtalo_Curcio_01.jpg",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/entrega-de-diploma-por-parte-de-la-unlp-a-los-doct-a6660c.jpg",
+   "clase": "foto",
+   "aca": true,
+   "motivo": "persona nombrada",
+   "calco": "",
+   "nombre": "René Favaloro"
+  },
+  "41": {
+   "id": "File:Drs Rene Favaloro and Mason Sones c1970 A0353.jpg",
+   "titulo": "Drs Rene Favaloro and Mason Sones c1970 A0353",
+   "autor": "Cleveland Clinic",
+   "licencia": "CC BY 4.0",
+   "fecha": "circa 1970 date QS:P,+1970-00-00T00:00:0",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Drs_Rene_Favaloro_and_Mason_Sones_c1970_A0353.jpg",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/drs-rene-favaloro-and-mason-sones-c1970-a0353-03ea3c.jpg",
+   "clase": "foto",
+   "aca": true,
+   "motivo": "persona nombrada",
+   "calco": "",
+   "nombre": "René Favaloro"
+  },
+  "49": {
+   "id": "https://www.infobae.com/2013/10/09/1514794-la-ultima-carta-favaloro-antes-morir/",
+   "titulo": "Fuente 11: www.infobae.com",
+   "autor": "www.infobae.com",
+   "licencia": "de terceros, captura usada como cita",
+   "fecha": "",
+   "enlace": "https://www.infobae.com/2013/10/09/1514794-la-ultima-carta-favaloro-antes-morir/",
+   "origen": "captura de la fuente del guion",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/fuente-11-www-infobae-com-medicos.png",
+   "clase": "documento",
+   "motivo": "pasaje",
+   "subraya": "los mecanismos del retorno y los porcentajes que recibirán",
+   "pasaje": [
+    1011,
+    4,
+    6
+   ],
+   "cita": "(Infobae, 2013)"
+  },
+  "54": {
+   "id": "File:Edificio del Ministerio del Interior de Argentina.JPG",
+   "titulo": "Edificio del Ministerio del Interior de Argentina",
+   "autor": "Elsapucai",
+   "licencia": "Public domain",
+   "fecha": "2010-04-23",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Edificio_del_Ministerio_del_Interior_de_Argentina.JPG",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/edificio-del-ministerio-del-interior-de-argentina-37cf47.jpg",
+   "clase": "foto",
+   "aca": true,
+   "motivo": "elegida a mano",
+   "calco": ""
+  },
+  "66": {
+   "id": "File:Hospital Zubizarreta.JPG",
+   "titulo": "Hospital Zubizarreta",
+   "autor": "User:Thanos",
+   "licencia": "Public domain",
+   "fecha": "2006-12-23",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Hospital_Zubizarreta.JPG",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/hospital-zubizarreta-c0914e.jpg",
+   "clase": "foto",
+   "aca": true,
+   "motivo": "elegida a mano",
+   "calco": ""
+  },
+  "71": {
+   "id": "File:Rene Favaloro.JPG",
+   "titulo": "Rene Favaloro",
+   "autor": "Unknown author Unknown author",
+   "licencia": "Public domain",
+   "fecha": "Unknown date",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Rene_Favaloro.JPG",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/rene-favaloro-14e6ab.jpg",
+   "clase": "foto",
+   "aca": true,
+   "motivo": "persona nombrada",
+   "calco": "",
+   "nombre": "René Favaloro"
+  },
+  "2": {
+   "id": "File:Taxi argentino.JPG",
+   "titulo": "Taxi argentino",
+   "autor": "Thialfi",
+   "licencia": "Public domain",
+   "fecha": "2007-11-12",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Taxi_argentino.JPG",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/taxi-argentino-1f3484.jpg",
+   "clase": "foto",
+   "aca": true,
+   "motivo": "Taxis porteños de época, claros y reconocibles"
+  },
+  "9": {
+   "id": "File:Preparativos elecciones nacionales del 2009-06-28 en Córdoba - 2009-06-26 - 02.jpg",
+   "titulo": "Preparativos elecciones nacionales del 2009-06-28 en Córdoba - 2009-06-26 - 02",
+   "autor": "Alakasam .",
+   "licencia": "CC BY-SA 3.0",
+   "fecha": "2009-06-26",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Preparativos_elecciones_nacionales_del_2009-06-28_en_C%C3%B3rdoba_-_2009-06-26_-_02.jpg",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/preparativos-elecciones-nacionales-del-2009-06-28--05006b.jpg",
+   "clase": "foto",
+   "aca": true,
+   "motivo": "elegida a mano",
+   "calco": ""
+  },
+  "24": {
+   "id": "File:Buenos Aires - San Nicolás - Palacio de Correos 2.JPG",
+   "titulo": "Buenos Aires - San Nicolás - Palacio de Correos 2",
+   "autor": "Leandro Kibisz",
+   "licencia": "CC BY-SA 3.0",
+   "fecha": "2004-01-01 12:12:49",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Buenos_Aires_-_San_Nicol%C3%A1s_-_Palacio_de_Correos_2.JPG",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/buenos-aires-san-nicol-s-palacio-de-correos-2-ee5cab.jpg",
+   "clase": "foto",
+   "aca": true,
+   "motivo": "elegida a mano",
+   "calco": ""
+  },
+  "58": {
+   "id": "File:Diagonal Sur de Alsina a Yrigoyen.JPG",
+   "titulo": "Diagonal Sur de Alsina a Yrigoyen",
+   "autor": "Elsapucai",
+   "licencia": "CC BY 3.0",
+   "fecha": "2010-03-26",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Diagonal_Sur_de_Alsina_a_Yrigoyen.JPG",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/diagonal-sur-de-alsina-a-yrigoyen-a6e7bf.jpg",
+   "clase": "foto",
+   "aca": true,
+   "motivo": "elegida a mano",
+   "calco": ""
+  },
+  "37": {
+   "id": "https://www.lanacion.com.ar/sociedad/habia-una-negociacion-con-el-pami-nid27439/",
+   "titulo": "Fuente 8: www.lanacion.com.ar",
+   "autor": "www.lanacion.com.ar",
+   "licencia": "de terceros, captura usada como cita",
+   "fecha": "",
+   "enlace": "https://www.lanacion.com.ar/sociedad/habia-una-negociacion-con-el-pami-nid27439/",
+   "origen": "captura de la fuente del guion",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/fuente-8-www-lanacion-com-verificacion.png",
+   "clase": "documento",
+   "motivo": "pasaje",
+   "subraya": "la verificación contable se hizo el 18 de julio",
+   "pasaje": [
+    2008,
+    1,
+    2
+   ],
+   "cita": "(La Nación, 2000)"
+  },
+  "65": {
+   "id": "File:Evita - Eva Peron - La Recoleta Cemetery - Buenos Aires Argentina (5269874644).jpg",
+   "titulo": "Evita - Eva Peron - La Recoleta Cemetery - Buenos Aires Argentina (5269874644)",
+   "autor": "David Berkowitz from New York, NY, USA",
+   "licencia": "CC BY 2.0",
+   "fecha": "2010-12-10 09:39",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Evita_-_Eva_Peron_-_La_Recoleta_Cemetery_-_Buenos_Aires_Argentina_(5269874644).jpg",
+   "origen": "Wikimedia Commons",
+   "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/placa-evita-almirante-brown.jpg",
+   "clase": "foto",
+   "aca": true,
+   "motivo": "elegida a mano",
+   "calco": ""
+  },
+  "19": null,
+  "39": null,
+  "43": null
+ },
+ "malas": {
+  "2": [
+   "File:Florida str(js).jpg"
+  ],
+  "9": [
+   "File:Hugo Orlando Gatti votando en 1983.png"
+  ],
+  "37": [
+   "doc:[8, 73, 75]"
+  ],
+  "63": [
+   "File:Kirchner-Scioli Elecciones 2009.jpg"
+  ],
+  "65": [
+   "File:Eva Perón en la Plaza 25 de Mayo de 1810, Resistencia.jpg"
+  ],
+  "39": [
+   "File:Hospital fernandez buenosaires.jpg"
+  ],
+  "62": [
+   "File:Edificio Dorrego (puerta).JPG"
+  ]
+ }
+}

@@ -219,6 +219,10 @@ Commit `f55e411d1496efe60e01338866b402d18da352ab`.
 1. **Paso:** datos y métricas; extrae información de sitios. 2. **PC:** corre en la nube de Apify. 3. **Costo.** Leído: cuenta y clave; 5 dólares gratis por mes y después **se paga por uso**. Consumo medio. 4. **Licencia:** MIT; no da derecho sobre lo extraído. 5. **Riesgos.** Leído: telemetría prendida por defecto. 6. **Se pisa con:** xurl para métricas. 7. **Estética:** no aplica.
 **Motivo:** cuesta plata y no hace falta.
 
+### 27. Acly/MobileSAM (instalado el 29/12/2026, con el OK de Agus)
+1. **Paso:** rastreos; separa el objeto del fondo. 2. **PC:** 45 MB, cerca de 1 segundo por foto, sin placa. 3. **Costo:** gratis, sin Claude. 4. **Licencia:** MIT. 5. **Versión fija:** `0d3b403339b4674a82493d5e97964dd78089ddc8`, en `herramientas/modelos/mobilesam/` (fuera de Git). 6. **Se pisa con:** el recorte por color, que queda de repuesto si falta la carpeta.
+**Prueba:** 8 objetos, mismo rectángulo: MobileSAM 8 bien; el método anterior, 4. Juicio de Claude a ojo. Sin probar en filmaciones.
+
 ## 5. Convivencia con OpenMontage
 
 OpenMontage suma, no reemplaza. Donde los dos hacen lo mismo, **seguimos con lo nuestro** (criterio del 25/12/2026). Por ahora solo entra su buscador; las demás "Prueba A/B" quedan escritas y en espera.

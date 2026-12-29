@@ -1,12 +1,18 @@
+---
+orientada_a: ""
+ensayo: ""
+clip: ""
+---
 # Guía de estilo · Línea N: nombre
 
 > **Cómo se usa**
 > 1. Copiá este archivo como `NN-nombre.md`.
 > 2. Completá primero la sección 1. Si no sale en una frase, la línea todavía no está clara.
-> 3. Marcá cada regla: `[A]` aprobada por Agus, `[P]` propuesta.
-> 4. Hacé una prueba de 20 a 30 segundos antes de un video entero.
-> 5. Pasá a `[A]` solo lo que Agus apruebe viendo esa prueba.
-> 6. Borrá este recuadro y las preguntas en cursiva.
+> 3. Arriba de todo: para qué está orientada y a dónde sale cada formato (X, YouTube, Instagram, TikTok, separados por coma; vacío si no hace ese formato). `clip` es el corto vertical: Shorts, Reels y TikTok. n8n elige el camino con eso. Después hay que correr `taller/n8n/armar_obsidian.py` e importarlo.
+> 4. Marcá cada regla: `[A]` aprobada por Agus, `[P]` propuesta.
+> 5. Hacé una prueba de 20 a 30 segundos antes de un video entero.
+> 6. Pasá a `[A]` solo lo que Agus apruebe viendo esa prueba.
+> 7. Borrá este recuadro y las preguntas en cursiva.
 >
 > El ejemplo completo es `01-archivo-rojo-lapiz.md`.
 

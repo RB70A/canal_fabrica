@@ -1,0 +1,46 @@
+{
+ "archivo": "Por qué el Falcon verde da miedo.md",
+ "tipo": "guion",
+ "autor": "sistema",
+ "huella": "2528b0f1fe234d71",
+ "vueltas": [
+  {
+   "marcas": [],
+   "preguntas": [
+    {
+     "numero": 1,
+     "falla": false,
+     "motivo": "Las frases aportan datos, ejemplos o una opinión concreta sobre por qué la falta de patente daba miedo."
+    },
+    {
+     "numero": 2,
+     "falla": false,
+     "motivo": "El recorrido es lógico: la popularidad del auto, los testimonios, el expediente, el color, la patente y el cierre."
+    },
+    {
+     "numero": 3,
+     "falla": false,
+     "motivo": "No hay ninguna figura repetida más de dos veces. Las preguntas con respuesta son propias de la narración oral."
+    },
+    {
+     "numero": 4,
+     "falla": false,
+     "motivo": "El final agrega algo: contrasta el auto que todos reconocen con la identidad del conductor, que muchas familias todavía no saben."
+    },
+    {
+     "numero": 5,
+     "falla": false,
+     "motivo": "No hay fragmentos sueltos puestos solo para generar drama."
+    }
+   ],
+   "fallas": [],
+   "consumo": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 4920,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 867
+   }
+  }
+ ],
+ "resultado": "pasa"
+}

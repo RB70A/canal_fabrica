@@ -1,0 +1,65 @@
+[
+ {
+  "id": "canalalarma00001",
+  "name": "Canal: alarma",
+  "active": false,
+  "nodes": [
+   {
+    "id": "c2-00",
+    "name": "Se cortó un flujo",
+    "type": "n8n-nodes-base.errorTrigger",
+    "typeVersion": 1,
+    "position": [
+     0,
+     0
+    ],
+    "parameters": {}
+   },
+   {
+    "id": "c2-01",
+    "name": "Avisar por Telegram",
+    "type": "n8n-nodes-base.httpRequest",
+    "typeVersion": 4.2,
+    "position": [
+     240,
+     0
+    ],
+    "parameters": {
+     "method": "POST",
+     "url": "http://host.docker.internal:8765/accion/telegram",
+     "authentication": "genericCredentialType",
+     "genericAuthType": "httpHeaderAuth",
+     "sendBody": true,
+     "specifyBody": "json",
+     "jsonBody": "={{ { mensaje: 'n8n se cortó en «' + $json.workflow.name + '»: ' + String($json.execution?.error?.message || $json.trigger?.error?.message || 'sin detalle').slice(0,300) } }}",
+     "options": {
+      "timeout": 5400000
+     }
+    },
+    "credentials": {
+     "httpHeaderAuth": {
+      "id": "canalservicio001",
+      "name": "Servicio local del canal"
+     }
+    }
+   }
+  ],
+  "connections": {
+   "Se cortó un flujo": {
+    "main": [
+     [
+      {
+       "node": "Avisar por Telegram",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   }
+  },
+  "settings": {
+   "executionOrder": "v1",
+   "timezone": "America/Argentina/Buenos_Aires"
+  }
+ }
+]

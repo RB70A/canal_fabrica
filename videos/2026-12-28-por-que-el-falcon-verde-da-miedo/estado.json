@@ -1,0 +1,268 @@
+{
+ "video": "2026-12-28-por-que-el-falcon-verde-da-miedo",
+ "estado": "frenado",
+ "idea": "ideas/Idea el mito de los falcon verdes.md",
+ "aclaracion": "",
+ "guion": "guiones/guiones/Por qué el Falcon verde da miedo.md",
+ "canal": "Principal",
+ "guia_guion": "01-archivo-rojo-lapiz",
+ "autor": "sistema",
+ "huella_sistema": "e554f13f24f8294e",
+ "control_escritura": {
+  "guion": {
+   "resultado": "pasa",
+   "huella": "2528b0f1fe234d71"
+  }
+ },
+ "verificacion": {
+  "huella": "e554f13f24f8294e",
+  "fecha": "2026-12-28",
+  "afirmaciones": [
+   {
+    "frase": "¿Por qué alguien dice \"Falcon verde\" en la Argentina y casi nadie piensa en un auto?",
+    "fuentes": [],
+    "estado": "sabida",
+    "motivo": "Es una pregunta al que mira sobre una asociación muy conocida."
+   },
+   {
+    "frase": "Capaz que en tu familia hubo uno. El del abuelo, el del vecino que lo lavaba los domingos, el taxi que te llevó alguna vez.",
+    "fuentes": [],
+    "estado": "sabida",
+    "motivo": "Es un recuerdo dirigido al que mira, no un dato a verificar."
+   },
+   {
+    "frase": "Se fabricaron 494.209 entre 1962 y 1991 [1]",
+    "fuentes": [
+     1
+    ],
+    "estado": "confirmada",
+    "motivo": "Parabrisas da 494.209 unidades producidas, desde enero de 1962 hasta septiembre de 1991."
+   },
+   {
+    "frase": "así que era difícil salir a la calle y no cruzarse con un Falcon.",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es una valoración coloquial sobre lo común que era el auto."
+   },
+   {
+    "frase": "Era tan común que también lo usaban de patrullero la Policía Federal y varias policías provinciales.",
+    "fuentes": [
+     2
+    ],
+    "estado": "confirmada",
+    "motivo": "Parabrisas dice que fue usado como patrullero por las policías Federal y provinciales."
+   },
+   {
+    "frase": "Al Estado le gustaba porque era amplio, robusto y tenía un baúl grande [2].",
+    "fuentes": [
+     2
+    ],
+    "estado": "confirmada",
+    "motivo": "Parabrisas atribuye la elección de los organismos de seguridad a la habitabilidad, la robustez y el baúl amplio."
+   },
+   {
+    "frase": "Sale de los testimonios, y también de un expediente.",
+    "fuentes": [
+     2,
+     6
+    ],
+    "estado": "confirmada",
+    "motivo": "Parabrisas habla de numerosos testimonios y Página/12 del expediente 274/77."
+   },
+   {
+    "frase": "San Miguel de Tucumán, 6 de julio de 1977, nueve y media de la noche. Matías Pereyra está charlando con un amigo en 25 de Mayo y Santa Fe, cuando tres hombres armados, vestidos de civil, lo suben a un Ford Falcon verde sin patente y lo llevan a la Jefatura de Policía.",
+    "fuentes": [
+     3
+    ],
+    "estado": "confirmada",
+    "motivo": "La Gaceta da la misma fecha, hora, esquina, cantidad de hombres, auto y destino."
+   },
+   {
+    "frase": "Tres meses después secuestran a su hermana, que en ese mismo lugar llega a escuchar la voz de él. A ella la liberaron.",
+    "fuentes": [
+     3
+    ],
+    "estado": "confirmada",
+    "motivo": "La Gaceta dice que la hermana fue secuestrada tres meses después, llevada al mismo centro, donde escuchó a Matías, y luego liberada."
+   },
+   {
+    "frase": "Matías seguía desaparecido cuando el caso llegó a juicio, en 2012 [3].",
+    "fuentes": [
+     3
+    ],
+    "estado": "confirmada",
+    "motivo": "La nota de La Gaceta, de diciembre de 2012 y sobre la megacausa en juicio, dice que continúa desaparecido."
+   },
+   {
+    "frase": "Robert Cox dirigía el Buenos Aires Herald, uno de los pocos diarios que contaban lo que estaba pasando.",
+    "fuentes": [
+     4
+    ],
+    "estado": "confirmada",
+    "motivo": "Ámbito presenta a Cox al frente del Herald como una de las pocas voces del periodismo que denunció sistemáticamente."
+   },
+   {
+    "frase": "Él creyó que después del golpe las fuerzas iban a actuar dentro de la ley, pero recordó otra cosa: \"Los Ford Falcon sin patente seguían circulando y llevándose gente\" [4].",
+    "fuentes": [
+     4
+    ],
+    "estado": "confirmada",
+    "motivo": "Ámbito recoge la expectativa de Cox de que actuaran dentro de la ley y la cita textual."
+   },
+   {
+    "frase": "Según la investigación de la historiadora Karen Robert, para 1975 la Triple A ya usaba Falcon sin patente para secuestrar [5].",
+    "fuentes": [
+     5
+    ],
+    "estado": "confirmada",
+    "motivo": "La reseña en ReVista dice que para 1975 la Triple A usaba el Falcon sin patente para secuestrar."
+   },
+   {
+    "frase": "Eso fue antes del golpe, durante un gobierno constitucional.",
+    "fuentes": [],
+    "estado": "sabida",
+    "motivo": "En 1975 gobernaba Isabel Perón, antes del golpe de 1976."
+   },
+   {
+    "frase": "En 1977 el ministro del Interior de la dictadura, el general Albano Harguindeguy, mandó comprar 90 autos \"no identificables\" para las policías de varias provincias.",
+    "fuentes": [
+     6
+    ],
+    "estado": "confirmada",
+    "motivo": "Página/12 dice que Harguindeguy mandó adquirir 90 automóviles no identificables en 1977 para la represión policial en provincias."
+   },
+   {
+    "frase": "Eligieron Ford Falcon, y todo quedó asentado en un expediente secreto, el 274 de 1977 [6].",
+    "fuentes": [
+     6
+    ],
+    "estado": "confirmada",
+    "motivo": "Página/12 identifica los Ford Falcon y el expediente secreto 274/77."
+   },
+   {
+    "frase": "Costaron 432 millones de pesos de la época, unos 7.593 dólares cada uno, y se terminaron de pagar en marzo de 1978 [6].",
+    "fuentes": [
+     6
+    ],
+    "estado": "confirmada",
+    "motivo": "Página/12 da las mismas cifras y la misma fecha de pago."
+   },
+   {
+    "frase": "La plata era pública, o sea que la gente pagó con sus impuestos unos autos que no debía poder reconocer.",
+    "fuentes": [
+     6
+    ],
+    "estado": "sabida",
+    "motivo": "Se desprende de que fue una compra del Estado, ya confirmada, aunque la nota no hable de impuestos."
+   },
+   {
+    "frase": "Los militares habían ordenado destruir esos papeles, pero este expediente se salvó y quedó en el Archivo General de la Nación.",
+    "fuentes": [
+     6
+    ],
+    "estado": "confirmada",
+    "motivo": "Página/12 dice que se salvó de la destrucción ordenada por los militares y que lo conserva el Archivo General de la Nación."
+   },
+   {
+    "frase": "Según la investigación de Página 12, la mayoría de esos autos terminó en operativos clandestinos [6].",
+    "fuentes": [
+     6
+    ],
+    "estado": "confirmada",
+    "motivo": "Página/12 dice que en la mayoría de los casos sirvieron para operativos clandestinos."
+   },
+   {
+    "frase": "¿Eran todos verdes? No. En Tucumán, a Luisa Ana Ibáñez se la llevaron en un Falcon anaranjado, también sin patente [3].",
+    "fuentes": [
+     3
+    ],
+    "estado": "confirmada",
+    "motivo": "La Gaceta dice que se la llevaron en un Ford Falcon anaranjado sin patente."
+   },
+   {
+    "frase": "En Neuquén, el fallo por el secuestro de Oscar Ragni habla de un Falcon azul, con radio y armas [7].",
+    "fuentes": [
+     7
+    ],
+    "estado": "confirmada",
+    "motivo": "El texto de la sentencia publicado por Nizkor dice que iban en un Ford Falcon azul, con radio y armas."
+   },
+   {
+    "frase": "Y en los expedientes tucumanos aparecen además un Torino y un Peugeot 504 [3].",
+    "fuentes": [
+     3
+    ],
+    "estado": "confirmada",
+    "motivo": "La Gaceta menciona casos con un Torino y con un Peugeot 504."
+   },
+   {
+    "frase": "El verde era el color que predominaba, según la revista Parabrisas [2], y fue el que quedó en la memoria.",
+    "fuentes": [
+     2
+    ],
+    "estado": "confirmada",
+    "motivo": "Parabrisas dice que en la memoria colectiva el Falcon aparece preferentemente de color verde, aunque también los había grises y celestes."
+   },
+   {
+    "frase": "Tampoco eran siempre militares los que iban adentro: podían ser policías, o grupos parapoliciales.",
+    "fuentes": [
+     3,
+     5
+    ],
+    "estado": "confirmada",
+    "motivo": "Las fuentes muestran a policías en operativos de Tucumán y a la Triple A usando Falcon."
+   },
+   {
+    "frase": "Y un Falcon verde estacionado en la cuadra podía ser, simplemente, el auto de un vecino.",
+    "fuentes": [],
+    "estado": "sabida",
+    "motivo": "Era un auto de venta masiva y uso particular."
+   },
+   {
+    "frase": "A mí me parece que ahí estaba buena parte del miedo. Mirabas por la ventana y no tenías manera de saber cuál de los dos era.",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Se presenta expresamente como una valoración personal."
+   },
+   {
+    "frase": "Para eso existe una patente, para que cualquiera pueda anotar un número y después preguntar quién manejaba. Si al auto se la sacan, tu familia ve cómo te llevan y no tiene ni un dato para darle a un juez.",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es una reflexión sobre la función de la patente y las consecuencias de quitarla."
+   },
+   {
+    "frase": "Cox lo preguntó en su diario, en plena dictadura: ¿hay alguna situación posible que justifique que la policía use autos sin identificación y sin patente? [5]",
+    "fuentes": [
+     5
+    ],
+    "estado": "no_confirmada",
+    "motivo": "ReVista confirma la pregunta de Cox, director del Herald, pero no la fecha, así que no prueba que la haya hecho en plena dictadura."
+   },
+   {
+    "frase": "El Estado había pedido autos que nadie pudiera identificar, y casi cincuenta años después es el auto que todos reconocemos.",
+    "fuentes": [
+     6
+    ],
+    "estado": "confirmada",
+    "motivo": "Repite la compra de autos no identificables que documenta Página/12, ocurrida en 1977."
+   },
+   {
+    "frase": "Lo que muchas familias todavía no saben es quién iba al volante.",
+    "fuentes": [],
+    "estado": "sabida",
+    "motivo": "Es notorio que muchas familias de desaparecidos siguen sin saber quiénes fueron los responsables."
+   }
+  ]
+ },
+ "estado_anterior": "guion",
+ "frenado_por": "verificar",
+ "motivo": "1 frase sin fuente",
+ "pospuesto": true,
+ "decisiones": [
+  {
+   "fecha": "2026-12-28T17:52",
+   "quien": "Agus",
+   "que": "posponer"
+  }
+ ]
+}

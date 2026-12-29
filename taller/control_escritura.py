@@ -13,7 +13,7 @@ import random, threading, time
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REGLAS = os.path.join(RAIZ, 'fichas', 'reglas-escritura.md')
-MODELO, VUELTAS, VERSION = 'sonnet', 2, 2
+MODELO, VUELTAS, VERSION = 'sonnet', 2, 3
 PERDIDA, MINIMO = .2, 12  # si corregir borra más que esto del texto, y al menos 12 palabras, no se toca y se frena: hay que escribirlo de nuevo
 JERGA = ['error de diseño', 'modo borrador', 'editable', 'versión beta', 'resetear', 'hackear', 'en modo ']
 SER = r'(?:es|era|eran|fue|fueron|son|será|serán|se trata|se trataba)'
@@ -104,7 +104,7 @@ SISTEMA = '''Controlás textos en español rioplatense contra las reglas de escr
 
 Cómo revisar:
 - Respondé las cinco preguntas del chequeo, en orden. Si una falla, tiene que haber al menos una frase que lo muestre en "fallas".
-- Marcá solo incumplimientos claros. Las reglas admiten usos puntuales: una antítesis sola, o una figura usada una o dos veces, no son falla. Una negación que informa un hecho no es antítesis. Ante la duda, no marques.
+- El texto lo escribió una IA y las reglas son obligatorias: recorrelo oración por oración, contra cada regla, y marcá todo incumplimiento, también los leves. Los únicos usos permitidos son los que la propia regla admite: una antítesis sola, o una figura usada una o dos veces. Una negación que informa un hecho no es antítesis.
 - Es narración para escuchar: preguntar y contestar, hablar de vos y alguna frase corta con ritmo son parte del estilo.
 - En la narración pesa el ritmo: un remate que retoma lo dicho no es falla de la regla 13 si la última línea del texto agrega algo.
 - Regla 14, si figura abajo: mirá la primera oración. Falla si es un saludo, una presentación, una fecha o contexto; si es una pregunta que da curiosidad o una declaración fuerte, cumple. Al reescribirla usá solo datos que ya estén en el texto.
@@ -114,10 +114,12 @@ Cómo revisar:
 - Si no hay fallas, devolvé la lista vacía.
 
 '''
-def pide_claude(texto, ms, tipo):
+DE_IA = '- El texto lo escribió una IA y las reglas son obligatorias: recorrelo oración por oración, contra cada regla, y marcá todo incumplimiento, también los leves.'
+DE_AGUS = '- El texto lo escribió Agus y decide él: solo se le avisa. Marcá los incumplimientos claros de cada regla. Sus frases figuradas, sus opiniones y su intención no son fallas. En "motivo", explicale en una oración corta y sin tecnicismos qué regla toca.'
+def pide_claude(texto, ms, tipo, autor='sistema'):
     lista = '\n'.join(f'- regla {m["regla"]}, {m["marca"]}: {m["frase"]}' for m in ms) or '- ninguna'
     with tempfile.TemporaryDirectory() as d:  # carpeta vacía: no lee el proyecto
-        s = os.path.join(d, 'sistema.txt'); escribe(s, SISTEMA + reglas(tipo))
+        s = os.path.join(d, 'sistema.txt'); escribe(s, (SISTEMA.replace(DE_IA, DE_AGUS) if autor == 'agus' else SISTEMA) + reglas(tipo))
         cmd = ['claude', '-p', '--model', MODELO, '--safe-mode', '--tools', '', '--strict-mcp-config', '--no-session-persistence', '--system-prompt-file', s, '--output-format', 'json', '--json-schema', json.dumps(ESQUEMA)]
         try: r = subprocess.run(cmd, input=f'<texto>\n{texto.strip()}\n</texto>\n\nMarcas automáticas:\n{lista}', capture_output=True, encoding='utf8', cwd=d, timeout=420)
         except (OSError, subprocess.TimeoutExpired) as x: raise ErrorClaude(str(x)[:300])

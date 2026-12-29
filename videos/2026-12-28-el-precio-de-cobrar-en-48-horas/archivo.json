@@ -1,0 +1,2468 @@
+{
+ "epoca": {
+  "desde": 1993,
+  "hasta": 2000
+ },
+ "portada": {
+  "id": "File:Justicialismo Mercedes.JPG",
+  "titulo": "Justicialismo Mercedes",
+  "autor": "Thialfi",
+  "licencia": "Public domain",
+  "fecha": "2008-01-30",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Justicialismo_Mercedes.JPG",
+  "origen": "Wikimedia Commons",
+  "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/justicialismo-mercedes-5353f4.jpg",
+  "clase": "foto",
+  "motivo": "Carteles en local no; multitud peronista sirve oscurecida"
+ },
+ "escenas": [
+  {
+   "bloque": 0,
+   "empieza": "¿Cuántas veces escuchaste",
+   "idea": "La frase habla de la política y todos la conocemos",
+   "tipo": "foto",
+   "se_ve": "Acto peronista de los años 90 visto de lejos, con multitud y banderas, oscuro y sin carteles legibles",
+   "busquedas": [
+    "acto peronista",
+    "Partido Justicialista"
+   ],
+   "archivos": [
+    "Peronismo y PJ",
+    "Marchas y protestas argentinas"
+   ],
+   "dibujo": "La línea roja nace y subraya «roban» en el título a mano",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 0.0,
+   "hasta": 3.77,
+   "archivo": {
+    "id": "File:MarchaApoyoCristina-1abr08.JPG",
+    "titulo": "MarchaApoyoCristina-1abr08",
+    "autor": "Roblespepe",
+    "licencia": "CC BY-SA 4.0",
+    "fecha": "2008-04-01",
+    "enlace": "https://commons.wikimedia.org/wiki/File:MarchaApoyoCristina-1abr08.JPG",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/marchaapoyocristina-1abr08-5d666d.jpg",
+    "clase": "foto",
+    "motivo": "Multitud peronista lejana, distinta a la portada"
+   }
+  },
+  {
+   "bloque": 0,
+   "empieza": "Ya sea en un asado",
+   "idea": "Se dice en la mesa, entre amigos y familia",
+   "tipo": "foto",
+   "se_ve": "Asado argentino: parrilla con carne y gente reunida alrededor",
+   "busquedas": [
+    "asado",
+    "parrilla"
+   ],
+   "archivos": [
+    "Campo argentino"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 3.77,
+   "hasta": 5.13,
+   "archivo": {
+    "id": "File:Gaucho preparando el asado en San Antonio de Areco, Argentina (2360383807).jpg",
+    "titulo": "Gaucho preparando el asado en San Antonio de Areco, Argentina (2360383807)",
+    "autor": "Carlos Adampol Galindo from DF, México",
+    "licencia": "CC BY-SA 2.0",
+    "fecha": "2008-03-21 11:50",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Gaucho_preparando_el_asado_en_San_Antonio_de_Areco,_Argentina_(2360383807).jpg",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/gaucho-preparando-el-asado-en-san-antonio-de-areco-33e04d.jpg",
+    "clase": "foto",
+    "aca": true,
+    "motivo": "Asado argentino; la primera muestra gente"
+   }
+  },
+  {
+   "bloque": 0,
+   "empieza": "en un taxi",
+   "idea": "También se escucha en la calle, de boca de cualquiera",
+   "tipo": "foto",
+   "se_ve": "Taxis negros y amarillos andando por una avenida de Buenos Aires en los años 90 o 2000",
+   "busquedas": [
+    "taxi Buenos Aires",
+    "taxi"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 5.13,
+   "hasta": 8.79,
+   "archivo": {
+    "id": "File:Taxi argentino.JPG",
+    "titulo": "Taxi argentino",
+    "autor": "Thialfi",
+    "licencia": "Public domain",
+    "fecha": "2007-11-12",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Taxi_argentino.JPG",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/taxi-argentino-1f3484.jpg",
+    "clase": "foto",
+    "aca": true,
+    "motivo": "Taxis porteños de época, claros y reconocibles"
+   }
+  },
+  {
+   "bloque": 0,
+   "empieza": "como quien acepta",
+   "idea": "El robo se toma como algo inevitable, como el clima",
+   "tipo": "foto",
+   "se_ve": "Lluvia sobre una calle porteña, gente con paraguas que sigue caminando",
+   "busquedas": [
+    "lluvia Buenos Aires",
+    "Buenos Aires rain"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 8.79,
+   "hasta": 11.73,
+   "archivo": {
+    "id": "7a23acbe-375d-47b1-a718-bf281c640985",
+    "titulo": "Buenos Aires gris",
+    "autor": "Leandro Martinez",
+    "licencia": "CC BY 2.0",
+    "fecha": "subida a Flickr hacia 2009",
+    "enlace": "https://www.flickr.com/photos/34828795@N00/4124910208",
+    "origen": "flickr, por Openverse",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/buenos-aires-gris-2205c1.jpg",
+    "clase": "foto",
+    "aca": true,
+    "motivo": "elegida a mano",
+    "calco": ""
+   }
+  },
+  {
+   "bloque": 1,
+   "empieza": "En 2013 la Universidad",
+   "idea": "Una universidad argentina midió cuánto se acepta la corrupción",
+   "tipo": "dibujo",
+   "se_ve": "Edificio de la Universidad de Belgrano, en Buenos Aires",
+   "busquedas": [
+    "Universidad de Belgrano",
+    "Belgrano"
+   ],
+   "archivos": [
+    "Calles de Buenos Aires"
+   ],
+   "dibujo": "Una hoja de encuesta a mano sobre rojo pleno, con una pregunta y casillas; las cruces se van marcando una por una",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 11.73,
+   "hasta": 16.03,
+   "archivo": null
+  },
+  {
+   "bloque": 1,
+   "empieza": "el 55 por ciento",
+   "idea": "Más de la mitad toleraba al corrupto si había bonanza",
+   "tipo": "documento",
+   "se_ve": "Nota de Sitio Andino del 4 de junio de 2013 sobre la encuesta, en el pasaje que da el 55 por ciento que aceptaría a un político corrupto si mejora la economía",
+   "busquedas": [
+    "encuesta corrupción Belgrano",
+    "Sitio Andino corrupción"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase completa del 55 por ciento",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "(Sitio Andino, 2013)",
+   "color": false,
+   "personas": [],
+   "desde": 16.03,
+   "hasta": 21.09,
+   "archivo": {
+    "id": "https://www.sitioandino.com.ar/n/79035-mas-de-la-mitad-de-los-argentinos-tolera-la-corrupcion-si-la-gestion-es-buena",
+    "titulo": "Fuente 1: www.sitioandino.com.ar",
+    "autor": "www.sitioandino.com.ar",
+    "licencia": "de terceros, captura usada como cita",
+    "fecha": "",
+    "enlace": "https://www.sitioandino.com.ar/n/79035-mas-de-la-mitad-de-los-argentinos-tolera-la-corrupcion-si-la-gestion-es-buena",
+    "origen": "captura de la fuente del guion",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/fuente-1-www-sitioandino-com-ar-ee74a8-bf4415.png",
+    "clase": "documento",
+    "motivo": "pasaje",
+    "subraya": "55% aceptaría a lun político que mejore la economía",
+    "pasaje": [
+     1,
+     28,
+     30
+    ],
+    "cita": "(Sitio Andino, 2013)"
+   }
+  },
+  {
+   "bloque": 1,
+   "empieza": "y el 40 por ciento",
+   "idea": "Los que lo rechazaban eran menos",
+   "tipo": "filmacion",
+   "se_ve": "Peatones que se cruzan en la calle Florida, en Buenos Aires, vistos de lejos",
+   "busquedas": [
+    "calle Florida",
+    "Buenos Aires pedestrians"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "40 por ciento",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 21.09,
+   "hasta": 23.75,
+   "archivo": {
+    "id": "File:20060128 - Calle Florida.jpg",
+    "titulo": "20060128 - Calle Florida",
+    "autor": "Mr. Tickle",
+    "licencia": "Public domain",
+    "fecha": "2006-01-28",
+    "enlace": "https://commons.wikimedia.org/wiki/File:20060128_-_Calle_Florida.jpg",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/20060128-calle-florida-380113.jpg",
+    "clase": "foto",
+    "motivo": "Peatonales porteñas con gente, sin acusar a nadie"
+   }
+  },
+  {
+   "bloque": 2,
+   "empieza": "Dos investigadores estudiaron",
+   "idea": "El mismo fenómeno se estudió en un estado de Brasil",
+   "tipo": "foto",
+   "se_ve": "Vista de Recife, capital de Pernambuco, alrededor del año 2000",
+   "busquedas": [
+    "Recife Pernambuco",
+    "Recife city"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 23.75,
+   "hasta": 29.27,
+   "archivo": {
+    "id": "File:Recife-PonteNassau.jpg",
+    "titulo": "Recife-PonteNassau",
+    "autor": "Mateus Morais from Recife",
+    "licencia": "CC BY 2.0",
+    "fecha": "2006-09-29 12:12",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Recife-PonteNassau.jpg",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/recife-pontenassau-e0213a.jpg",
+    "clase": "foto",
+    "aca": false,
+    "motivo": "elegida a mano",
+    "calco": ""
+   }
+  },
+  {
+   "bloque": 2,
+   "empieza": "donde existe la misma frase",
+   "idea": "La frase también existe en portugués: «rouba, mas faz»",
+   "tipo": "documento",
+   "se_ve": "Primera página del estudio de Pereira y Melo en Latin American Research Review, con el título que incluye «Rouba, mas faz»",
+   "busquedas": [
+    "Pereira Melo reelecting",
+    "rouba mas faz"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya «Rouba, mas faz» en el título",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "(Pereira y Melo, 2015)",
+   "color": false,
+   "personas": [],
+   "desde": 29.27,
+   "hasta": 31.99,
+   "archivo": {
+    "id": "https://www.cambridge.org/core/journals/latin-american-research-review/article/reelecting-corrupt-incumbents-in-exchange-for-public-goods-rouba-mas-faz-in-brazil/76C427C1AEC0ED3EDB6A96B821913A14",
+    "titulo": "Fuente 2: www.cambridge.org",
+    "autor": "www.cambridge.org",
+    "licencia": "de terceros, captura usada como cita",
+    "fecha": "",
+    "enlace": "https://www.cambridge.org/core/journals/latin-american-research-review/article/reelecting-corrupt-incumbents-in-exchange-for-public-goods-rouba-mas-faz-in-brazil/76C427C1AEC0ED3EDB6A96B821913A14",
+    "origen": "captura de la fuente del guion",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/fuente-2-www-cambridge-org-f9d9ff-366c02.png",
+    "clase": "documento",
+    "motivo": "pasaje",
+    "subraya": "Reelecting Corrupt Incumbents in Exchange for Public Goods: Rouba mas faz",
+    "pasaje": [
+     2,
+     7,
+     9
+    ],
+    "cita": "(Pereira y Melo, 2015)"
+   }
+  },
+  {
+   "bloque": 2,
+   "empieza": "la corrupción le restaba",
+   "idea": "En las urnas, el votante castigaba al corrupto",
+   "tipo": "foto",
+   "se_ve": "Votantes que ponen el sobre en la urna en una escuela argentina",
+   "busquedas": [
+    "urna",
+    "elecciones",
+    "voto"
+   ],
+   "archivos": [
+    "Política argentina"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 31.99,
+   "hasta": 35.75,
+   "archivo": {
+    "id": "File:Preparativos elecciones nacionales del 2009-06-28 en Córdoba - 2009-06-26 - 02.jpg",
+    "titulo": "Preparativos elecciones nacionales del 2009-06-28 en Córdoba - 2009-06-26 - 02",
+    "autor": "Alakasam .",
+    "licencia": "CC BY-SA 3.0",
+    "fecha": "2009-06-26",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Preparativos_elecciones_nacionales_del_2009-06-28_en_C%C3%B3rdoba_-_2009-06-26_-_02.jpg",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/preparativos-elecciones-nacionales-del-2009-06-28--05006b.jpg",
+    "clase": "foto",
+    "aca": true,
+    "motivo": "elegida a mano",
+    "calco": ""
+   }
+  },
+  {
+   "bloque": 2,
+   "empieza": "ese castigo desaparecía",
+   "idea": "Con más obra a la vista, el castigo se borraba",
+   "tipo": "foto",
+   "se_ve": "Obra pública argentina: máquinas que pavimentan una calle o una ruta",
+   "busquedas": [
+    "obra pública",
+    "pavimentación"
+   ],
+   "archivos": [
+    "Gobierno argentino",
+    "Argentina oficial"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 35.75,
+   "hasta": 39.91,
+   "archivo": {
+    "id": "File:Construcción en Córdoba 2008-09-26.jpg",
+    "titulo": "Construcción en Córdoba 2008-09-26",
+    "autor": "https://www.flickr.com/photos/30859901@N03/",
+    "licencia": "CC BY-SA 2.0",
+    "fecha": "2008-09-26",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Construcci%C3%B3n_en_C%C3%B3rdoba_2008-09-26.jpg",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/construcci-n-en-c-rdoba-2008-09-26-a0c010.jpg",
+    "clase": "foto",
+    "aca": true,
+    "motivo": "elegida a mano",
+    "calco": ""
+   }
+  },
+  {
+   "bloque": 3,
+   "empieza": "A mí me parece",
+   "idea": "Quien defiende la frase recibe algo de esa política",
+   "tipo": "filmacion",
+   "se_ve": "Acto del Partido Justicialista de los años 90, con bombos y banderas, visto de lejos",
+   "busquedas": [
+    "acto justicialista",
+    "Peronist rally Argentina"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 39.91,
+   "hasta": 45.2,
+   "archivo": {
+    "id": "File:Museo del Bicentenario - Billetera peronista.jpg",
+    "titulo": "Museo del Bicentenario - Billetera peronista",
+    "autor": "Museo del Bicentenario",
+    "licencia": "CC BY-SA 3.0",
+    "fecha": "2005-08-20 23:47:10",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Museo_del_Bicentenario_-_Billetera_peronista.jpg",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/museo-del-bicentenario-billetera-peronista-9c483a.jpg",
+    "clase": "foto",
+    "motivo": "Billetera peronista: beneficio, sin acusar caras"
+   }
+  },
+  {
+   "bloque": 3,
+   "empieza": "La premisa es",
+   "idea": "El favor recibido tapa lo que falta",
+   "tipo": "foto",
+   "se_ve": "Local partidario peronista, una unidad básica de barrio con los retratos de Perón y Evita",
+   "busquedas": [
+    "unidad básica",
+    "peronismo"
+   ],
+   "archivos": [
+    "Peronismo y PJ",
+    "Perón"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 45.2,
+   "hasta": 48.88,
+   "archivo": {
+    "id": "File:MarchaApoyoCristina-1abr08(9).JPG",
+    "titulo": "MarchaApoyoCristina-1abr08(9)",
+    "autor": "Roblespepe",
+    "licencia": "CC BY-SA 4.0",
+    "fecha": "2008-04-01",
+    "enlace": "https://commons.wikimedia.org/wiki/File:MarchaApoyoCristina-1abr08(9).JPG",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/marchaapoyocristina-1abr08-9-b57791.jpg",
+    "clase": "foto",
+    "motivo": "Acto peronista sin señalar a nadie en particular"
+   }
+  },
+  {
+   "bloque": 3,
+   "empieza": "Y mientras algo me llegue",
+   "idea": "Cada uno mira su lugar en la fila y calla",
+   "tipo": "filmacion",
+   "se_ve": "Fila larga de gente que espera en una vereda de Buenos Aires",
+   "busquedas": [
+    "fila Buenos Aires",
+    "Argentina people queue"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 48.88,
+   "hasta": 51.54,
+   "archivo": {
+    "id": "File:Opening time at the bank, Recoleta, Buenos Aires, Argentina, 28th. Dec. 2010 - Flickr - PhillipC.jpg",
+    "titulo": "Opening time at the bank, Recoleta, Buenos Aires, Argentina, 28th. Dec. 2010 - Flickr - PhillipC",
+    "autor": "Phillip Capper from Wellington, New Zealand Alejandro Bustillo (1889–1982) (building)",
+    "licencia": "CC BY 2.0",
+    "fecha": "2010-12-29 01:01",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Opening_time_at_the_bank,_Recoleta,_Buenos_Aires,_Argentina,_28th._Dec._2010_-_Flickr_-_PhillipC.jpg",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/opening-time-at-the-bank-recoleta-buenos-aires-arg-3cc2ab.jpg",
+    "clase": "foto",
+    "aca": true,
+    "motivo": "Filas cotidianas en Buenos Aires, sin duelo"
+   }
+  },
+  {
+   "bloque": 3,
+   "empieza": "quién se quedó sin",
+   "idea": "Siempre hay alguien que se queda sin lo suyo",
+   "tipo": "foto",
+   "se_ve": "Jubilados argentinos que esperan atención en un hospital público",
+   "busquedas": [
+    "jubilados",
+    "sala de espera"
+   ],
+   "archivos": [
+    "Hospitales argentinos",
+    "Salud argentina"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 51.54,
+   "hasta": 54.1,
+   "archivo": {
+    "id": "File:DefPuebloCABA - Hospital Zubizarreta (1).jpg",
+    "titulo": "DefPuebloCABA - Hospital Zubizarreta (1)",
+    "autor": "Defensoría del Pueblo de la Ciudad de Buenos Aires",
+    "licencia": "CC BY-SA 4.0",
+    "fecha": "2009-03-27 13:27:08",
+    "enlace": "https://commons.wikimedia.org/wiki/File:DefPuebloCABA_-_Hospital_Zubizarreta_(1).jpg",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/defpueblocaba-hospital-zubizarreta-1-3a7137.jpg",
+    "clase": "foto",
+    "aca": true,
+    "motivo": "Gente en la entrada de un hospital público"
+   }
+  },
+  {
+   "bloque": 4,
+   "empieza": "Esta es la historia",
+   "idea": "Este es el hombre que hizo la pregunta incómoda",
+   "tipo": "foto",
+   "se_ve": "Retrato de René Favaloro de los años 90, serio, de guardapolvo o de traje, solo en el cuadro",
+   "busquedas": [
+    "René Favaloro",
+    "Favaloro"
+   ],
+   "archivos": [
+    "Salud argentina",
+    "Argentina histórica"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [
+    "René Favaloro"
+   ],
+   "desde": 54.1,
+   "hasta": 60.32,
+   "archivo": {
+    "id": "ia:TheScienceOfPeaceLectureSeriesReneFavaloroMDNov.1999AHA",
+    "titulo": "The Science Of Peace Lecture Series Rene Favaloro MD Nov. 1999 AHA",
+    "autor": "sin autor indicado",
+    "licencia": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "fecha": "1999-11-01",
+    "enlace": "https://archive.org/details/TheScienceOfPeaceLectureSeriesReneFavaloroMDNov.1999AHA",
+    "origen": "Internet Archive",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/the-science-of-peace-lecture-series-rene-favaloro--527725-5645.mp4",
+    "clase": "filmacion",
+    "motivo": "persona nombrada",
+    "tramo": [
+     564.6,
+     572.3
+    ],
+    "calco": ""
+   }
+  },
+  {
+   "bloque": 5,
+   "empieza": "El 14 de agosto",
+   "idea": "Todo empieza con una carta fechada",
+   "tipo": "filmacion",
+   "se_ve": "Máquina de escribir grande y entera sobre una mesa, con el carro que avanza despacio mientras se escribe una carta, sin texto legible",
+   "busquedas": [
+    "máquina de escribir",
+    "typewriter typing"
+   ],
+   "archivos": [
+    "Gobierno de Estados Unidos"
+   ],
+   "dibujo": "",
+   "calco": "máquina de escribir",
+   "en_pantalla": "14 de agosto de 1997",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 60.32,
+   "hasta": 63.41,
+   "archivo": {
+    "id": "380a8fa8-a584-4ca8-acf3-bc2211c94d9e",
+    "titulo": "Máquina de escribir Underwood",
+    "autor": "Almorca",
+    "licencia": "CC BY 2.0",
+    "fecha": "subida a Flickr hacia 2009",
+    "enlace": "https://www.flickr.com/photos/86253391@N00/3241506306",
+    "origen": "flickr, por Openverse",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/m-quina-de-escribir-underwood-92cfc0.jpg",
+    "clase": "foto",
+    "motivo": "Máquina entera y despegada del fondo"
+   }
+  },
+  {
+   "bloque": 5,
+   "empieza": "René Favaloro, el creador",
+   "idea": "Quien reclama es el cirujano que cambió la cardiología",
+   "tipo": "filmacion",
+   "se_ve": "Favaloro en el quirófano o explicando el bypass con un corazón o una pizarra",
+   "busquedas": [
+    "Favaloro bypass",
+    "Favaloro surgeon"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [
+    "René Favaloro"
+   ],
+   "desde": 63.41,
+   "hasta": 67.65,
+   "archivo": {
+    "id": "ia:TheScienceOfPeaceLectureSeriesReneFavaloroMDNov.1999AHA",
+    "titulo": "The Science Of Peace Lecture Series Rene Favaloro MD Nov. 1999 AHA",
+    "autor": "sin autor indicado",
+    "licencia": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "fecha": "1999-11-01",
+    "enlace": "https://archive.org/details/TheScienceOfPeaceLectureSeriesReneFavaloroMDNov.1999AHA",
+    "origen": "Internet Archive",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/the-science-of-peace-lecture-series-rene-favaloro--527725-7041.mp4",
+    "clase": "filmacion",
+    "motivo": "persona nombrada",
+    "tramo": [
+     704.1,
+     709.8
+    ],
+    "calco": ""
+   }
+  },
+  {
+   "bloque": 5,
+   "empieza": "a Víctor Alderete",
+   "idea": "El destinatario era quien manejaba el PAMI",
+   "tipo": "foto",
+   "se_ve": "Víctor Alderete en su época de interventor del PAMI, a fines de los 90",
+   "busquedas": [
+    "Víctor Alderete",
+    "Alderete PAMI"
+   ],
+   "archivos": [
+    "Gobierno argentino"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [
+    "Víctor Alderete"
+   ],
+   "desde": 67.65,
+   "hasta": 71.18,
+   "archivo": {
+    "id": "https://www.pagina12.com.ar/2000/00-09/00-09-13/pag03.htm#Víctor Alderete",
+    "titulo": "Víctor Alderete, foto de la fuente 4",
+    "autor": "www.pagina12.com.ar",
+    "licencia": "de terceros, captura usada como cita",
+    "fecha": "",
+    "enlace": "https://www.pagina12.com.ar/2000/00-09/00-09-13/pag03.htm",
+    "origen": "captura de la fuente del guion",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/v-ctor-alderete-foto-de-la-fuente-4-e71066.png",
+    "clase": "foto",
+    "motivo": "persona nombrada",
+    "nombre": "Víctor Alderete",
+    "cita": "(Página/12, 2000)",
+    "vez": 0
+   }
+  },
+  {
+   "bloque": 6,
+   "empieza": "La obra social de",
+   "idea": "El deudor es la obra social de los jubilados",
+   "tipo": "foto",
+   "se_ve": "Fachada de un edificio del PAMI en Buenos Aires",
+   "busquedas": [
+    "PAMI",
+    "edificio PAMI"
+   ],
+   "archivos": [
+    "Salud argentina",
+    "Gobierno argentino"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 71.18,
+   "hasta": 72.67,
+   "archivo": null,
+   "sigue": true
+  },
+  {
+   "bloque": 6,
+   "empieza": "le debía plata a",
+   "idea": "El acreedor es un hospital que ya había atendido",
+   "tipo": "foto",
+   "se_ve": "Edificio de la Fundación Favaloro sobre la avenida Belgrano",
+   "busquedas": [
+    "Fundación Favaloro",
+    "Favaloro"
+   ],
+   "archivos": [
+    "Hospitales argentinos",
+    "Salud argentina"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 72.67,
+   "hasta": 74.25,
+   "archivo": {
+    "id": "File:Entrega de diploma por parte de la UNLP a los doctores René Favaloro y Francisco Ítalo Curcio 01.jpg",
+    "titulo": "Entrega de diploma por parte de la UNLP a los doctores René Favaloro y Francisco Ítalo Curcio 01",
+    "autor": "National University of La Plata",
+    "licencia": "CC BY-SA 4.0",
+    "fecha": "1979-11-21",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Entrega_de_diploma_por_parte_de_la_UNLP_a_los_doctores_Ren%C3%A9_Favaloro_y_Francisco_%C3%8Dtalo_Curcio_01.jpg",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/entrega-de-diploma-por-parte-de-la-unlp-a-los-doct-a6660c.jpg",
+    "clase": "foto",
+    "aca": true,
+    "motivo": "persona nombrada",
+    "calco": "",
+    "nombre": "René Favaloro"
+   }
+  },
+  {
+   "bloque": 6,
+   "empieza": "y Favaloro contaba",
+   "idea": "Favaloro lo denuncia con su propia voz",
+   "tipo": "filmacion",
+   "se_ve": "Favaloro habla en una entrevista de los años 90, en primer plano",
+   "busquedas": [
+    "Favaloro entrevista",
+    "Favaloro interview"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [
+    "René Favaloro"
+   ],
+   "desde": 74.25,
+   "hasta": 79.79,
+   "archivo": {
+    "id": "ia:TheScienceOfPeaceLectureSeriesReneFavaloroMDNov.1999AHA",
+    "titulo": "The Science Of Peace Lecture Series Rene Favaloro MD Nov. 1999 AHA",
+    "autor": "sin autor indicado",
+    "licencia": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "fecha": "1999-11-01",
+    "enlace": "https://archive.org/details/TheScienceOfPeaceLectureSeriesReneFavaloroMDNov.1999AHA",
+    "origen": "Internet Archive",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/the-science-of-peace-lecture-series-rene-favaloro--527725-7727.mp4",
+    "clase": "filmacion",
+    "motivo": "persona nombrada",
+    "tramo": [
+     772.7,
+     779.8
+    ],
+    "calco": ""
+   }
+  },
+  {
+   "bloque": 6,
+   "empieza": "cómo cobrar en 24",
+   "idea": "Existía un atajo para cobrar enseguida",
+   "tipo": "documento",
+   "se_ve": "Página/12 del 13 de septiembre de 2000, texto de la carta de 1997, en el pasaje de las 24 o 48 horas",
+   "busquedas": [
+    "carta Favaloro Alderete",
+    "Página/12 Favaloro"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase completa de las 24 o 48 horas",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "(Página/12, 2000)",
+   "color": false,
+   "personas": [],
+   "desde": 79.79,
+   "hasta": 83.33,
+   "archivo": {
+    "id": "https://www.pagina12.com.ar/2000/00-09/00-09-13/pag03.htm",
+    "titulo": "Fuente 4: www.pagina12.com.ar",
+    "autor": "www.pagina12.com.ar",
+    "licencia": "de terceros, captura usada como cita",
+    "fecha": "",
+    "enlace": "https://www.pagina12.com.ar/2000/00-09/00-09-13/pag03.htm",
+    "origen": "captura de la fuente del guion",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/fuente-4-www-pagina12-com-ar-7c9118-76b5eb.png",
+    "clase": "documento",
+    "motivo": "pasaje",
+    "subraya": "\"Si ustedes quieren cobrar en 24 0 48 horas hay que \"ponerse\"",
+    "pasaje": [
+     4,
+     219,
+     221
+    ],
+    "cita": "(Página/12, 2000)"
+   }
+  },
+  {
+   "bloque": 7,
+   "empieza": "Había que \"ponerse\"",
+   "idea": "El atajo tenía tarifa: una parte de lo cobrado",
+   "tipo": "dibujo",
+   "se_ve": "Dos pilas de billetes a mano sobre rojo pleno, una por cada vez, con la porción que se saca de cada una",
+   "busquedas": [],
+   "archivos": [],
+   "dibujo": "El lápiz crema traza una pila de billetes y al lado «30 por ciento», después otra y al lado «18»; la línea roja separa la porción que se va de cada pila y une las dos",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 83.33,
+   "hasta": 89.48,
+   "archivo": null
+  },
+  {
+   "bloque": 8,
+   "empieza": "Alderete le contestó",
+   "idea": "El funcionario responde rápido y por escrito",
+   "tipo": "foto",
+   "se_ve": "Carta o expediente con sello o firma, o una oficina pública argentina; nunca la cara de otra persona",
+   "busquedas": [
+    "carta",
+    "escritorio",
+    "sello"
+   ],
+   "archivos": [
+    "Economía argentina"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 89.48,
+   "hasta": 92.3,
+   "archivo": {
+    "id": "File:Buenos Aires - San Nicolás - Palacio de Correos 2.JPG",
+    "titulo": "Buenos Aires - San Nicolás - Palacio de Correos 2",
+    "autor": "Leandro Kibisz",
+    "licencia": "CC BY-SA 3.0",
+    "fecha": "2004-01-01 12:12:49",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Buenos_Aires_-_San_Nicol%C3%A1s_-_Palacio_de_Correos_2.JPG",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/buenos-aires-san-nicol-s-palacio-de-correos-2-ee5cab.jpg",
+    "clase": "foto",
+    "aca": true,
+    "motivo": "elegida a mano",
+    "calco": ""
+   }
+  },
+  {
+   "bloque": 8,
+   "empieza": "rechazó sus afirmaciones",
+   "idea": "La respuesta oficial niega lo que decía Favaloro",
+   "tipo": "documento",
+   "se_ve": "Página/12 del 13 de septiembre de 2000, en el pasaje de la respuesta del 19 de agosto donde Alderete rechaza las afirmaciones",
+   "busquedas": [
+    "respuesta Alderete Favaloro",
+    "Página/12 Alderete"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase del rechazo",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "(Página/12, 2000)",
+   "color": false,
+   "personas": [],
+   "desde": 92.3,
+   "hasta": 95.16,
+   "archivo": {
+    "id": "https://www.pagina12.com.ar/2000/00-09/00-09-13/pag03.htm",
+    "titulo": "Fuente 4: www.pagina12.com.ar",
+    "autor": "www.pagina12.com.ar",
+    "licencia": "de terceros, captura usada como cita",
+    "fecha": "",
+    "enlace": "https://www.pagina12.com.ar/2000/00-09/00-09-13/pag03.htm",
+    "origen": "captura de la fuente del guion",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/fuente-4-www-pagina12-com-ar-7c9118-9d31aa.png",
+    "clase": "documento",
+    "motivo": "pasaje",
+    "subraya": "no puedo menos que rechazar enfáticamente las afirmaciones vertidas en la misma",
+    "pasaje": [
+     4,
+     174,
+     176
+    ],
+    "cita": "(Página/12, 2000)"
+   }
+  },
+  {
+   "bloque": 8,
+   "empieza": "de los 2.800.000 pesos",
+   "idea": "Lo reclamado era trabajo médico ya hecho",
+   "tipo": "filmacion",
+   "se_ve": "Equipo de cirugía que opera en un quirófano argentino de los años 90, sin mostrar heridas",
+   "busquedas": [
+    "quirófano",
+    "Argentina heart surgery"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "2.800.000 pesos",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 95.16,
+   "hasta": 99.2,
+   "archivo": {
+    "id": "File:Quirófano mayor Cirugia 3 FOUBA.JPG",
+    "titulo": "Quirófano mayor Cirugia 3 FOUBA",
+    "autor": "L.enriquez",
+    "licencia": "CC BY-SA 4.0",
+    "fecha": "2010-01-31 14:19:55",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Quir%C3%B3fano_mayor_Cirugia_3_FOUBA.JPG",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/quir-fano-mayor-cirugia-3-fouba-67aad5.jpg",
+    "clase": "foto",
+    "aca": true,
+    "motivo": "Quirófano argentino, sin heridas a la vista"
+   }
+  },
+  {
+   "bloque": 8,
+   "empieza": "una consultora aconsejaba",
+   "idea": "Le reconocían menos de un tercio de lo reclamado",
+   "tipo": "dibujo",
+   "se_ve": "Dos barras a mano sobre rojo pleno: arriba la larga, lo reclamado; abajo la corta, lo aconsejado",
+   "busquedas": [],
+   "archivos": [],
+   "dibujo": "El lápiz crema traza arriba una barra larga con «2.800.000» y abajo una corta con «887.000»; la línea roja marca el tramo que falta entre las dos",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 99.2,
+   "hasta": 103.8,
+   "archivo": null
+  },
+  {
+   "bloque": 8,
+   "empieza": "Entre 1998 y 1999",
+   "idea": "Pasan dos años más hasta cobrar una parte",
+   "tipo": "filmacion",
+   "se_ve": "Frente del Banco Nación junto a Plaza de Mayo, a fines de los 90, con gente y colectivos que pasan",
+   "busquedas": [
+    "Banco Nación",
+    "Buenos Aires bank street"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "1998 y 1999",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 103.8,
+   "hasta": 107.3,
+   "archivo": {
+    "id": "File:Buenos Aires-2672f-Banco de la Nación Argentina.jpg",
+    "titulo": "Buenos Aires-2672f-Banco de la Nación Argentina",
+    "autor": "Barcex",
+    "licencia": "CC BY-SA 2.5",
+    "fecha": "2005-12-12",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Buenos_Aires-2672f-Banco_de_la_Naci%C3%B3n_Argentina.jpg",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/buenos-aires-2672f-banco-de-la-naci-n-argentina-413e58.jpg",
+    "clase": "foto",
+    "motivo": "Casa Central del Banco Nación, Plaza de Mayo"
+   }
+  },
+  {
+   "bloque": 8,
+   "empieza": "la Fundación cobró cerca",
+   "idea": "Cobró solo una parte de lo que reclamaba",
+   "tipo": "documento",
+   "se_ve": "Página/12 del 31 de julio de 2000, en el pasaje sobre los 880.000 pesos cobrados entre 1998 y 1999",
+   "busquedas": [
+    "Favaloro deuda PAMI",
+    "Página/12 Fundación Favaloro"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase de los 880.000 pesos",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "(Página/12, 2000)",
+   "color": false,
+   "personas": [],
+   "desde": 107.3,
+   "hasta": 111.74,
+   "archivo": {
+    "id": "https://www.pagina12.com.ar/2000/00-07/00-07-31/pag15.htm",
+    "titulo": "Fuente 5: www.pagina12.com.ar",
+    "autor": "www.pagina12.com.ar",
+    "licencia": "de terceros, captura usada como cita",
+    "fecha": "",
+    "enlace": "https://www.pagina12.com.ar/2000/00-07/00-07-31/pag15.htm",
+    "origen": "captura de la fuente del guion",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/fuente-5-www-pagina12-com-ar-c94674-3d70a8.png",
+    "clase": "documento",
+    "motivo": "pasaje",
+    "subraya": "Fundación Favaloro cobró 880.000 pesos sobre su reclamo de unos 2.800.000",
+    "pasaje": [
+     5,
+     67,
+     68
+    ],
+    "cita": "(Página/12, 2000)"
+   }
+  },
+  {
+   "bloque": 8,
+   "empieza": "El resto quedó",
+   "idea": "La diferencia queda trabada entre papeles",
+   "tipo": "foto",
+   "se_ve": "Pila de expedientes atados, grande y entera, sobre un escritorio de una oficina pública argentina",
+   "busquedas": [
+    "expedientes",
+    "archivo expedientes"
+   ],
+   "archivos": [
+    "Gobierno argentino",
+    "Argentina histórica"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 111.74,
+   "hasta": 114.64,
+   "archivo": {
+    "id": "ia:gov.frb.pa.today",
+    "titulo": "The Fed Today",
+    "autor": "Federal Reserve Bank of Philadelphia",
+    "licencia": "Dominio público, según Internet Archive",
+    "fecha": "2001-01-01",
+    "enlace": "https://archive.org/details/gov.frb.pa.today",
+    "origen": "Internet Archive",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/the-fed-today-4a5b13-6303.mp4",
+    "clase": "filmacion",
+    "motivo": "Sin expedientes argentinos; bandejas neutras",
+    "tramo": [
+     630.4,
+     632.3
+    ],
+    "calco": ""
+   }
+  },
+  {
+   "bloque": 9,
+   "empieza": "El reclamo seguía abierto",
+   "idea": "Cambia el gobierno y la deuda sigue ahí",
+   "tipo": "filmacion",
+   "se_ve": "Plaza de Mayo y Casa Rosada a fines de los 90, con gente que pasa",
+   "busquedas": [
+    "Casa Rosada",
+    "Plaza de Mayo 1999"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "diciembre de 1999",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 114.64,
+   "hasta": 118.63,
+   "archivo": {
+    "id": "File:Casa Rosada (3900060466).jpg",
+    "titulo": "Casa Rosada (3900060466)",
+    "autor": "Diego Torres Silvestre from Sao Paulo, Brazil",
+    "licencia": "CC BY 2.0",
+    "fecha": "2009-08-21 17:45",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Casa_Rosada_(3900060466).jpg",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/casa-rosada-3900060466-162309.jpg",
+    "clase": "foto",
+    "aca": true,
+    "motivo": "Casa Rosada con gente que pasa"
+   }
+  },
+  {
+   "bloque": 9,
+   "empieza": "cuando Fernando de la Rúa",
+   "idea": "El nuevo presidente toma el control del PAMI",
+   "tipo": "filmacion",
+   "se_ve": "Fernando de la Rúa en un acto oficial, al comienzo de su presidencia",
+   "busquedas": [
+    "De la Rúa",
+    "De la Rua president"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [
+    "Fernando de la Rúa"
+   ],
+   "desde": 118.63,
+   "hasta": 120.93,
+   "archivo": {
+    "id": "File:Fernando de la Rúa 1999.jpg",
+    "titulo": "Fernando de la Rúa 1999",
+    "autor": "Unknown author Unknown author",
+    "licencia": "CC0",
+    "fecha": "10 de diciembre de 1999",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Fernando_de_la_R%C3%BAa_1999.jpg",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/fernando-de-la-r-a-1999-2f249e.jpg",
+    "clase": "foto",
+    "motivo": "De la Rúa al asumir, identificado y fechado"
+   }
+  },
+  {
+   "bloque": 9,
+   "empieza": "y puso al frente",
+   "idea": "La intervención del PAMI quedó anunciada en los diarios",
+   "tipo": "documento",
+   "se_ve": "La Nación del 14 de diciembre de 1999, titular y pasaje sobre la intervención al PAMI",
+   "busquedas": [
+    "intervención PAMI 1999",
+    "La Nación PAMI"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase que anuncia la intervención",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "(La Nación, 1999)",
+   "color": false,
+   "personas": [],
+   "desde": 120.93,
+   "hasta": 123.23,
+   "archivo": {
+    "id": "https://www.lanacion.com.ar/politica/ponen-plazo-a-la-intervencion-al-pami-nid164908/",
+    "titulo": "Fuente 6: www.lanacion.com.ar",
+    "autor": "www.lanacion.com.ar",
+    "licencia": "de terceros, captura usada como cita",
+    "fecha": "",
+    "enlace": "https://www.lanacion.com.ar/politica/ponen-plazo-a-la-intervencion-al-pami-nid164908/",
+    "origen": "captura de la fuente del guion",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/fuente-6-www-lanacion-com-ar-d7a1e3-de9b05.png",
+    "clase": "documento",
+    "motivo": "pasaje",
+    "subraya": "junto con Felgueras serán designados un dirigente justicialista, Horacio Rodríguez Larreta, y otro del Frepaso, Angel Tognetto",
+    "pasaje": [
+     6,
+     84,
+     86
+    ],
+    "cita": "(La Nación, 1999)"
+   }
+  },
+  {
+   "bloque": 9,
+   "empieza": "Ángel Tonietto, Cecilia Felgueras",
+   "idea": "Estas tres personas pasan a tener la decisión",
+   "tipo": "collage",
+   "se_ve": "Tonietto, Felgueras y Rodríguez Larreta recortados uno al lado del otro, en el orden en que se los nombra, con fotos de alrededor de 2000",
+   "busquedas": [
+    "Cecilia Felgueras",
+    "Rodríguez Larreta",
+    "Ángel Tonietto"
+   ],
+   "archivos": [
+    "Gobierno argentino"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [
+    "Ángel Tonietto",
+    "Cecilia Felgueras",
+    "Horacio Rodríguez Larreta"
+   ],
+   "desde": 123.23,
+   "hasta": 127.49,
+   "archivo": {
+    "id": "File:10-03-05 Rodriguez Larreta - Entrega de diplomas de la Policía Metropolitana (4417722062).jpg",
+    "titulo": "10-03-05 Rodriguez Larreta - Entrega de diplomas de la Policía Metropolitana (4417722062)",
+    "autor": "Gobierno de la Ciudad de Buenos Aires from Ciudad Autónoma de Buenos Aires, Argentina",
+    "licencia": "CC BY 2.0",
+    "fecha": "2010-03-05 09:13",
+    "enlace": "https://commons.wikimedia.org/wiki/File:10-03-05_Rodriguez_Larreta_-_Entrega_de_diplomas_de_la_Polic%C3%ADa_Metropolitana_(4417722062).jpg",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/10-03-05-rodriguez-larreta-entrega-de-diplomas-de--fd05ee.jpg",
+    "clase": "foto",
+    "aca": true,
+    "motivo": "Larreta identificado, fácil de recortar"
+   }
+  },
+  {
+   "bloque": 9,
+   "empieza": "Eran facturas de entre",
+   "idea": "Se discutían facturas que ya eran viejas",
+   "tipo": "dibujo",
+   "se_ve": "Una factura argentina de papel de los años 90, entera y vista de frente, sin datos personales legibles",
+   "busquedas": [
+    "factura",
+    "factura argentina"
+   ],
+   "archivos": [
+    "Comercios argentinos",
+    "Argentina histórica"
+   ],
+   "dibujo": "Una lista a mano sobre rojo pleno: tres facturas viejas, una debajo de la otra, con 1993, 1994 y 1995; ninguna tiene tilde",
+   "calco": "",
+   "en_pantalla": "1993 y 1995",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 127.49,
+   "hasta": 132.25,
+   "archivo": null
+  },
+  {
+   "bloque": 9,
+   "empieza": "y ahora la respuesta",
+   "idea": "La respuesta estaba en manos de los nuevos interventores",
+   "tipo": "documento",
+   "se_ve": "La Nación del 2 de diciembre de 2000, en el pasaje que nombra a los tres primeros interventores designados por el Gobierno",
+   "busquedas": [
+    "interventores PAMI 2000",
+    "La Nación interventores"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase que nombra a los interventores",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "(La Nación, 2000)",
+   "color": false,
+   "personas": [],
+   "desde": 132.25,
+   "hasta": 135.39,
+   "archivo": {
+    "id": "https://www.lanacion.com.ar/sociedad/que-hicieron-hasta-hoy-los-interventores-nid43251/",
+    "titulo": "Fuente 7: www.lanacion.com.ar",
+    "autor": "www.lanacion.com.ar",
+    "licencia": "de terceros, captura usada como cita",
+    "fecha": "",
+    "enlace": "https://www.lanacion.com.ar/sociedad/que-hicieron-hasta-hoy-los-interventores-nid43251/",
+    "origen": "captura de la fuente del guion",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/fuente-7-www-lanacion-com-ar-8ee99f-ca1e11.png",
+    "clase": "documento",
+    "motivo": "pasaje",
+    "subraya": "interventores designados por el Gobierno, Cecilia Felgueras, Angel Tonietto y Horacio Rodríguez Larreta",
+    "pasaje": [
+     7,
+     26,
+     27
+    ],
+    "cita": "(La Nación, 2000)"
+   }
+  },
+  {
+   "bloque": 10,
+   "empieza": "La revisión contable se",
+   "idea": "Recién en julio de 2000 revisaron las cuentas",
+   "tipo": "documento",
+   "se_ve": "La Nación del 4 de agosto de 2000, en el pasaje sobre la verificación contable del 18 de julio",
+   "busquedas": [
+    "negociación PAMI Favaloro",
+    "La Nación Favaloro"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase del 18 de julio",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "(La Nación, 2000)",
+   "color": false,
+   "personas": [],
+   "desde": 135.39,
+   "hasta": 140.31,
+   "archivo": {
+    "id": "https://www.lanacion.com.ar/sociedad/habia-una-negociacion-con-el-pami-nid27439/",
+    "titulo": "Fuente 8: www.lanacion.com.ar",
+    "autor": "www.lanacion.com.ar",
+    "licencia": "de terceros, captura usada como cita",
+    "fecha": "",
+    "enlace": "https://www.lanacion.com.ar/sociedad/habia-una-negociacion-con-el-pami-nid27439/",
+    "origen": "captura de la fuente del guion",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/fuente-8-www-lanacion-com-verificacion.png",
+    "clase": "documento",
+    "motivo": "pasaje",
+    "subraya": "la verificación contable se hizo el 18 de julio",
+    "pasaje": [
+     2008,
+     1,
+     2
+    ],
+    "cita": "(La Nación, 2000)"
+   }
+  },
+  {
+   "bloque": 10,
+   "empieza": "algunas de esas facturas",
+   "idea": "Siete años de espera acumulados en un estante",
+   "tipo": "filmacion",
+   "se_ve": "Estantes llenos de carpetas en un archivo público argentino, recorridos despacio",
+   "busquedas": [
+    "archivo público",
+    "archive shelves files"
+   ],
+   "archivos": [
+    "Gobierno de Estados Unidos"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "siete años",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 140.31,
+   "hasta": 143.73,
+   "archivo": {
+    "id": "ia:gov.frb.pa.today",
+    "titulo": "The Fed Today",
+    "autor": "Federal Reserve Bank of Philadelphia",
+    "licencia": "Dominio público, según Internet Archive",
+    "fecha": "2001-01-01",
+    "enlace": "https://archive.org/details/gov.frb.pa.today",
+    "origen": "Internet Archive",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/the-fed-today-4a5b13-7287.mp4",
+    "clase": "filmacion",
+    "motivo": "Papeles apilados, sin marcas de país",
+    "tramo": [
+     728.8,
+     731.6
+    ],
+    "calco": ""
+   }
+  },
+  {
+   "bloque": 11,
+   "empieza": "El PAMI era una",
+   "idea": "La deuda venía también de otros lados",
+   "tipo": "filmacion",
+   "se_ve": "Entrada y pasillos de un hospital de Buenos Aires con gente que circula",
+   "busquedas": [
+    "hospital Buenos Aires",
+    "Argentina hospital"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 143.73,
+   "hasta": 146.22,
+   "archivo": null,
+   "sigue": true
+  },
+  {
+   "bloque": 11,
+   "empieza": "En junio de ese año",
+   "idea": "Favaloro puso por escrito el tamaño total de la deuda",
+   "tipo": "documento",
+   "se_ve": "Página/12 del 31 de julio de 2000, en el pasaje de la carta del 22 de junio que habla de unos 18 millones de dólares, distinto del que ya se mostró",
+   "busquedas": [
+    "carta junio Favaloro",
+    "Favaloro 18 millones"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase de los 18 millones",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "(Página/12, 2000)",
+   "color": false,
+   "personas": [],
+   "desde": 146.22,
+   "hasta": 150.76,
+   "archivo": {
+    "id": "https://www.pagina12.com.ar/2000/00-07/00-07-31/pag15.htm",
+    "titulo": "Fuente 5: www.pagina12.com.ar",
+    "autor": "www.pagina12.com.ar",
+    "licencia": "de terceros, captura usada como cita",
+    "fecha": "",
+    "enlace": "https://www.pagina12.com.ar/2000/00-07/00-07-31/pag15.htm",
+    "origen": "captura de la fuente del guion",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/fuente-5-www-pagina12-com-ar-c94674-67baa2.png",
+    "clase": "documento",
+    "motivo": "pasaje",
+    "subraya": "\"Se nos adeudan dieciocho millones de dólares\"",
+    "pasaje": [
+     5,
+     31,
+     34
+    ],
+    "cita": "(Página/12, 2000)"
+   }
+  },
+  {
+   "bloque": 11,
+   "empieza": "a su Fundación",
+   "idea": "Toda esa deuda recaía sobre un solo hospital",
+   "tipo": "foto",
+   "se_ve": "Hall, sala o cartel de entrada de la Fundación Favaloro, en una foto distinta de la fachada ya mostrada",
+   "busquedas": [
+    "Fundación Favaloro",
+    "Instituto Cardiología"
+   ],
+   "archivos": [
+    "Hospitales argentinos",
+    "Salud argentina"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 150.76,
+   "hasta": 153.0,
+   "archivo": {
+    "id": "File:Drs Rene Favaloro and Mason Sones c1970 A0353.jpg",
+    "titulo": "Drs Rene Favaloro and Mason Sones c1970 A0353",
+    "autor": "Cleveland Clinic",
+    "licencia": "CC BY 4.0",
+    "fecha": "circa 1970 date QS:P,+1970-00-00T00:00:0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Drs_Rene_Favaloro_and_Mason_Sones_c1970_A0353.jpg",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/drs-rene-favaloro-and-mason-sones-c1970-a0353-03ea3c.jpg",
+    "clase": "foto",
+    "aca": true,
+    "motivo": "persona nombrada",
+    "calco": "",
+    "nombre": "René Favaloro"
+   }
+  },
+  {
+   "bloque": 11,
+   "empieza": "corresponderían a obras sociales",
+   "idea": "Buena parte la debían obras sociales de sindicatos",
+   "tipo": "foto",
+   "se_ve": "Sede de la CGT en la calle Azopardo, en Buenos Aires",
+   "busquedas": [
+    "CGT",
+    "sede sindical"
+   ],
+   "archivos": [
+    "Sindicatos argentinos"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 153.0,
+   "hasta": 155.34,
+   "archivo": {
+    "id": "File:Hall acceso a la CGT.JPG",
+    "titulo": "Hall acceso a la CGT",
+    "autor": "Emiliorisoli",
+    "licencia": "CC BY-SA 3.0",
+    "fecha": "2008-11-07 09:09:10",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Hall_acceso_a_la_CGT.JPG",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/hall-acceso-a-la-cgt-5d2701.jpg",
+    "clase": "foto",
+    "motivo": "CGT con cartel legible, símbolo sindical"
+   }
+  },
+  {
+   "bloque": 11,
+   "empieza": "y empresas de medicina prepaga",
+   "idea": "Las empresas privadas de salud también debían",
+   "tipo": "foto",
+   "se_ve": "Fachada de un sanatorio privado de Buenos Aires, sin marca destacada",
+   "busquedas": [
+    "sanatorio",
+    "clínica privada"
+   ],
+   "archivos": [
+    "Hospitales argentinos",
+    "Salud argentina"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 155.34,
+   "hasta": 158.12,
+   "archivo": null,
+   "sigue": true
+  },
+  {
+   "bloque": 12,
+   "empieza": "El 29 de julio",
+   "idea": "El país pierde a Favaloro",
+   "tipo": "foto",
+   "se_ve": "Retrato quieto y digno de Favaloro, mirando a cámara o de perfil, distinto del primero",
+   "busquedas": [
+    "Favaloro retrato",
+    "René Favaloro"
+   ],
+   "archivos": [
+    "Salud argentina",
+    "Argentina histórica"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [
+    "René Favaloro"
+   ],
+   "desde": 158.12,
+   "hasta": 162.13,
+   "archivo": {
+    "id": "ia:TheScienceOfPeaceLectureSeriesReneFavaloroMDNov.1999AHA",
+    "titulo": "The Science Of Peace Lecture Series Rene Favaloro MD Nov. 1999 AHA",
+    "autor": "sin autor indicado",
+    "licencia": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "fecha": "1999-11-01",
+    "enlace": "https://archive.org/details/TheScienceOfPeaceLectureSeriesReneFavaloroMDNov.1999AHA",
+    "origen": "Internet Archive",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/the-science-of-peace-lecture-series-rene-favaloro--527725-16647.mp4",
+    "clase": "filmacion",
+    "motivo": "persona nombrada",
+    "tramo": [
+     1664.7,
+     1670.2
+    ],
+    "calco": ""
+   }
+  },
+  {
+   "bloque": 12,
+   "empieza": "Dejó una carta en",
+   "idea": "En su última carta vuelve a la deuda del PAMI",
+   "tipo": "documento",
+   "se_ve": "Texto de la carta final publicado por Infobae el 29 de julio de 2020, solo el pasaje de la deuda del PAMI de 1.900.000 pesos, sin título ni fotos de la nota",
+   "busquedas": [
+    "carta final Favaloro",
+    "Infobae Favaloro"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase de la deuda del PAMI",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "(Infobae, 2020)",
+   "color": false,
+   "personas": [],
+   "desde": 162.13,
+   "hasta": 168.55,
+   "archivo": {
+    "id": "https://www.infobae.com/sociedad/2020/07/29/favaloro-su-desesperada-carta-de-despedida-estoy-cansado-de-luchar-a-mi-me-ha-derrotado-esta-sociedad-corrupta/",
+    "titulo": "Fuente 10: www.infobae.com",
+    "autor": "www.infobae.com",
+    "licencia": "de terceros, captura usada como cita",
+    "fecha": "",
+    "enlace": "https://www.infobae.com/sociedad/2020/07/29/favaloro-su-desesperada-carta-de-despedida-estoy-cansado-de-luchar-a-mi-me-ha-derrotado-esta-sociedad-corrupta/",
+    "origen": "captura de la fuente del guion",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/fuente-10-www-infobae-com-ceb17d-17c4db.png",
+    "clase": "documento",
+    "motivo": "pasaje",
+    "subraya": "una vieja deuda con nosotros (creo desde el año 94 0 95) de 1 900 000 pesos",
+    "pasaje": [
+     10,
+     149,
+     151
+    ],
+    "cita": "(Infobae, 2020)"
+   }
+  },
+  {
+   "bloque": 12,
+   "empieza": "la habrían cobrado en",
+   "idea": "Lo que tardó años podía resolverse en dos días",
+   "tipo": "filmacion",
+   "se_ve": "Reloj de pared redondo, grande y entero, con las agujas que avanzan",
+   "busquedas": [
+    "reloj de pared",
+    "wall clock"
+   ],
+   "archivos": [
+    "Prelinger",
+    "Gobierno de Estados Unidos"
+   ],
+   "dibujo": "",
+   "calco": "reloj",
+   "en_pantalla": "48 horas",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 168.55,
+   "hasta": 170.47,
+   "archivo": {
+    "id": "File:RelojParedAgujas.JPG",
+    "titulo": "RelojParedAgujas",
+    "autor": "Luispihormiguero",
+    "licencia": "Public domain",
+    "fecha": "2010-05-23",
+    "enlace": "https://commons.wikimedia.org/wiki/File:RelojParedAgujas.JPG",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/relojparedagujas-8793b9.jpg",
+    "clase": "foto",
+    "motivo": "Reloj entero, limpio y legible"
+   }
+  },
+  {
+   "bloque": 12,
+   "empieza": "si hubieran aceptado los",
+   "idea": "La condición para cobrar era pagar el retorno",
+   "tipo": "documento",
+   "se_ve": "Carta final en Infobae, 2020, en el renglón siguiente, el que habla de aceptar los retornos",
+   "busquedas": [
+    "carta Favaloro retornos",
+    "Infobae carta Favaloro"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase de los retornos",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "(Infobae, 2020)",
+   "color": false,
+   "personas": [],
+   "desde": 170.47,
+   "hasta": 174.13,
+   "archivo": {
+    "id": "https://www.infobae.com/sociedad/2020/07/29/favaloro-su-desesperada-carta-de-despedida-estoy-cansado-de-luchar-a-mi-me-ha-derrotado-esta-sociedad-corrupta/",
+    "titulo": "Fuente 10: www.infobae.com",
+    "autor": "www.infobae.com",
+    "licencia": "de terceros, captura usada como cita",
+    "fecha": "",
+    "enlace": "https://www.infobae.com/sociedad/2020/07/29/favaloro-su-desesperada-carta-de-despedida-estoy-cansado-de-luchar-a-mi-me-ha-derrotado-esta-sociedad-corrupta/",
+    "origen": "captura de la fuente del guion",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/fuente-10-www-infobae-com-ceb17d-4b3a28.png",
+    "clase": "documento",
+    "motivo": "pasaje",
+    "subraya": "aceptado los retornos que se nos pedían",
+    "pasaje": [
+     10,
+     152,
+     153
+    ],
+    "cita": "(Infobae, 2020)"
+   }
+  },
+  {
+   "bloque": 13,
+   "empieza": "También hablaba de sindicalistas",
+   "idea": "La denuncia alcanzaba al mundo sindical",
+   "tipo": "filmacion",
+   "se_ve": "Marcha sindical de los años 90 con banderas gremiales y bombos, de lejos y sin caras reconocibles",
+   "busquedas": [
+    "marcha CGT",
+    "Argentina union march"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 174.13,
+   "hasta": 177.95,
+   "archivo": {
+    "id": "File:Puerta principal CGT 01.JPG",
+    "titulo": "Puerta principal CGT 01",
+    "autor": "Emiliorisoli",
+    "licencia": "CC BY-SA 3.0",
+    "fecha": "2008-11-07 09:09:10",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Puerta_principal_CGT_01.JPG",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/puerta-principal-cgt-01-e21dbf.jpg",
+    "clase": "foto",
+    "motivo": "Sede sindical general, sin caras señaladas"
+   }
+  },
+  {
+   "bloque": 13,
+   "empieza": "y de médicos que",
+   "idea": "También señalaba a colegas que cobraban por derivar",
+   "tipo": "documento",
+   "se_ve": "Carta final publicada por Infobae el 9 de octubre de 2013, solo el pasaje sobre los retornos a médicos por derivar pacientes",
+   "busquedas": [
+    "última carta Favaloro",
+    "Infobae 2013 Favaloro"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase sobre los médicos",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "(Infobae, 2013)",
+   "color": false,
+   "personas": [],
+   "desde": 177.95,
+   "hasta": 181.84,
+   "archivo": {
+    "id": "https://www.infobae.com/2013/10/09/1514794-la-ultima-carta-favaloro-antes-morir/",
+    "titulo": "Fuente 11: www.infobae.com",
+    "autor": "www.infobae.com",
+    "licencia": "de terceros, captura usada como cita",
+    "fecha": "",
+    "enlace": "https://www.infobae.com/2013/10/09/1514794-la-ultima-carta-favaloro-antes-morir/",
+    "origen": "captura de la fuente del guion",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/fuente-11-www-infobae-com-medicos.png",
+    "clase": "documento",
+    "motivo": "pasaje",
+    "subraya": "los mecanismos del retorno y los porcentajes que recibirán",
+    "pasaje": [
+     1011,
+     4,
+     6
+    ],
+    "cita": "(Infobae, 2013)"
+   }
+  },
+  {
+   "bloque": 14,
+   "empieza": "Contaba que había mandado",
+   "idea": "Pidió ayuda por carta a todos los que podían darla",
+   "tipo": "foto",
+   "se_ve": "Buzón rojo del Correo Argentino, entero y grande, en una vereda",
+   "busquedas": [
+    "buzón",
+    "correo argentino"
+   ],
+   "archivos": [
+    "Calles de Buenos Aires",
+    "Argentina histórica"
+   ],
+   "dibujo": "",
+   "calco": "buzón",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 181.84,
+   "hasta": 184.63,
+   "archivo": {
+    "id": "File:Red mail drop box Buenos Aires.jpg",
+    "titulo": "Red mail drop box Buenos Aires",
+    "autor": "John Spooner",
+    "licencia": "CC BY 2.0",
+    "fecha": "2008-02-10 07:33:06",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Red_mail_drop_box_Buenos_Aires.jpg",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/red-mail-drop-box-buenos-aires-7623b6.jpg",
+    "clase": "foto",
+    "aca": true,
+    "motivo": "Buzón porteño rojo, entero y grande"
+   }
+  },
+  {
+   "bloque": 14,
+   "empieza": "a entidades nacionales, provinciales",
+   "idea": "Nadie le contestó",
+   "tipo": "documento",
+   "se_ve": "Carta final en Infobae, 2020, en el pasaje de las cartas desesperadas a entidades nacionales, provinciales y empresarios",
+   "busquedas": [
+    "cartas desesperadas Favaloro",
+    "Infobae Favaloro"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase completa hasta «sin recibir respuesta»",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "(Infobae, 2020)",
+   "color": false,
+   "personas": [],
+   "desde": 184.63,
+   "hasta": 190.09,
+   "archivo": {
+    "id": "https://www.infobae.com/sociedad/2020/07/29/favaloro-su-desesperada-carta-de-despedida-estoy-cansado-de-luchar-a-mi-me-ha-derrotado-esta-sociedad-corrupta/",
+    "titulo": "Fuente 10: www.infobae.com",
+    "autor": "www.infobae.com",
+    "licencia": "de terceros, captura usada como cita",
+    "fecha": "",
+    "enlace": "https://www.infobae.com/sociedad/2020/07/29/favaloro-su-desesperada-carta-de-despedida-estoy-cansado-de-luchar-a-mi-me-ha-derrotado-esta-sociedad-corrupta/",
+    "origen": "captura de la fuente del guion",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/fuente-10-www-infobae-com-ceb17d-aaa31e.png",
+    "clase": "documento",
+    "motivo": "pasaje",
+    "subraya": "cartas desesperadas a entidades nacionales, provinciales, empresarios, sin recibir respuesta",
+    "pasaje": [
+     1010,
+     8,
+     9
+    ],
+    "cita": "(Infobae, 2020)"
+   }
+  },
+  {
+   "bloque": 14,
+   "empieza": "Escribió: \"A mí me",
+   "idea": "Un hombre íntegro se declara vencido por la corrupción",
+   "tipo": "documento",
+   "se_ve": "Carta final en Infobae, 2020, en el renglón «A mí me ha derrotado esta sociedad corrupta que todo lo controla»",
+   "busquedas": [
+    "sociedad corrupta Favaloro",
+    "carta Favaloro"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase entera",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "(Infobae, 2020)",
+   "color": false,
+   "personas": [],
+   "desde": 190.09,
+   "hasta": 195.91,
+   "archivo": {
+    "id": "https://www.infobae.com/sociedad/2023/07/12/favaloro-sus-24-horas-antes-de-morir-pedidos-de-auxilio-sin-respuesta-y-una-bala-en-el-corazon/",
+    "titulo": "Fuente 9: www.infobae.com",
+    "autor": "www.infobae.com",
+    "licencia": "de terceros, captura usada como cita",
+    "fecha": "",
+    "enlace": "https://www.infobae.com/sociedad/2023/07/12/favaloro-sus-24-horas-antes-de-morir-pedidos-de-auxilio-sin-respuesta-y-una-bala-en-el-corazon/",
+    "origen": "captura de la fuente del guion",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/fuente-9-www-infobae-com-f879b8-07ad17.png",
+    "clase": "documento",
+    "motivo": "pasaje",
+    "subraya": "A mí me ha derrotado esta sociedad corrupta que todo lo controla",
+    "pasaje": [
+     1009,
+     8,
+     9
+    ],
+    "cita": "(Infobae, 2023)"
+   }
+  },
+  {
+   "bloque": 15,
+   "empieza": "Yo leo esa carta",
+   "idea": "La carta apunta a la política",
+   "tipo": "filmacion",
+   "se_ve": "Congreso o acto partidario del Partido Justicialista de los años 90, palco y público vistos de lejos",
+   "busquedas": [
+    "congreso justicialista",
+    "Peronism Argentina 1990s"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 195.91,
+   "hasta": 198.99,
+   "archivo": {
+    "id": "File:Frente Justicialista para la Victoria (3662810825).jpg",
+    "titulo": "Frente Justicialista para la Victoria (3662810825)",
+    "autor": "Mariano Pernicone from Adrogué, Argentina",
+    "licencia": "CC BY 2.0",
+    "fecha": "2009-06-25 15:27",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Frente_Justicialista_para_la_Victoria_(3662810825).jpg",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/frente-justicialista-para-la-victoria-3662810825-dd6f5e.jpg",
+    "clase": "foto",
+    "aca": true,
+    "motivo": "Acto justicialista amplio, sin protagonista individual."
+   }
+  },
+  {
+   "bloque": 15,
+   "empieza": "que tuvo el reclamo",
+   "idea": "La política tuvo años para resolverlo y no lo hizo",
+   "tipo": "foto",
+   "se_ve": "Sede del Partido Justicialista en la calle Matheu, con el escudo en la fachada",
+   "busquedas": [
+    "sede PJ",
+    "Partido Justicialista"
+   ],
+   "archivos": [
+    "Peronismo y PJ"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 198.99,
+   "hasta": 202.61,
+   "archivo": {
+    "id": "File:Edificio del Ministerio del Interior de Argentina.JPG",
+    "titulo": "Edificio del Ministerio del Interior de Argentina",
+    "autor": "Elsapucai",
+    "licencia": "Public domain",
+    "fecha": "2010-04-23",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Edificio_del_Ministerio_del_Interior_de_Argentina.JPG",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/edificio-del-ministerio-del-interior-de-argentina-37cf47.jpg",
+    "clase": "foto",
+    "aca": true,
+    "motivo": "elegida a mano",
+    "calco": ""
+   }
+  },
+  {
+   "bloque": 15,
+   "empieza": "Dejar esperando a un",
+   "idea": "Mientras no pagan, el hospital sigue atendiendo",
+   "tipo": "foto",
+   "se_ve": "Médicos y enfermeras que trabajan en una sala de un hospital argentino",
+   "busquedas": [
+    "médicos hospital",
+    "Argentina doctors hospital"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 202.61,
+   "hasta": 205.85,
+   "archivo": {
+    "id": "File:Hospital de Clínicas de Buenos Aires (Av. Córdoba).JPG",
+    "titulo": "Hospital de Clínicas de Buenos Aires (Av. Córdoba)",
+    "autor": "Elsapucai",
+    "licencia": "Public domain",
+    "fecha": "2010-05-05",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Hospital_de_Cl%C3%ADnicas_de_Buenos_Aires_(Av._C%C3%B3rdoba).JPG",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/hospital-de-cl-nicas-de-buenos-aires-av-c-rdoba-84075f.jpg",
+    "clase": "foto",
+    "aca": true,
+    "motivo": "elegida a mano",
+    "calco": ""
+   }
+  },
+  {
+   "bloque": 15,
+   "empieza": "y para mí esa decisión",
+   "idea": "El peso de esa espera cayó sobre una persona",
+   "tipo": "foto",
+   "se_ve": "Favaloro solo, pensativo, en su despacho o en un pasillo de la Fundación",
+   "busquedas": [
+    "Favaloro Fundación",
+    "doctor Favaloro"
+   ],
+   "archivos": [
+    "Salud argentina"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [
+    "René Favaloro"
+   ],
+   "desde": 205.85,
+   "hasta": 210.02,
+   "archivo": {
+    "id": "ia:TheScienceOfPeaceLectureSeriesReneFavaloroMDNov.1999AHA",
+    "titulo": "The Science Of Peace Lecture Series Rene Favaloro MD Nov. 1999 AHA",
+    "autor": "sin autor indicado",
+    "licencia": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "fecha": "1999-11-01",
+    "enlace": "https://archive.org/details/TheScienceOfPeaceLectureSeriesReneFavaloroMDNov.1999AHA",
+    "origen": "Internet Archive",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/the-science-of-peace-lecture-series-rene-favaloro--527725-11844.mp4",
+    "clase": "filmacion",
+    "motivo": "persona nombrada",
+    "tramo": [
+     1184.4,
+     1190.1
+    ],
+    "calco": ""
+   }
+  },
+  {
+   "bloque": 16,
+   "empieza": "Lo que quedó escrito",
+   "idea": "Queda registrado cómo funcionaba el pedido de retornos",
+   "tipo": "documento",
+   "se_ve": "Diario Río Negro del 14 de septiembre de 2000, en el pasaje que cuenta la carta de 1997 por los pedidos de retornos",
+   "busquedas": [
+    "Río Negro Favaloro",
+    "retornos PAMI"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase sobre los pedidos de retornos",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "(Río Negro, 2000)",
+   "color": false,
+   "personas": [],
+   "desde": 210.02,
+   "hasta": 215.79,
+   "archivo": {
+    "id": "https://www.rionegro.com.ar/?p=21158",
+    "titulo": "Fuente 3: www.rionegro.com.ar",
+    "autor": "www.rionegro.com.ar",
+    "licencia": "de terceros, captura usada como cita",
+    "fecha": "",
+    "enlace": "https://www.rionegro.com.ar/?p=21158",
+    "origen": "captura de la fuente del guion",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/fuente-3-www-rionegro-com-ar-c390a0-9e2c9c.png",
+    "clase": "documento",
+    "motivo": "pasaje",
+    "subraya": "habrían pedido «retornos» a René Favaloro a cambio del rápido pago de la deuda",
+    "pasaje": [
+     3,
+     34,
+     36
+    ],
+    "cita": "(Río Negro, 2000)"
+   }
+  },
+  {
+   "bloque": 16,
+   "empieza": "Pensá en una oficina",
+   "idea": "Una oficina administra la plata de los jubilados",
+   "tipo": "foto",
+   "se_ve": "Oficina pública o ventanilla argentina de los años 90 o 2000, o el frente de un edificio donde se hacen trámites",
+   "busquedas": [
+    "oficina",
+    "ANSES",
+    "correo"
+   ],
+   "archivos": [
+    "Economía argentina"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 215.79,
+   "hasta": 218.53,
+   "archivo": {
+    "id": "File:Diagonal Sur de Alsina a Yrigoyen.JPG",
+    "titulo": "Diagonal Sur de Alsina a Yrigoyen",
+    "autor": "Elsapucai",
+    "licencia": "CC BY 3.0",
+    "fecha": "2010-03-26",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Diagonal_Sur_de_Alsina_a_Yrigoyen.JPG",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/diagonal-sur-de-alsina-a-yrigoyen-a6e7bf.jpg",
+    "clase": "foto",
+    "aca": true,
+    "motivo": "elegida a mano",
+    "calco": ""
+   }
+  },
+  {
+   "bloque": 16,
+   "empieza": "y decide a quién",
+   "idea": "Quien decide el orden de pago tiene el poder",
+   "tipo": "dibujo",
+   "se_ve": "Dos facturas iguales a mano sobre rojo pleno que salen de una ventanilla: una por arriba, otra por abajo",
+   "busquedas": [],
+   "archivos": [],
+   "dibujo": "El lápiz crema traza una ventanilla y dos facturas iguales; arriba un camino corto con «hoy», abajo uno largo con «siete años»; la línea roja recorre los dos",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 218.53,
+   "hasta": 223.27,
+   "archivo": null
+  },
+  {
+   "bloque": 17,
+   "empieza": "Si nadie de afuera",
+   "idea": "Desde afuera no se ve cómo se decide",
+   "tipo": "foto",
+   "se_ve": "Puerta cerrada o pasillo vacío de un ministerio u oficina pública de Buenos Aires",
+   "busquedas": [
+    "ministerio",
+    "edificio público"
+   ],
+   "archivos": [
+    "Gobierno argentino",
+    "Calles de Buenos Aires"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 223.27,
+   "hasta": 227.47,
+   "archivo": {
+    "id": "File:Palacio de Hacienda (Ministerio de Economía).JPG",
+    "titulo": "Palacio de Hacienda (Ministerio de Economía)",
+    "autor": "Elsapucai",
+    "licencia": "Public domain",
+    "fecha": "2010-12-14",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Palacio_de_Hacienda_(Ministerio_de_Econom%C3%ADa).JPG",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/palacio-de-hacienda-ministerio-de-econom-a-03c5a7.jpg",
+    "clase": "foto",
+    "aca": true,
+    "motivo": "Edificios ministeriales porteños, sobrios y reconocibles."
+   }
+  },
+  {
+   "bloque": 17,
+   "empieza": "la demora empieza a",
+   "idea": "Apurar un pago se vuelve algo que se vende",
+   "tipo": "dibujo",
+   "se_ve": "Fajo de pesos argentinos de los años 90, grande y entero, que alguien cuenta despacio",
+   "busquedas": [
+    "billetes pesos",
+    "Argentine pesos counting"
+   ],
+   "archivos": [],
+   "dibujo": "Un fajo de billetes a mano sobre rojo pleno que pasa de una mano a otra por una ventanilla",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 227.47,
+   "hasta": 230.07,
+   "archivo": null
+  },
+  {
+   "bloque": 17,
+   "empieza": "Pero el que paga",
+   "idea": "Al que paga el retorno se le abren las puertas",
+   "tipo": "dibujo",
+   "se_ve": "Puerta o entrada de un edificio público del centro porteño",
+   "busquedas": [
+    "puerta",
+    "ministerio",
+    "edificio público"
+   ],
+   "archivos": [
+    "Gobierno argentino"
+   ],
+   "dibujo": "El lápiz crema traza una puerta cerrada que se abre de a poco cuando el billete llega al umbral; la línea roja entra por la puerta",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 230.07,
+   "hasta": 232.81,
+   "archivo": null
+  },
+  {
+   "bloque": 17,
+   "empieza": "y el que lo recibe",
+   "idea": "El que se beneficia usa la frase como excusa",
+   "tipo": "dibujo",
+   "se_ve": "Bombos y banderas con el escudo justicialista en un festejo, de cerca y sin caras reconocibles",
+   "busquedas": [
+    "bombo peronista",
+    "escudo justicialista"
+   ],
+   "archivos": [
+    "Peronismo y PJ",
+    "Marchas y protestas argentinas"
+   ],
+   "dibujo": "El lápiz crema traza una mano que recibe un billete y, al lado, un globo de historieta vacío que sale de esa misma persona; la línea roja une la mano con el globo",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 232.81,
+   "hasta": 237.91,
+   "archivo": null
+  },
+  {
+   "bloque": 18,
+   "empieza": "Por eso, en mi opinión",
+   "idea": "El daño alcanza a todos, también al que no opina",
+   "tipo": "filmacion",
+   "se_ve": "Multitud que baja del tren en Constitución o Retiro en hora pico",
+   "busquedas": [
+    "estación Constitución",
+    "Buenos Aires train station"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 237.91,
+   "hasta": 244.45,
+   "archivo": {
+    "id": "ia:C.E.PriceDarkClouds",
+    "titulo": "Dark Clouds",
+    "autor": "C. E. Price",
+    "licencia": "Dominio público, según Internet Archive",
+    "fecha": "2006-01-01",
+    "enlace": "https://archive.org/details/C.E.PriceDarkClouds",
+    "origen": "Internet Archive",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/dark-clouds-7742f4-86.mp4",
+    "clase": "filmacion",
+    "motivo": "Tormenta o multitud acompañan sin acusar.",
+    "tramo": [
+     8.6,
+     16.7
+    ],
+    "calco": ""
+   }
+  },
+  {
+   "bloque": 18,
+   "empieza": "El que la dice",
+   "idea": "Defender la frase es defender la parte propia",
+   "tipo": "foto",
+   "se_ve": "Monumento o mural de Perón y Evita en un barrio, con gente que pasa",
+   "busquedas": [
+    "mural Evita",
+    "monumento Perón"
+   ],
+   "archivos": [
+    "Perón",
+    "Peronismo y PJ"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 244.45,
+   "hasta": 246.49,
+   "archivo": {
+    "id": "File:Evita - Eva Peron - La Recoleta Cemetery - Buenos Aires Argentina (5269874644).jpg",
+    "titulo": "Evita - Eva Peron - La Recoleta Cemetery - Buenos Aires Argentina (5269874644)",
+    "autor": "David Berkowitz from New York, NY, USA",
+    "licencia": "CC BY 2.0",
+    "fecha": "2010-12-10 09:39",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Evita_-_Eva_Peron_-_La_Recoleta_Cemetery_-_Buenos_Aires_Argentina_(5269874644).jpg",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/placa-evita-almirante-brown.jpg",
+    "clase": "foto",
+    "aca": true,
+    "motivo": "elegida a mano",
+    "calco": ""
+   }
+  },
+  {
+   "bloque": 18,
+   "empieza": "y acepta que la cuenta",
+   "idea": "La cuenta la termina pagando el más débil",
+   "tipo": "foto",
+   "se_ve": "Marcha de jubilados frente al Congreso en los años 90",
+   "busquedas": [
+    "marcha jubilados",
+    "jubilados Congreso"
+   ],
+   "archivos": [
+    "Marchas y protestas argentinas"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 246.49,
+   "hasta": 249.61,
+   "archivo": {
+    "id": "File:Hospital Zubizarreta.JPG",
+    "titulo": "Hospital Zubizarreta",
+    "autor": "User:Thanos",
+    "licencia": "Public domain",
+    "fecha": "2006-12-23",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Hospital_Zubizarreta.JPG",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/hospital-zubizarreta-c0914e.jpg",
+    "clase": "foto",
+    "aca": true,
+    "motivo": "elegida a mano",
+    "calco": ""
+   }
+  },
+  {
+   "bloque": 19,
+   "empieza": "La ruta del dinero",
+   "idea": "La plata gira siempre entre los mismos",
+   "tipo": "dibujo",
+   "se_ve": "Círculo a mano sobre rojo pleno: oficina, factura, billetes y mano que recibe, unidos en ronda",
+   "busquedas": [],
+   "archivos": [],
+   "dibujo": "El lápiz crema traza una oficina, una factura, un fajo y una mano abierta; la línea roja los une en un círculo que vuelve a la oficina, y afuera queda un hospital sin conectar",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 249.61,
+   "hasta": 254.96,
+   "archivo": null
+  },
+  {
+   "bloque": 19,
+   "empieza": "a nuestros probos",
+   "idea": "Los honestos quedan afuera de ese círculo",
+   "tipo": "foto",
+   "se_ve": "Favaloro con sus pacientes o su equipo médico, en una foto distinta de las anteriores",
+   "busquedas": [
+    "Favaloro médicos",
+    "Favaloro pacientes"
+   ],
+   "archivos": [
+    "Salud argentina",
+    "Hospitales argentinos"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [
+    "René Favaloro"
+   ],
+   "desde": 254.96,
+   "hasta": 258.11,
+   "archivo": {
+    "id": "File:Junín Plaza Favaloro 001.jpg",
+    "titulo": "Junín Plaza Favaloro 001",
+    "autor": "Germanramos",
+    "licencia": "Public domain",
+    "fecha": "Marzo/March 2007",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Jun%C3%ADn_Plaza_Favaloro_001.jpg",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/jun-n-plaza-favaloro-001-daa57c.jpg",
+    "clase": "foto",
+    "aca": true,
+    "motivo": "Cartel argentino con el nombre de Favaloro"
+   }
+  },
+  {
+   "bloque": 20,
+   "empieza": "¿Qué pasaría si cada",
+   "idea": "Con cada pago a la vista, la demora se explica",
+   "tipo": "dibujo",
+   "se_ve": "Una factura grande a mano sobre rojo pleno, con tres renglones que se completan",
+   "busquedas": [],
+   "archivos": [],
+   "dibujo": "El lápiz crema traza una factura grande y escribe «fecha», «monto» y «motivo de la demora» cuando la voz los nombra; la línea roja subraya el último renglón",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 258.11,
+   "hasta": 264.3,
+   "archivo": null
+  },
+  {
+   "bloque": 20,
+   "empieza": "Quizás la próxima vez",
+   "idea": "La frase va a volver en cualquier charla cotidiana",
+   "tipo": "filmacion",
+   "se_ve": "Gente que conversa en las mesas de un bar de Buenos Aires",
+   "busquedas": [
+    "bar Buenos Aires",
+    "Buenos Aires cafe"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 264.3,
+   "hasta": 267.67,
+   "archivo": {
+    "id": "File:Bar en San Telmo, Buenos Aires ARG.jpg",
+    "titulo": "Bar en San Telmo, Buenos Aires ARG",
+    "autor": "Stefano Vigorelli",
+    "licencia": "CC BY-SA 4.0",
+    "fecha": "2006-12-02 19:37:55",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Bar_en_San_Telmo,_Buenos_Aires_ARG.jpg",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/bar-en-san-telmo-buenos-aires-arg-ad20a5.jpg",
+    "clase": "foto",
+    "aca": true,
+    "motivo": "Bar porteño clásico, toma limpia y reconocible"
+   }
+  },
+  {
+   "bloque": 20,
+   "empieza": "valga la pena preguntarle",
+   "idea": "La pregunta de Favaloro queda en manos del que mira",
+   "tipo": "foto",
+   "se_ve": "Favaloro en una conferencia o entrevista, en un gesto final de silencio o mirando al público, toma distinta de las anteriores",
+   "busquedas": [
+    "Favaloro conferencia",
+    "Favaloro lecture"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja llega al último punto, al lado de Favaloro y sin tocarle la cara, y deja todo conectado",
+   "calco": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [
+    "René Favaloro"
+   ],
+   "desde": 267.67,
+   "hasta": 271.08,
+   "archivo": {
+    "id": "File:Rene Favaloro.JPG",
+    "titulo": "Rene Favaloro",
+    "autor": "Unknown author Unknown author",
+    "licencia": "Public domain",
+    "fecha": "Unknown date",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Rene_Favaloro.JPG",
+    "origen": "Wikimedia Commons",
+    "ruta": "2026-12-28-el-precio-de-cobrar-en-48-horas/rene-favaloro-14e6ab.jpg",
+    "clase": "foto",
+    "aca": true,
+    "motivo": "persona nombrada",
+    "calco": "",
+    "nombre": "René Favaloro"
+   }
+  }
+ ],
+ "faltan": []
+}
