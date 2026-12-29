@@ -1,31 +1,42 @@
 {
  "archivo": "El peaje para usar el Martín Fierro.md",
  "tipo": "guion",
- "autor": "sistema",
- "huella": "a2e0fe182777c2f4",
+ "autor": "agus",
+ "huella": "2791beca463125d7",
  "vueltas": [
   {
-   "marcas": [],
+   "marcas": [
+    {
+     "regla": 11,
+     "frase": "¿Por qué el Estado se empeña en financiar artistas? ¿Por qué la cuenta le toca justo al que rescata un libro viejo?",
+     "marca": "salto de línea dentro del párrafo"
+    },
+    {
+     "regla": 9,
+     "frase": "¿Por qué habría que pagarle al Estado argentino para editar el Martín Fierro, si José Hernández murió en 1886?",
+     "marca": "3 frases empiezan con \"por qué\""
+    }
+   ],
    "preguntas": [
     {
      "numero": 1,
      "falla": false,
-     "motivo": "Las frases aportan datos, preguntas concretas o una opinión declarada como tal; las transiciones cortas son propias de la narración oral."
+     "motivo": "Las frases aportan datos, preguntas concretas u opiniones tuyas."
     },
     {
      "numero": 2,
      "falla": false,
-     "motivo": "El recorrido va de la regla a su destino, los intentos de cambio y los efectos prácticos, con relación lógica entre las ideas."
+     "motivo": "Las ideas se encadenan con una relación clara: la regla, el destino de la plata, los intentos de cambio y cómo te afecta."
     },
     {
      "numero": 3,
      "falla": false,
-     "motivo": "Las preguntas y respuestas son parte del estilo para escuchar, y no hay otra figura repetida como fórmula."
+     "motivo": "Preguntar y contestar es parte del estilo narrado, y la repetición de \"por qué\" no llega a volverse una fórmula."
     },
     {
      "numero": 4,
      "falla": false,
-     "motivo": "El cierre agrega una implicancia: la duda legal puede hacer que se deje de leer en voz alta a autores muertos."
+     "motivo": "El cierre suma una toma de posición y deja abierta una pregunta."
     },
     {
      "numero": 5,
@@ -36,9 +47,9 @@
    "fallas": [],
    "consumo": {
     "input_tokens": 2,
-    "cache_creation_input_tokens": 2507,
-    "cache_read_input_tokens": 2708,
-    "output_tokens": 695
+    "cache_creation_input_tokens": 5204,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 1100
    }
   }
  ],

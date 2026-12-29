@@ -1,6 +1,6 @@
 {
  "video": "2026-12-28-el-precio-de-cobrar-en-48-horas",
- "estado": "render",
+ "estado": "video_ok",
  "idea": "ideas/Idea de videos.md",
  "aclaracion": "",
  "guion": "guiones/guiones/El precio de cobrar en 48 horas.md",
@@ -35,6 +35,16 @@
    "fecha": "2026-12-28T19:59",
    "quien": "Agus",
    "que": "aprobar"
+  },
+  {
+   "fecha": "2026-12-29T19:36",
+   "quien": "Agus",
+   "que": "aprobar el video, versión 2 («favaloro esta aprobado», por chat)"
+  },
+  {
+   "fecha": "2026-12-29T19:47",
+   "quien": "Agus",
+   "que": "aprobar el texto del post: ¿Cuánto había que \"ponerse\" para cobrarle al PAMI en 48 horas? René Favaloro contó en una carta de 1997 lo que les habían sugerido a sus colaboradores, y a partir de ahí me puse a pensar en qué aceptamos cuando decimos \"roban, pero hacen\"."
   }
  ],
  "guia": "01-archivo-rojo-lapiz",
@@ -48,7 +58,7 @@
    "destino": "X"
   }
  ],
- "pospuesto": true,
+ "pospuesto": false,
  "ortografia": {
   "huella": "dde25efbb741722b",
   "cambios": [],
@@ -303,5 +313,15 @@
   "temas": [],
   "sonidos": [],
   "fecha": "2026-12-29T18:53:36"
+ },
+ "control_final": {
+  "huella": "dde25efbb741722b",
+  "mal": []
+ },
+ "post": {
+  "huella": "dde25efbb741722b",
+  "texto": "¿Cuánto había que \"ponerse\" para cobrarle al PAMI en 48 horas? René Favaloro contó en una carta de 1997 lo que les habían sugerido a sus colaboradores, y a partir de ahí me puse a pensar en qué aceptamos cuando decimos \"roban, pero hacen\".",
+  "fecha": "2026-12-29T19:43:24",
+  "aprobado": "2026-12-29T19:47"
  }
 }

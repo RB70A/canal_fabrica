@@ -5,6 +5,8 @@ sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 G=dict(titulo='Prueba: uno/dos',guion='¿Quién paga esto?\n\nEn 1958 se creó un gravamen. [1]',fuentes=[dict(numero=1,dato='Gravamen.',medio='Infoleg',fecha='1958',url='https://x.test')],dudas=[])
 class Pruebas(unittest.TestCase):
     def setUp(self):
+        self.fn=s.ficha_nuevas;s.ficha_nuevas=lambda:None     # las pruebas no tocan el archivo propio de verdad
+        self.addCleanup(lambda:setattr(s,'ficha_nuevas',self.fn))
         self.d=tempfile.TemporaryDirectory();r=self.d.name;self.v={k:getattr(s,k) for k in('RAIZ','VIDEOS','BOVEDA','claude','sistema_guion')};self.c=ce.controla
         s.RAIZ,s.VIDEOS,s.BOVEDA=r,r+'/videos',r+'/guiones';s.sistema_guion=lambda g=None:self.guias.append(g) or '';self.guias=[];s.QUIETO_PEDIDO=0;self.li=s.tg.listo;s.tg.listo=lambda:False;os.makedirs(r+'/videos');os.makedirs(r+'/guiones/ideas');os.makedirs(r+'/guiones/guiones')
         ce.escribe(r+'/guiones/ideas/Idea A.md','algo');ce.escribe(r+'/guiones/ideas/Idea A.sync-conflict-1.md','no');ce.escribe(r+'/guiones/Leeme.md','no');ce.escribe(r+'/guiones/Idea suelta.md','suelta #guion');ce.escribe(r+'/fichas/lineas/01-archivo-rojo-lapiz.md','---\norientada_a: "política"\nensayo: "X"\nclip: "X"\n---\nx');ce.escribe(r+'/guiones/ideas/Idea B.md','b')
@@ -139,14 +141,14 @@ class Pruebas(unittest.TestCase):
         finally:s.narra=n0;s.claude=c0
         t=x['titulo'];self.assertIn('0:03',ce.lee(f'{s.BOVEDA}/escenas/Escenas {t}.md'));self.assertTrue(os.path.exists(f'{s.BOVEDA}/escenas/Voz {t}.mp3'));self.assertIn('Voz y escenas listas',self.pide('avisar',video=v)[1]['mensaje']);self.assertEqual(self.pide('pendientes')[1]['tareas'][0]['tarea'],'producir')
         import archivo as A;ab=A.arma,A.planillas,A.resumen;self.na=0
-        def arma(*z,**k): self.na+=1;return dict(portada=None,escenas=[dict(archivo=1),dict(archivo=None)],faltan=[dict(escena=1,motivo='')])
+        def arma(*z,**k): self.na+=1;return dict(portada=None,escenas=[dict(archivo=dict(clase='documento',ruta='x'),tipo='documento',desde=0,hasta=3),dict(archivo=None,tipo='foto',desde=3,hasta=6)],faltan=[dict(escena=1,motivo='')])
         A.arma,A.planillas,A.resumen=arma,lambda *z:None,lambda r,x:open(x,'wb').close()
         try:x=self.pide('archivo',video=v)[1];self.pide('archivo',video=v);av=self.pide('avisar',video=v)[1]['mensaje']
         finally:A.arma,A.planillas,A.resumen=ab
         self.assertEqual((x['estado'],self.na),('archivo',1));self.assertEqual(ce.lee(f'{s.BOVEDA}/escenas/Escenas {t}.md').count('Archivo '+t),1);self.assertIn('1 imágenes. Sin imagen: 1',av);self.assertEqual(self.pide('pendientes')[1]['tareas'][0]['tarea'],'producir')
         # control antes del armado: una toma mala se busca de nuevo y a la segunda pasa
         import control as C,armado as R;c0=C.cuentas,C.imagenes,C.final_,R.prepara,s.junta_archivo;self.addCleanup(lambda:[setattr(C,'cuentas',c0[0]),setattr(C,'imagenes',c0[1]),setattr(C,'final_',c0[2]),setattr(R,'prepara',c0[3]),setattr(s,'junta_archivo',c0[4])])
-        self.assertEqual(self.pide('render',video=v)[0],409);J=[];R.prepara=lambda *a,**k:{};C.cuentas=lambda *a:([],[]);C.imagenes=lambda *a:[dict(escena=0,regla='',motivo='otra persona')]*(0 if J else 1);s.junta_archivo=lambda e:J.append(1)
+        self.assertEqual(self.pide('render',video=v)[0],409);J=[];R.prepara=lambda *a,**k:{};C.cuentas=lambda *a:([],[]);C.imagenes=lambda *a:[dict(escena=0,regla='',motivo='otra persona')]*(0 if J else 1);s.junta_archivo=lambda e,propio=False:J.append(1)
         s.guarda(s.AVANCE(v),dict(hecho={'0':dict(clase='filmacion',id='ia:x',tramo=[1,3]),'1':None}));r=self.pide('control',video=v);self.assertEqual((r[0],r[1]['pasa'],len(J)),(200,True,1),r);self.pide('control',video=v);self.assertEqual(len(J),1);a=json.loads(ce.lee(s.AVANCE(v)));self.assertEqual((a['hecho'],a['malas']),({},{'0':['film:["ia:x", 1, 3]']}))
         r0=s.rinde;self.nr=0;T,M,D=self.bot()
         def rinde(c,mira,vivo,ocupada):
@@ -168,6 +170,43 @@ class Pruebas(unittest.TestCase):
         self.pide('telegram',video=v,mensaje=self.pide('avisar',video=v)[1]['mensaje']);self.assertEqual([m for m in M if m[1]],[]);self.assertIn('no pasó el control',M[-1][0]);self.assertEqual(self.pide('pendientes')[1]['tareas'],[]);self.assertIn('no',s.tg_boton('rehacer:'+s.corto(v)+':','9','Otra').lower()+'no')
         open(f'{s.VIDEOS}/{v}/render/video-musica-celular.mp4','wb').close();s.tg_boton('igual:'+s.corto(v)+':',T.gente()[0][0],'Agus');self.assertTrue(M[-1][1].endswith('video-musica-celular.mp4'));self.assertEqual(s.estados()[v]['estado'],'render');self.assertEqual(self.pide('pendientes')[1]['tareas'],[]);n0=ce.lee(self.ruta(v));self.assertIn('con música',self.pide('avisar',video=v)[1]['mensaje']);self.assertEqual(ce.lee(self.ruta(v)),n0)     # la nota ya no se toca
         self.assertEqual(s.estados()[v]['musica']['temas'],['Uno'])
+    def armado(self):     # un video con todo hecho, esperando el control de las imágenes
+        import archivo as A,control as C,armado as R
+        v='2026-12-29-v';h=s.huella('x');ce.escribe(s.BOVEDA+'/guiones/V.md','## Guion\nx\n');ce.escribe(self.ruta2(v,'guion.md'),'x\n');foto=lambda n:dict(clase='foto',id=n,ruta=n+'.jpg',titulo=n,autor='a',origen='o',enlace='e',fecha='2000',licencia='CC0')
+        es=[dict(archivo=foto(f'f{i}'),tipo='foto',desde=i*4.,hasta=i*4.+4,se_ve='s',idea='i',dibujo='',calco='',cita='',en_pantalla='') for i in range(15)]
+        s.guarda(self.ruta2(v,'estado.json'),dict(video=v,estado='archivo',idea='i',guion='guiones/guiones/V.md',guia='01-archivo-rojo-lapiz',canal='Principal',huella_aprobada=h,voz=dict(huella=h,dura=60.),escenas=dict(huella=h),archivo=dict(huella=h,con=15,faltan=0)))
+        s.guarda(self.ruta2(v,'archivo.json'),dict(portada=None,escenas=es,faltan=[]));s.guarda(self.ruta2(v,'escenas.json'),dict(escenas=[]));s.guarda(s.AVANCE(v),dict(hecho={str(i):es[i]['archivo'] for i in range(15)}))
+        g=[(C,'imagenes'),(R,'prepara'),(s,'junta_archivo'),(A,'planillas'),(s,'ficha_nuevas')]
+        for o,n in g: self.addCleanup(setattr,o,n,getattr(o,n))
+        R.prepara=lambda *a,**k:{};A.planillas=lambda *a:None;s.ficha_nuevas=lambda:None;return v,h,C
+    ruta2=lambda self,v,n:f'{s.VIDEOS}/{v}/{n}'
+    def test_control_resuelve_solo(self):     # tres búsquedas en internet, el archivo propio, dos más, y lo que siga mal se llena solo: no espera ni pregunta (Agus, 29/12/2026)
+        v,h,C=self.armado();J=[];s.junta_archivo=lambda e,propio=False:J.append(propio);C.imagenes=lambda *a:[dict(escena=4,regla='',motivo='otro país')]
+        r=self.pide('control',video=v);self.assertEqual((r[0],r[1]['pasa'],J),(200,True,[False,False,True,False,False]),r);x=json.loads(ce.lee(self.ruta2(v,'archivo.json')))['escenas'][4];self.assertEqual((x['archivo'],x['tipo']),(None,'dibujo'));self.assertIsNone(json.loads(ce.lee(s.AVANCE(v)))['hecho']['4']);self.assertNotIn('nota_imagenes',s.estados()[v])
+        v,h,C=self.armado();C.imagenes=lambda *a:[dict(escena=k,regla='',motivo='m') for k in (2,6,10)];r=self.pide('control',video=v)[1];e=s.estados()[v];self.assertEqual((r['pasa'],e['estado']),(True,'archivo'));self.assertIn('20% del tiempo',e['nota_imagenes']) if 'nota_imagenes' in e else None
+        v,h,C=self.armado();C.imagenes=lambda *a:[dict(escena=k,regla='',motivo='m') for k in range(2,12)];self.assertEqual(self.pide('control',video=v)[1]['estado'],'control')     # sin imágenes para casi nada: ahí sí avisa
+    def test_personaje_ficticio(self):     # siempre lleva su silueta: si no salió, se prueba con otra imagen dos veces
+        v,h,C=self.armado();J=[];s.junta_archivo=lambda e,propio=False:J.append(1);C.imagenes=lambda *a:[];p=self.ruta2(v,'archivo.json');a=json.loads(ce.lee(p));a['escenas'][3]['ficticio']='Martín Fierro';s.guarda(p,a)
+        self.assertEqual((self.pide('control',video=v)[1]['pasa'],len(J)),(True,2));self.assertEqual(C.sin_silueta(a,dict(calcos={'3':[0,0,9,9]})),[])
+    def test_video_aprobar_y_rehacer(self):
+        v,h,C=self.armado();T,M,D=self.bot();T.manda=lambda t,b=None,audio=None,responde=False,a=None,video=None:M.append((t,video or audio,b)) or True;yo=T.gente()[0][0];self.assertIn('ningún video',s.tg_texto('0:17 no es argentino',yo,'Agus'))
+        def listo(): e=s.estados()[v];e.update(estado='render',render=dict(huella=h,dura=60.),musica=dict(huella=h,fecha='f1'),control=dict(huella=h),control_final=dict(huella=h,mal=[]),archivo=dict(huella=h,con=15,faltan=0));s.guarda(self.ruta2(v,'estado.json'),e);return s.version_video(e)
+        k=listo();os.makedirs(self.ruta2(v,'render'));open(self.ruta2(v,'render/video-celular.mp4'),'wb').close();s.manda_ficha(v,yo);self.assertEqual([b[0] for b in M[-1][2]],['Aprobar el video','Cambiar una escena'])
+        self.assertIsNone(s.tg_texto('0:17 ese hospital no es argentino\n1:59 nada',yo,'Agus'));self.assertIn('No encontré: 1:59',M[-1][0]);self.assertEqual([x['escena'] for x in s.estados()[v]['cambios']],[4]);c=s.corto(v)
+        self.assertIn('Agus',s.tg_boton(f'videook:{c}:{k}','otro','Otra'));self.assertIn('versión anterior',s.tg_boton(f'videook:{c}:zzz',yo,'Agus'));self.assertIn('1 escena',s.tg_boton(f'videorehacer:{c}:{k}',yo,'Agus'))
+        a=json.loads(ce.lee(s.AVANCE(v)));e=s.estados()[v];self.assertEqual((a['pedidos'],'4' in a['hecho'],len(a['hecho']),a['malas'],e['solo'],e['estado']),({'4':'ese hospital no es argentino'},False,14,{'4':['f4']},[4],'escenas'));self.assertNotIn('render',e)
+        e.update(estado='archivo',archivo=dict(huella=h,con=15,faltan=0));s.guarda(self.ruta2(v,'estado.json'),e);C.imagenes=lambda *a:[dict(escena=7,regla='',motivo='x')];s.junta_archivo=lambda e,propio=False:self.fail('tocó otra escena');r=self.pide('control',video=v);self.assertTrue(r[1].get('pasa'),r);self.assertNotIn('solo',s.estados()[v])
+        k=listo();self.assertIn('aprobado',s.tg_boton(f'videook:{c}:{k}',yo,'Agus'));self.assertEqual(self.pide('pendientes')[1]['tareas'],[dict(tarea='post',video=v)])
+        P=['Son 99 pesos.','¿Quién paga?'];s.claude=lambda *a,**q:dict(post=P.pop(0));r=self.pide('post',video=v);self.assertEqual(r[0],200,r);self.assertEqual(s.estados()[v]['post']['texto'],'¿Quién paga?');self.assertIn('## Texto\n¿Quién paga?',ce.lee(self.ruta2(v,'post.md')))     # la cifra que no está en el guion no pasa
+        self.pide('telegram',video=v,mensaje=self.pide('avisar',video=v)[1]['mensaje']);self.assertIn('¿Quién paga?',M[-1][0]);self.assertEqual(self.pide('pendientes')[1]['tareas'],[]);b=M[-1][2];self.assertEqual([x[0] for x in b],['Aprobar el texto','Escribir otro']);self.assertIn('Agus',s.tg_boton(b[0][1],'otro','Otra'));self.assertIn('Texto aprobado',s.tg_boton(b[0][1],yo,'Agus'));self.assertTrue(s.estados()[v]['post']['aprobado']);self.assertIn('ya está aprobado',s.tg_boton(b[0][1],yo,'Agus'));self.assertIn('anterior',s.tg_boton(f'postok:{c}:zzz',yo,'Agus'));s.tg_boton(b[1][1],yo,'Agus');self.assertEqual(self.pide('pendientes')[1]['tareas'][0]['tarea'],'post')
+    def test_copia(self):
+        import zipfile
+        self.assertTrue(s.va_en_copia('voz/a.wav',9)and s.va_en_copia('.git/objects/pack/x.pack',9e8));[self.assertFalse(s.va_en_copia(x,9),x) for x in('herramientas/servicio/clave.txt','.env','a/x.pem','videos/v/render/a.jpg','videos/v/video.mp4','herramientas/hermes/a.txt','videos/v/audio/voz.wav')]
+        s.COPIAS=self.d.name+'-copias';self.addCleanup(setattr,s,'COPIAS','');self.addCleanup(__import__('shutil').rmtree,s.COPIAS,True);os.makedirs(s.COPIAS)
+        for i in range(1,8): open(f'{s.COPIAS}/canal-2020-01-0{i}.zip','wb').close();os.utime(f'{s.COPIAS}/canal-2020-01-0{i}.zip',(1,1))
+        open(s.COPIAS+'/mio.txt','w').close();self.assertEqual(self.pide('pendientes')[1]['tareas'],[dict(tarea='copia')]);r=self.pide('copia');self.assertEqual(r[0],200,r);fs=sorted(os.listdir(s.COPIAS));self.assertEqual((len(fs),fs[-1],r[1]['salteados']),(6,'mio.txt',[]))
+        with zipfile.ZipFile(f"{s.COPIAS}/{r[1]['copia']}") as z:self.assertIn('guiones/ideas/Idea A.md',z.namelist())
+        self.assertEqual(self.pide('pendientes')[1]['tareas'],[])
     def test_voz_espera_memoria(self):     # la placa sin memoria es pasajero: espera y repite la misma toma
         import voz;R=voz.subprocess.run,voz.time.sleep;n=[];d=self.d.name+'/x.wav'
         def run(a,**k):

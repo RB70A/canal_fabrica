@@ -97,7 +97,8 @@ El acento y la crema del programa son apenas más claros que los aprobados. Prop
     - El dibujo sigue al objeto y no al fondo, a la sombra ni al plato de abajo. Si la silueta sale mal, se prueba con otra foto. (Agus, 29/12/2026)
     - El objeto se ve entero. Si no entra en pantalla, la foto va completa, pegada como papel sobre el rojo, y se rastrea ahí.
     - El lápiz se nota: trazo grueso, la foto se oscurece mientras se dibuja y lleva pocas líneas de adentro, las simples. La vara es juguetes.
-    - Nunca se rastrea la silueta de una persona. Tampoco paisajes, tomas aéreas ni panorámicas.
+    - Nunca se rastrea la silueta de una persona real. Tampoco paisajes, tomas aéreas ni panorámicas.
+    - Personajes ficticios, como Martín Fierro: su silueta se rastrea siempre que se los ve, en un grabado, una ilustración, una pintura o una estatua. Van aparte de los 4 a 8 calcos y la imagen puede ser de cualquier año. (Agus, 29/12/2026)
 - Una sola línea recorre el video. Lo que se contrapone va arriba y abajo.
 - **Crema** dibuja objetos, fechas y números. **Rojo** señala: subraya, tacha, une.
 - El dibujo aparece solo si agrega algo: fecha clave, número clave, mapa, objeto del relato o subrayado.
@@ -115,6 +116,14 @@ Cómo se hace:
 - Pocos trazos y pocas palabras a mano, solo las que dice la voz.
 - No va si hay una foto, una filmación o un documento real que lo muestre mejor. El archivo sigue llevando el peso.
 - Nunca dos dibujos seguidos, salvo que el segundo continúe el mismo.
+
+### Archivo propio y repetición (aprobado por Agus, 29/12/2026)
+- Todo lo bajado tiene su ficha en `guiones/archivo/` y se ve en `guiones/Archivo.base`. Lo que Agus corrige ahí manda, y «No usar» saca la imagen.
+- Una imagen no vuelve a salir hasta cinco videos después. Las personas nombradas quedan afuera de esta regla.
+- Si una imagen no pasa el control, no se le pregunta a Agus: se reemplaza. Sigue la imagen anterior, hasta 4,5 segundos; después un dibujo, y si queda al lado de otro dibujo, una frase corta escrita a mano.
+- Los videos buscan siempre material original en internet. El archivo propio es el respaldo: se mira después de tres búsquedas en internet. Si ahí tampoco hay, se hacen dos búsquedas más.
+- El video no espera a otro día por una imagen.
+- Dibujos, frases y fondos plenos ocupan hasta el 15 % del tiempo; 20 % es el máximo, para cubrir lo que no se encontró. El calco no cuenta: ahí se ve la foto o la filmación.
 
 ## 6. Texto en pantalla
 | Pieza | Cómo es |

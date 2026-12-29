@@ -1,7 +1,7 @@
 [
  {
   "id": "canalalarma00001",
-  "name": "Canal: alarma",
+  "name": "Alarma de la fábrica",
   "active": false,
   "nodes": [
    {
@@ -21,7 +21,7 @@
     "type": "n8n-nodes-base.httpRequest",
     "typeVersion": 4.2,
     "position": [
-     240,
+     250,
      0
     ],
     "parameters": {

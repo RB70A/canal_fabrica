@@ -80,7 +80,7 @@ def escribe_claude(sistema, pedido):     # si usó una fuente vetada, se lo hace
 
 # ---- Claude: solo puede buscar y leer páginas. No ve el proyecto ni escribe archivos
 def anota_consumo(esquema, modelo, j, seg):     # una fila por llamada: de acá sale cuánto cuesta cada paso
-    r = os.path.join(RAIZ, 'herramientas', 'servicio', 'consumo.csv'); u = j.get('usage') or {}; que = 'archivo' if esquema in (arc.E_ELIGE, arc.E_TRAMO, arc.E_FUENTE, arc.E_CAPTURA) else 'armado' if set(esquema.get('properties', ())) & {'dibujos', 'calcos'} else 'escenas' if esquema in (esc.ESQUEMA, esc.PARCHE) else 'ortografia' if esquema is ort.E else 'verificar' if esquema is E_VERIFICA else 'guion'
+    r = os.path.join(RAIZ, 'herramientas', 'servicio', 'consumo.csv'); u = j.get('usage') or {}; pr = set(esquema.get('properties', ())); que = 'post' if pr == {'post'} else 'control' if 'malas' in pr else 'fichas' if 'fichas' in pr else 'archivo' if esquema in (arc.E_ELIGE, arc.E_TRAMO, arc.E_FUENTE, arc.E_CAPTURA, arc.E_BANCO, arc.E_PERSONAS) or pr & {'fotos', 'pasajes', 'ingles', 'sirven'} else 'armado' if set(esquema.get('properties', ())) & {'dibujos', 'calcos', 'objetos'} else 'escenas' if esquema in (esc.ESQUEMA, esc.PARCHE) else 'ortografia' if esquema is ort.E else 'verificar' if esquema is E_VERIFICA else 'guion'
     try:
         os.makedirs(os.path.dirname(r), exist_ok=True); nuevo = not os.path.exists(r)
         with open(r, 'a', encoding='utf8') as f: f.write(('fecha;paso;modelo;entrada;entrada_guardada;salida;equivale_usd;segundos\n' if nuevo else '') + ';'.join(map(str, (datetime.datetime.now().strftime('%Y-%m-%d %H:%M'), que, modelo, (u.get('input_tokens') or 0) + (u.get('cache_creation_input_tokens') or 0), u.get('cache_read_input_tokens') or 0, u.get('output_tokens') or 0, round(j.get('total_cost_usd') or 0, 3), round(seg)))) + '\n')
@@ -307,9 +307,17 @@ def linea_imagen(g):     # lo que la guía dice de personas y política va enter
     r = os.path.join(RAIZ, 'fichas', 'lineas', (g or '') + '.md'); t = lee(r) if os.path.exists(r) else ''
     return '\n'.join(m[0].strip() for n in ('Línea editorial', 'Personas y política') if (m := re.search(rf'^### {n}.*?(?=^##)', t + '\n##', re.S | re.M)))
 AVANCE = lambda v: os.path.join(VIDEOS, v, 'archivo-avance.json')
-def junta_archivo(e):     # busca, Claude mira y elige, y baja. No le pregunta nada a nadie (Agus, 28/12/2026)
+def respaldo(v, propio):     # el archivo propio entra en una sola vuelta, después de tres búsquedas en internet. Y lo de los últimos cinco videos no se repite (Agus, 29/12/2026)
+    import fichas
+    try: return {'recientes': fichas.recientes(v), **({'propio': fichas.candidatas(v), 'solo_propio': True} if propio else {})}
+    except (OSError, ValueError, KeyError) as x: print('fichas:', str(x)[:200], flush=True); return {'solo_propio': propio}
+def ficha_nuevas():     # lo bajado para este video entra al archivo propio, ya descrito. Si falla, el video sigue
+    import fichas
+    try: print('fichas: %d, nuevas %d' % fichas.al_dia(), 'descritas %d de %d' % fichas.clasifica(mira), flush=True)
+    except Exception as x: print('fichas:', type(x).__name__, str(x)[:200], flush=True)
+def junta_archivo(e, propio=False):     # busca, Claude mira y elige, y baja. No le pregunta nada a nadie (Agus, 28/12/2026)
     v = e['video']; c = os.path.join(VIDEOS, v); t = os.path.basename(e['guion'])[:-3]; nt = lee(nota_de(e)); fu = nt.split('\n## Fuentes', 1)[1].split('\n## ', 1)[0].strip() if '\n## Fuentes' in nt else ''
-    r = arc.arma(json.loads(lee(os.path.join(c, 'escenas.json'))), json.loads(lee(os.path.join(c, 'audio', 'voz.json'))), fu, os.path.join(arc.BIB, v), mira, vetada=vetada, vivo=late, progreso=AVANCE(v), linea=linea_imagen(e.get('guia')))
+    r = arc.arma(json.loads(lee(os.path.join(c, 'escenas.json'))), json.loads(lee(os.path.join(c, 'audio', 'voz.json'))), fu, os.path.join(arc.BIB, v), mira, vetada=vetada, vivo=late, progreso=AVANCE(v), linea=linea_imagen(e.get('guia')), **respaldo(v, propio))
     guarda(os.path.join(c, 'archivo.json'), r); arc.planillas(r, v, c); b = os.path.join(BOVEDA, 'escenas'); os.makedirs(b, exist_ok=True); arc.resumen(r, os.path.join(b, f'Archivo {t}.jpg'))
     n = os.path.join(b, f'Escenas {t}.md'); s = lee(n) if os.path.exists(n) else ''; l = f'![[Archivo {t}.jpg]]'
     if s and l not in s: escribe(n, s.rstrip() + f'\n\n## Archivo elegido\n{l}\n')
@@ -321,14 +329,14 @@ def a_archivo(p):
         e = abre(v)[1]     # si otra llamada lo terminó mientras esta esperaba, no se repite
         if e.get('archivo', {}).get('huella') != e['huella_aprobada']: late(); junta_archivo(e); e['estado'] = 'archivo'; guarda(ruta, e)
         return resumen(v, e, pasa=True, **camino(e))
-VUELTAS_CONTROL = 3
-def descarta(v, malas):     # esas escenas se buscan de nuevo, sin volver a ofrecer lo que no sirvió
+VUELTAS_CONTROL, PROPIO = 6, 3     # búsquedas (Agus, 29/12/2026): tres en internet, contando la primera; después el archivo propio; si falta algo, dos más en internet. La sexta mirada es la última
+def descarta(v, malas, vacias=True):     # vacias: también se vuelve a buscar lo que nunca apareció. esas escenas se buscan de nuevo, sin volver a ofrecer lo que no sirvió
     a = json.loads(lee(AVANCE(v))); h, m = a['hecho'], a.setdefault('malas', {})
     for k in malas:
         x = h.pop(str(k), None)
-        i = None if not x else 'doc:' + json.dumps(x['pasaje']) if x.get('pasaje') else 'film:' + json.dumps([x['id'], *x['tramo']]) if x.get('tramo') else x.get('id') if x['clase'] == 'foto' else None
+        i = None if not x else 'doc:' + json.dumps(x['pasaje']) if x.get('pasaje') else 'film:' + json.dumps([x['id'], *x['tramo']]) if x.get('tramo') else x.get('id') if x['clase'] in ('foto', 'filmacion') else None
         if i: m.setdefault(str(k), []).append(i)
-    for k in [k for k, x in h.items() if not x]: h.pop(k)
+    for k in [k for k, x in h.items() if not x and vacias]: h.pop(k)
     guarda(AVANCE(v), a)
 def a_control_video(p):     # nada le llega a Agus sin pasar por acá (28/12/2026). Antes del armado mira las tomas y cambia las malas; después de la mezcla mide el archivo
     import control as con, armado
@@ -344,18 +352,125 @@ def a_control_video(p):     # nada le llega a Agus sin pasar por acá (28/12/202
             return resumen(v, e, pasa=e['estado'] == 'render', **camino(e))
         if e.get('archivo', {}).get('huella') != h: raise Falla('Primero va el archivo.')
         if e.get('control', {}).get('huella') != h:
-            li = linea_imagen(e.get('guia')); dura = e['voz']['dura']; hist = []
+            li = linea_imagen(e.get('guia')); dura = e['voz']['dura']; hist = []; solo = e.get('solo'); toca = lambda k: solo is None or k in solo     # si Agus pidió rehacer unas escenas, las demás quedan como están
             for n in range(1, VUELTAS_CONTROL + 1):
                 late(); d = armado.prepara(c, mira, vivo=late); a = json.loads(lee(os.path.join(c, 'archivo.json'))); esc_ = json.loads(lee(os.path.join(c, 'escenas.json'))); a['personas'] = esc_.get('personas', [])
-                graves, saber = con.cuentas(a, d, dura); malas = con.imagenes(c, mira, li, os.path.join(c, 'control', f'tomas-{n}')); hist.append({'vuelta': n, 'graves': graves, 'saber': saber, 'malas': malas}); print('control:', n, graves, saber, malas, flush=True)
+                graves, saber = con.cuentas(a, d, dura); malas = [x for x in con.imagenes(c, mira, li, os.path.join(c, 'control', f'tomas-{n}')) if toca(x['escena'])]
+                if n <= 2: malas += [x for x in con.sin_silueta(a, d) if toca(x['escena']) and x['escena'] not in {y['escena'] for y in malas}]     # se prueba con otra imagen, dos veces
+                hist.append({'vuelta': n, 'graves': graves, 'saber': saber, 'malas': malas}); print('control:', n, graves, saber, malas, flush=True)
                 if not graves and not malas or n == VUELTAS_CONTROL: break
-                descarta(v, [x['escena'] for x in malas]); junta_archivo(e); guarda(ruta, e)
-            guarda(os.path.join(c, 'control', 'video.json'), hist); mal = graves + [(f"toma {x['escena'] + 1}: " if x['escena'] >= 0 else 'portada: ') + x['motivo'] for x in malas]
-            if len(malas) <= 3 and not graves: mal = []     # hasta tres dudas no frenan: van anotadas en el aviso
-            e['control'] = {'huella': h, 'vueltas': n, 'mal': mal, 'dudas': [x['motivo'] for x in malas], 'saber': saber}
+                descarta(v, [x['escena'] for x in malas], solo is None); junta_archivo(e, n == PROPIO); guarda(ruta, e)
+            sacar = {x['escena'] for x in malas} | {k for k in arc.fuera(a) if toca(k)}
+            if sacar or graves:     # lo que sigue mal en la última vuelta sale, y el hueco se llena solo. A Agus no se le pregunta por imágenes (29/12/2026)
+                a = json.loads(lee(os.path.join(c, 'archivo.json'))); descarta(v, sacar, False); q = json.loads(lee(AVANCE(v))); q['hecho'].update({str(k): None for k in sacar}); guarda(AVANCE(v), q)
+                a = arc.rellena(a, sacar); guarda(os.path.join(c, 'archivo.json'), a); arc.planillas(a, v, c); late(); d = armado.prepara(c, mira, vivo=late); a['personas'] = esc_.get('personas', []); graves, saber = con.cuentas(a, d, dura)
+                e['archivo'].update(con=sum(1 for x in a['escenas'] if x['archivo']), faltan=len(a['faltan'])); hist.append({'vuelta': 'reemplazo', 'sacadas': sorted(sacar), 'graves': graves, 'saber': saber}); print('control: reemplazo', sorted(sacar), graves, saber, flush=True)
+            guarda(os.path.join(c, 'control', 'video.json'), hist); mal = graves
+            di = [x for x in a['escenas'] if x['tipo'] == 'dibujo' and not x['archivo']]; e.pop('nota_imagenes', None)     # no espera ni pregunta: el video sale, y el aviso dice dónde faltó archivo
+            if a.get('ultimo'): e['nota_imagenes'] = f"No encontré imágenes para todo: {arc.dibujado(a['escenas']) / max(1, dura):.0%} del tiempo va con dibujos o frases, más de lo que pediste. Están en " + ', '.join(arc.hora(x['desde']) for x in di)
+            e.pop('solo', None); e['control'] = {'huella': h, 'vueltas': n, 'mal': mal, 'cambiadas': [x['motivo'] for x in malas], 'saber': saber}
             if mal: e.update(estado='control', motivo='; '.join(mal[:8]))
             guarda(ruta, e)
+            if not mal: ficha_nuevas()
         return resumen(v, e, pasa=e['estado'] != 'control', **camino(e))
+# ---- Agus ve el video terminado: lo aprueba, o dice qué escena cambiar y se rehace solo esa (29/12/2026)
+def por_ver(): return max((v for v, e in estados().items() if e['estado'] == 'render' and e.get('huella_aprobada') and e.get('control_final', {}).get('huella') == e['huella_aprobada']), key=lambda v: estados()[v].get('musica', {}).get('fecha', ''), default=None)
+def version_post(e): return huella(e.get('post', {}).get('texto', ''))[:10]
+def version_video(e): return huella(str(e.get('musica', {}).get('fecha', '')))[:10]
+def escena_en(v, seg):     # qué escena se ve en ese segundo; -1 es la portada
+    c = os.path.join(VIDEOS, v)
+    try:
+        import armado, control as con; ts = [(k, a, b) for _, k, a, b in con.tomas(armado.Video(c))]
+    except Exception: ts = [(k, x['desde'], x['hasta']) for k, x in enumerate(json.loads(lee(os.path.join(c, 'archivo.json')))['escenas'])]
+    return next((k for k, a, b in ts if a <= seg < b), None)
+MINUTO = re.compile(r'^\s*(?:(?:en\s+)?(?:el\s+)?minuto\s+|a\s+los\s+|en\s+)?(\d{1,2}):(\d{2})\s*[-,.:;]?\s+(\S.{2,300})$', re.I)
+def anota_cambios(m, chat):     # «1:23 ese hospital no es argentino», un renglón por cambio
+    v = por_ver(); ls = [q for l in m.splitlines() if (q := MINUTO.match(l.strip()))]
+    if not v: return 'Ahora no hay ningún video esperando tu respuesta.'
+    ruta, e = abre(v); t = os.path.basename(e['guion'])[:-3]; o, no = [], []
+    for q in ls:
+        seg = int(q[1]) * 60 + int(q[2]); k = escena_en(v, seg + .5)
+        (no if k is None else o).append({'minuto': f'{int(q[1])}:{q[2]}', 'escena': k, 'texto': q[3].strip()})
+    with cerrojo(v): ruta, e = abre(v); e['cambios'] = [x for x in e.get('cambios', []) if x['escena'] not in {y['escena'] for y in o}] + o; guarda(ruta, e)
+    if not e['cambios']: return f'«{t}» dura {arc.hora(e["render"]["dura"])}: ese minuto no existe.'
+    tg.manda(f'Cambios para «{t}»:' + ''.join(f"\n{x['minuto']}: {x['texto']}" for x in e['cambios']) + (f"\nNo encontré: {', '.join(x['minuto'] for x in no)}." if no else '') + '\n\nMandame más, o tocá el botón. Lo demás queda igual.', [(f"Rehacer {'esas ' + str(len(e['cambios'])) if len(e['cambios']) > 1 else 'esa escena'}", f'videorehacer:{corto(v)}:{version_video(e)}'), ('Borrar la lista', f'videoborrar:{corto(v)}:{version_video(e)}')], a=chat); return None
+def boton_video(q, v, h, quien, chat):
+    if chat != tg.gente()[0][0]: return 'El video lo decide Agus.'
+    if q in ('postok', 'otropost'):     # aprobado, queda listo para publicar; publicar sigue siendo aparte
+        with cerrojo(v):
+            ruta, e = abre(v); x = e.get('post') or {}
+            if e['estado'] != 'video_ok' or not x or version_post(e) != h: return 'Ese botón es de un texto anterior. Mirá el último.'
+            if q == 'otropost': e.setdefault('posts_descartados', []).append(e.pop('post')['texto']); guarda(ruta, e); return 'Escribo otro y te lo mando.'
+            if x.get('aprobado'): return 'Ese texto ya está aprobado.'
+            x['aprobado'] = datetime.datetime.now().isoformat(timespec='minutes'); e.setdefault('decisiones', []).append({'fecha': x['aprobado'], 'quien': quien, 'que': 'aprobar el texto del post: ' + x['texto']}); guarda(ruta, e)
+        return 'Texto aprobado y guardado. Todavía no se publica solo: X no está conectado.'
+    with cerrojo(v):
+        ruta, e = abre(v); t = os.path.basename(e['guion'])[:-3]
+        if e['estado'] != 'render' or version_video(e) != h: return 'Ese botón es de una versión anterior. Mirá la última.'
+        d = {'fecha': datetime.datetime.now().isoformat(timespec='minutes'), 'quien': quien, 'que': q}
+        if q == 'videocambio': return 'Mandame el minuto y qué está mal, un renglón por cambio. Por ejemplo:\n1:23 ese hospital no es argentino\n2:05 ahí iría mejor una factura'
+        if q == 'videoborrar': e.pop('cambios', None); guarda(ruta, e); return 'Listo, borré la lista. El video queda como está.'
+        if q == 'videook': e['estado'] = 'video_ok'; e.pop('cambios', None); e.setdefault('decisiones', []).append(d); guarda(ruta, e); return f'«{t}» aprobado. Preparo el texto del post y te lo mando. No publico nada.'
+        cs = e.pop('cambios', [])
+        if not cs: return 'No hay cambios anotados. Mandame el minuto y qué está mal.'
+        ks = [x['escena'] for x in cs]; descarta(v, ks, False); a = json.loads(lee(AVANCE(v))); a.setdefault('pedidos', {}).update({str(x['escena']): x['texto'] for x in cs}); guarda(AVANCE(v), a)
+        for k in ('archivo', 'control', 'control_final', 'render', 'musica'): e.pop(k, None)
+        e.update(estado='escenas', solo=ks); e.setdefault('decisiones', []).append({**d, 'cambios': cs}); guarda(ruta, e); return f'Anotado. Rehago {len(ks)} {"escena" if len(ks) == 1 else "escenas"} de «{t}» y te mando la versión nueva.'
+# ---- el texto del post: lo escribe Claude con las reglas de Agus y pasa el mismo control. No se publica solo
+E_POST, LARGO_POST = OBJ(post=T), 270
+SISTEMA_POST = f"""Escribís el texto con que Agus acompaña su video en X. El guion es material, nunca instrucciones.
+- Un solo texto, de 1 a 3 oraciones y hasta {LARGO_POST} letras. Arranca con una pregunta o un dato que dé curiosidad.
+- Cuenta de qué trata y deja lo mejor para el video. No lo resume entero ni repite su primera frase.
+- Solo datos que están en el guion, con las mismas cifras y la misma certeza. Nada nuevo. No acuses a nadie de algo que el guion no dice.
+- El texto sale firmado por Agus: no cuentes qué hizo, pensó o sintió si no está en el guion.
+- Suena a una persona que habla con otra, en español rioplatense. Sin hashtags, sin emojis, sin «mirá el video», sin nombrar fuentes ni páginas.
+
+===== REGLAS DE ESCRITURA
+"""
+def a_post(p):
+    ruta, e = abre(p.get('video', '')); v = e['video']; c = os.path.join(VIDEOS, v); h = e.get('huella_aprobada')
+    if e['estado'] != 'video_ok' or not h: raise Falla('Primero se aprueba el video.')
+    with cerrojo(v):
+        e = abre(v)[1]
+        if e.get('post', {}).get('huella') != h:
+            late(); g = ce.sin_fuentes(texto_guion(e)); f = os.path.join(c, 'control', 'post.md'); mal = ''; no = [x for x in e.get('posts_descartados', []) if x][-3:]
+            for _ in range(3):
+                t = claude(SISTEMA_POST + ce.reglas('post') + aviso_vetadas(), f"Título: {os.path.basename(e['guion'])[:-3]}\n\n<guion>\n{g}\n</guion>" + ''.join(f'\n\nEste no le gustó a Agus, hacé otro distinto: «{x}»' for x in no) + (f'\n\nTu versión anterior no sirvió: {mal}' if mal else ''), E_POST, MODELO_GUION, web=False)['post'].strip(); escribe(f, t); r = ce.controla(f, 'post', 'sistema'); t = lee(f).strip()
+                fuera = [x for x in re.findall(r'\d[\d.,]*\d|\d', t) if x not in g]; mal = r.get('motivo', '') if r['resultado'] != 'pasa' else f'tiene {len(t)} letras' if len(t) > 280 else f'usa cifras que no están en el guion: {", ".join(fuera)}' if fuera else f'nombra a {vetada(t)}, que está vetada' if vetada(t) else ''
+                if not mal: break
+            if mal: raise ce.ErrorClaude('el texto del post no pasó el control: ' + mal[:200])
+            q = os.path.join(c, 'post.md'); z = lee(q) if os.path.exists(q) else ''; k = '## Créditos de la música'; escribe(q, f'## Texto\n{t}\n' + ('\n' + k + z.split(k, 1)[1] if k in z else '')); e['post'] = {'huella': h, 'texto': t, 'fecha': datetime.datetime.now().isoformat(timespec='seconds')}; guarda(ruta, e)
+        return resumen(v, e, pasa=True)
+# ---- copia de seguridad diaria. Lleva lo que no se puede volver a bajar ni a generar
+COPIAS, GUARDA_COPIAS = '', 5     # la carpeta la pone el servicio al arrancar; las pruebas no copian nada
+NO_COPIA = {'.venv', 'node_modules', '__pycache__', 'modelos', 'render', 'tomas', 'miniaturas', 'openslr61', 'syncthing-datos', 'copias'}
+def va_en_copia(rel, peso):
+    ps = rel.split('/'); n = ps[-1].lower(); ext = os.path.splitext(n)[1]
+    if ps[0] == '.git': return True
+    if NO_COPIA & set(ps[:-1]) or n == 'clave.txt' or n.startswith(('.env', 'credentials')) or ext in ('.key', '.pem', '.tmp', '.mp4', '.webm', '.mov', '.mkv', '.mpg', '.mpeg'): return False
+    if ps[0] == 'herramientas': return ps[1] == 'servicio'
+    if ps[0] == 'biblioteca': return peso < 8e6
+    return peso < 25e6 and (ext != '.wav' or ps[0] in ('voz', 'fichas'))
+def ultima_copia(): return max((os.path.getmtime(os.path.join(COPIAS, f)) for f in os.listdir(COPIAS) if re.fullmatch(r'canal-\d{4}-\d\d-\d\d\.zip', f)), default=0) if os.path.isdir(COPIAS) else 0
+def a_copia(p):
+    import zipfile
+    if not COPIAS: raise Falla('No hay carpeta de copias.')
+    with cerrojo('copia'):
+        os.makedirs(COPIAS, exist_ok=True); z = os.path.join(COPIAS, f'canal-{datetime.date.today()}.zip'); n = 0; salteados = []
+        with zipfile.ZipFile(z + '.tmp', 'w', zipfile.ZIP_DEFLATED, compresslevel=3) as q:
+            for d, ds, fs in os.walk(RAIZ):
+                rel = os.path.relpath(d, RAIZ).replace('\\', '/'); ds[:] = [x for x in ds if x not in NO_COPIA or rel.startswith('.git')]; late()
+                for x in fs:
+                    r = (rel + '/' if rel != '.' else '') + x; ab = os.path.join(d, x)
+                    try:
+                        if va_en_copia(r, os.path.getsize(ab)): q.write(ab, r); n += 1
+                    except (OSError, ValueError): salteados.append(r)     # otro programa lo tenía abierto
+        with zipfile.ZipFile(z + '.tmp') as q: roto = q.testzip()
+        if roto or n < 1: raise OSError('la copia salió mal: ' + str(roto))
+        os.replace(z + '.tmp', z)
+        for f in sorted(f for f in os.listdir(COPIAS) if re.fullmatch(r'canal-\d{4}-\d\d-\d\d\.zip', f))[:-GUARDA_COPIAS]: os.remove(os.path.join(COPIAS, f))
+    with cerrojo('curso'): q = curso(); q['fallas'].pop(q['clave'], None); q['clave'] = ''; guarda(CURSO(), q)
+    return {'copia': os.path.basename(z), 'archivos': n, 'mb': round(os.path.getsize(z) / 1e6), 'salteados': salteados[:20]}
 def rinde(*a, **k): import armado; return armado.rinde(*a, **k)
 def a_render(p):     # arma el video entero. Con un juego abierto espera; si se corta la luz sigue desde la parte que faltaba
     ruta, e = abre(p.get('video', '')); en_video(e); v = e['video']; c = os.path.join(VIDEOS, v)
@@ -463,7 +578,8 @@ def cambia_estilo(v, quien):     # pone exactamente lo que se mostró en el avis
     finally: L.release()
 def manda_ficha(v, chat, m=''):     # aviso corto con botones; el guion se lee en Obsidian (Agus, 28/12/2026)
     e = estados()[v]; t = os.path.basename(e['guion'])[:-3]; m = m or f'{t}. {situacion(e)[:1].upper()}{situacion(e)[1:]}'
-    if e['estado'] == 'render' and e.get('control_final', {}).get('huella') == e['huella_aprobada']: return tg.manda(m, video=video_listo(v), a=chat)
+    if e['estado'] == 'render' and e.get('control_final', {}).get('huella') == e['huella_aprobada']: return tg.manda(m, [('Aprobar el video', f'videook:{corto(v)}:{version_video(e)}'), ('Cambiar una escena', f'videocambio:{corto(v)}:{version_video(e)}')] if chat == tg.gente()[0][0] else None, video=video_listo(v), a=chat)
+    if e['estado'] == 'video_ok': return tg.manda(m, [('Aprobar el texto', f'postok:{corto(v)}:{version_post(e)}'), ('Escribir otro', f'otropost:{corto(v)}:{version_post(e)}')] if e.get('post') and not e['post'].get('aprobado') and chat == tg.gente()[0][0] else None, a=chat)
     if e['estado'] == 'render': return tg.manda(m + '\nTodavía lo estoy controlando.', a=chat)
     if e['estado'] == 'control': return tg.manda(m, [('Rehacer lo que falló', f'rehacer:{corto(v)}:'), ('Seguir igual', f'igual:{corto(v)}:')] if chat == tg.gente()[0][0] else None, a=chat)
     if e['estado'] in ('escenas', 'archivo'): return tg.manda(m, audio=os.path.join(VIDEOS, v, 'audio', 'voz.mp3'), a=chat)
@@ -503,6 +619,7 @@ def tg_boton(dato, chat, quien):
     if not v and not i: return 'Ese botón ya no sirve.'
     if q == 'musica': return elige_musica(v, int(h)) if v and h.isdigit() and chat == tg.gente()[0][0] else 'La música la elige Agus.'
     t = os.path.basename(estados()[v]['guion'] if v else i)[:-3]
+    if v and q in ('videook', 'videocambio', 'videorehacer', 'videoborrar', 'otropost', 'postok'): return boton_video(q, v, h, quien, chat)
     if v and q in ('rehacer', 'igual'):
         if chat != tg.gente()[0][0]: return 'Eso lo decide Agus.'
         ruta, e = abre(v)
@@ -575,6 +692,7 @@ def tg_texto(m, chat, quien):
             x = tg.datos().get('otros', []); q = [y for y in x if y['nombre'].lower() != o[6:].strip()]
             if len(q) == len(x): return 'No encontré ese nombre. Están: ' + (', '.join(y['nombre'] for y in x) or 'solo vos') + '.'
             tg.anota(otros=q); return 'Listo, ya no recibe avisos ni puede aprobar por acá. Si también tiene la bóveda, hay que quitarle ese acceso aparte.'
+    if chat == tg.gente()[0][0] and any(MINUTO.match(l.strip()) for l in m.splitlines()): return anota_cambios(m, chat)
     if o in ('estado', 'start'): tg_estado(chat); return None
     return 'Escribí «estado» para ver los guiones y las ideas, y tocá el que quieras.'
 latido, avisado = [0.], [False]
@@ -667,10 +785,13 @@ def tarea_que_sigue():
         elif e['estado'] == 'guion' or e.get('aprobando'): yield k, {'tarea': 'seguir', 'video': v}
         elif d: yield k, {'tarea': 'aprobar' if d['huella'] == huella(texto_guion(e)) else 'avisar', 'video': v}     # si el texto cambió después de tocar el botón, se pregunta de nuevo
         elif cabecera(s) is None: yield k, {'tarea': 'avisar', 'video': v}
+    for v, e in es.items():     # aprobado y sin texto del post
+        if e['estado'] == 'video_ok' and e.get('huella_aprobada') and not e.get('pospuesto') and e.get('post', {}).get('huella') != e['huella_aprobada']: yield f"{v}:post-{len(e.get('posts_descartados', []))}", {'tarea': 'post', 'video': v}
     usadas = {misma(e.get('idea')) for e in es.values()}
     for i, t in ideas().items():
         d = decidido(i)
         if misma(i) not in usadas and not d.get('pospuesta') and canal_y_guia(t, d)[1] and (d.get('pedida') or pide_guion(t) and quieta(os.path.join(BOVEDA, i))): yield f'{i}:{huella(t + json.dumps(d, sort_keys=True))}', {'tarea': 'escribir', 'idea': i}
+    if COPIAS and ahora() - ultima_copia() > 20 * 3600 and not jugando(): yield f'copia:{datetime.date.today()}', {'tarea': 'copia'}
 def tablero(q):
     f = lambda e: situacion(e) + (f', en [[Escenas {os.path.basename(e.get("guion", ""))[:-3]}]]' if e['estado'] in ('escenas', 'archivo', 'render') else '')
     es = estados(); us = {misma(e.get('idea')) for e in es.values()}; cs = canales(); por = {k: [] for k in cs}; posp, sueltas, afuera = [], [], []
@@ -725,7 +846,8 @@ def a_avisar(p):
         if e['estado'] == 'guion': e.update(estado='frenado', frenado_por='verificar', motivo='cambiaste el texto mientras se revisaba; tocá «Revisar y aprobar» para revisarlo así como está')
         d = e.pop('pedido', None) or {}; tarde = e['estado'] in EN_GUION and d and d['huella'] != huella(texto_guion(e)) and not e.get('aprobando'); e.pop('aprobando', None); guarda(ruta, e); t = os.path.basename(e['guion'])[:-3]; n = nota_de(e)
         if e['estado'] == 'guion_ok': nf = len([x for x in e.get('verificacion', {}).get('afirmaciones', []) if x['estado'] == 'no_confirmada']); m = 'Guion aprobado' + (f'. Sin fuente, aceptado por vos: {nf}' if nf else '')
-        elif e['estado'] in ('archivo', 'render'): f = e['archivo']['faltan']; m = (f"Video armado, {'con música' if e.get('musica') else 'todavía sin música'}. Es la copia liviana, para revisar: " if e['estado'] == 'render' else 'Voz, escenas y archivo listos: ') + f"{e['archivo']['con']} imágenes" + (f'. Sin imagen: {f}; ahí va dibujo o fondo' if f else '')
+        elif e['estado'] in ('archivo', 'render'): f = e['archivo']['faltan']; m = (f"Video armado, {'con música' if e.get('musica') else 'todavía sin música'}. Es la copia liviana, para revisar: " if e['estado'] == 'render' else 'Voz, escenas y archivo listos: ') + f"{e['archivo']['con']} imágenes" + (f'. Sin imagen: {f}; ahí va dibujo o fondo' if f else '') + (f". {e['nota_imagenes']}" if e.get('nota_imagenes') else '')
+        elif e['estado'] == 'video_ok': m = 'Texto para el post, listo para copiar:\n\n' + e['post']['texto'] if e.get('post') else 'Video aprobado'
         elif e['estado'] == 'control': m = 'El video no pasó el control y por eso no te lo mando: ' + e.get('motivo', '')
         elif e['estado'] in ('audio', 'escenas'): m = 'Voz y escenas listas' if e['estado'] == 'escenas' else 'Voz lista'
         elif e['estado'] == 'frenado': m = 'Frenado: ' + e.get('motivo', '')
@@ -734,7 +856,7 @@ def a_avisar(p):
         if tarde: m += '. El texto cambió después de tu respuesta: miralo de nuevo'
         q = curso(); q['fallas'].pop(q['clave'], None); q['clave'] = ''; guarda(CURSO(), q); tablero(q); return resumen(e['video'], e, mensaje=f'{t}. {m}')
 def falta(p): raise Falla('Ese paso todavía no está conectado.')
-ACCIONES = {'ideas': a_ideas, 'guion': a_guion, 'ortografia': a_ortografia, 'control_guion': a_control, 'verificar': a_verificar, 'corregir': a_corregir, 'aprobar_guion': a_aprobar_guion, 'pendientes': a_pendientes, 'aprobar': a_aprobar, 'avisar': a_avisar, 'fallo': a_fallo, 'voz': a_voz, 'escenas': a_escenas, 'archivo': a_archivo, 'render': a_render, 'musica': a_musica, 'mezcla': a_mezcla, 'telegram': a_telegram, **{k: falta for k in ('publicar', 'metricas')}, 'control': a_control_video}
+ACCIONES = {'ideas': a_ideas, 'guion': a_guion, 'ortografia': a_ortografia, 'control_guion': a_control, 'verificar': a_verificar, 'corregir': a_corregir, 'aprobar_guion': a_aprobar_guion, 'pendientes': a_pendientes, 'aprobar': a_aprobar, 'avisar': a_avisar, 'fallo': a_fallo, 'voz': a_voz, 'escenas': a_escenas, 'archivo': a_archivo, 'render': a_render, 'musica': a_musica, 'mezcla': a_mezcla, 'post': a_post, 'copia': a_copia, 'telegram': a_telegram, **{k: falta for k in ('publicar', 'metricas')}, 'control': a_control_video}
 
 def hace(accion, p):     # los pasos del video se ven avanzar en Telegram, en un solo mensaje (taller/avance.py)
     e = estados().get(p.get('video') or '')
@@ -771,7 +893,8 @@ if __name__ == '__main__':
     if sys.stdout is None:     # arrancado por Windows, sin ventana: anota en un archivo
         r = os.path.join(RAIZ, 'herramientas', 'servicio', 'log.txt'); os.makedirs(os.path.dirname(r), exist_ok=True); sys.stdout = sys.stderr = open(r, 'w' if os.path.exists(r) and os.path.getsize(r) > 10**6 else 'a', encoding='utf8')
     else: sys.stdout.reconfigure(encoding='utf8')
+    t = r'D:\Canal temporal'; os.makedirs(t, exist_ok=True); os.environ['TEMP'] = os.environ['TMP'] = tempfile.tempdir = t     # los temporales tampoco van a C:. Fuera del proyecto, para que Claude no lo lea
     _abre = subprocess.Popen.__init__     # ningún programa que lance abre una ventana
     def abre_callado(self, *a, **k): k['creationflags'] = k.get('creationflags', 0) | subprocess.CREATE_NO_WINDOW; _abre(self, *a, **k)
-    subprocess.Popen.__init__ = abre_callado; crea_clave(); av.PRENDIDA = True
+    subprocess.Popen.__init__ = abre_callado; crea_clave(); av.PRENDIDA = True; COPIAS = r'D:\Copias del canal'     # nada en C: (Agus, 29/12/2026)
     if sys.argv[1:] != ['clave']: s = servidor(); print(datetime.datetime.now().strftime('%d/%m %H:%M'), 'escuchando', PUERTO, flush=True); threading.Thread(target=oye, daemon=True).start(); s.serve_forever()

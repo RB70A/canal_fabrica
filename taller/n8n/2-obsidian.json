@@ -1,23 +1,39 @@
 [
  {
   "id": "canalobsidian001",
-  "name": "Canal 2: manejado desde Obsidian",
+  "name": "Fábrica de videos",
   "active": false,
   "nodes": [
    {
-    "id": "c2-00",
-    "name": "Cartel 0",
+    "id": "c2-47",
+    "name": "Cartel 47",
     "type": "n8n-nodes-base.stickyNote",
     "typeVersion": 1,
     "position": [
      -60,
-     -380
+     290
     ],
     "parameters": {
-     "content": "## Canal: se decide por Telegram\nCada minuto pregunta si alguien pidió algo. Las ideas se escriben en Obsidian; el guion se pide, se corrige y se aprueba con los botones del bot.\n**Amarillo:** pasos que llaman a Claude. Si no hay nada pendiente, no se gasta nada.",
-     "width": 2700,
-     "height": 1060,
+     "content": "## Fábrica de videos\nCada minuto pregunta si hay algo para hacer y lo hace. Si no hay nada, no gasta.\n\nSe decide por Telegram y se escribe en Obsidian.\n**Amarillo:** pasos que usan Claude.",
+     "width": 980,
+     "height": 560,
      "color": 7
+    }
+   },
+   {
+    "id": "c2-48",
+    "name": "Cartel 48",
+    "type": "n8n-nodes-base.stickyNote",
+    "typeVersion": 1,
+    "position": [
+     1180,
+     -330
+    ],
+    "parameters": {
+     "content": "## 1. El guion\nLo escribe, lo corrige solo y busca una fuente para cada dato. Agus lo aprueba en Telegram.",
+     "width": 2040,
+     "height": 720,
+     "color": 5
     }
    },
    {
@@ -26,14 +42,14 @@
     "type": "n8n-nodes-base.stickyNote",
     "typeVersion": 1,
     "position": [
-     900,
-     580
+     1180,
+     430
     ],
     "parameters": {
-     "content": "## Un camino por guía de estilo\nCada guía de `fichas/lineas` dice para qué está orientada y a dónde sale cada formato. El canal de la nota define la guía.\nLa estructura del guion también sale de la guía: el nodo que escribe la recibe con el canal.\nLa música se elige sola apenas están las escenas y se pone con el video armado.\nEl video llega a Telegram solo si pasa los dos controles.",
-     "width": 3020,
-     "height": 740,
-     "color": 5
+     "content": "## 2. El video\nVoz, escenas, música, imágenes y armado. Si una imagen no sirve la cambia sola; si no hay, la reemplaza. Agus recibe el video ya controlado: lo aprueba, o dice el minuto y se rehace solo esa escena.",
+     "width": 2720,
+     "height": 650,
+     "color": 4
     }
    },
    {
@@ -42,14 +58,14 @@
     "type": "n8n-nodes-base.stickyNote",
     "typeVersion": 1,
     "position": [
-     1420,
-     1310
+     1180,
+     1090
     ],
     "parameters": {
-     "content": "## Lo que falta para la fábrica entera\nNada de esto trabaja todavía. No se publica nada.",
-     "width": 2100,
-     "height": 620,
-     "color": 4
+     "content": "## 3. Después de aprobado\nEl texto del post llega por Telegram, para copiar. No se publica nada.",
+     "width": 1000,
+     "height": 530,
+     "color": 6
     }
    },
    {
@@ -58,13 +74,13 @@
     "type": "n8n-nodes-base.stickyNote",
     "typeVersion": 1,
     "position": [
-     920,
-     -255
+     1180,
+     1610
     ],
     "parameters": {
-     "content": "**Claude**",
-     "width": 180,
-     "height": 175,
+     "content": "## 4. Lo que falta\nNada de esto trabaja todavía.",
+     "width": 2720,
+     "height": 700,
      "color": 3
     }
    },
@@ -74,14 +90,14 @@
     "type": "n8n-nodes-base.stickyNote",
     "typeVersion": 1,
     "position": [
-     920,
-     -55
+     1215,
+     -175
     ],
     "parameters": {
-     "content": "**Claude**",
-     "width": 180,
-     "height": 175,
-     "color": 3
+     "content": "",
+     "width": 170,
+     "height": 165,
+     "color": 1
     }
    },
    {
@@ -90,14 +106,14 @@
     "type": "n8n-nodes-base.stickyNote",
     "typeVersion": 1,
     "position": [
-     1160,
-     -255
+     1215,
+     -25
     ],
     "parameters": {
-     "content": "**Claude**",
-     "width": 180,
-     "height": 175,
-     "color": 3
+     "content": "",
+     "width": 170,
+     "height": 165,
+     "color": 1
     }
    },
    {
@@ -106,14 +122,14 @@
     "type": "n8n-nodes-base.stickyNote",
     "typeVersion": 1,
     "position": [
-     1160,
-     -55
+     1465,
+     -25
     ],
     "parameters": {
-     "content": "**Claude**",
-     "width": 180,
-     "height": 175,
-     "color": 3
+     "content": "",
+     "width": 170,
+     "height": 165,
+     "color": 1
     }
    },
    {
@@ -122,14 +138,14 @@
     "type": "n8n-nodes-base.stickyNote",
     "typeVersion": 1,
     "position": [
-     1640,
-     -155
+     1715,
+     -25
     ],
     "parameters": {
-     "content": "**Claude**",
-     "width": 180,
-     "height": 175,
-     "color": 3
+     "content": "",
+     "width": 170,
+     "height": 165,
+     "color": 1
     }
    },
    {
@@ -138,14 +154,14 @@
     "type": "n8n-nodes-base.stickyNote",
     "typeVersion": 1,
     "position": [
-     1640,
-     195
+     2215,
+     -125
     ],
     "parameters": {
-     "content": "**Claude**",
-     "width": 180,
-     "height": 175,
-     "color": 3
+     "content": "",
+     "width": 170,
+     "height": 165,
+     "color": 1
     }
    },
    {
@@ -154,14 +170,14 @@
     "type": "n8n-nodes-base.stickyNote",
     "typeVersion": 1,
     "position": [
-     1920,
-     765
+     1965,
+     175
     ],
     "parameters": {
-     "content": "**Claude**",
-     "width": 180,
-     "height": 175,
-     "color": 3
+     "content": "",
+     "width": 170,
+     "height": 165,
+     "color": 1
     }
    },
    {
@@ -170,14 +186,14 @@
     "type": "n8n-nodes-base.stickyNote",
     "typeVersion": 1,
     "position": [
-     2400,
-     765
+     2215,
+     595
     ],
     "parameters": {
-     "content": "**Claude**",
-     "width": 180,
-     "height": 175,
-     "color": 3
+     "content": "",
+     "width": 170,
+     "height": 165,
+     "color": 1
     }
    },
    {
@@ -186,14 +202,14 @@
     "type": "n8n-nodes-base.stickyNote",
     "typeVersion": 1,
     "position": [
-     2640,
-     765
+     2715,
+     595
     ],
     "parameters": {
-     "content": "**Claude**",
-     "width": 180,
-     "height": 175,
-     "color": 3
+     "content": "",
+     "width": 170,
+     "height": 165,
+     "color": 1
     }
    },
    {
@@ -202,24 +218,56 @@
     "type": "n8n-nodes-base.stickyNote",
     "typeVersion": 1,
     "position": [
-     3120,
-     765
+     2965,
+     595
     ],
     "parameters": {
-     "content": "**Claude**",
-     "width": 180,
-     "height": 175,
-     "color": 3
+     "content": "",
+     "width": 170,
+     "height": 165,
+     "color": 1
     }
    },
    {
-    "id": "c2-01",
+    "id": "c2-61",
+    "name": "Cartel 61",
+    "type": "n8n-nodes-base.stickyNote",
+    "typeVersion": 1,
+    "position": [
+     3215,
+     785
+    ],
+    "parameters": {
+     "content": "",
+     "width": 170,
+     "height": 165,
+     "color": 1
+    }
+   },
+   {
+    "id": "c2-62",
+    "name": "Cartel 62",
+    "type": "n8n-nodes-base.stickyNote",
+    "typeVersion": 1,
+    "position": [
+     1215,
+     1215
+    ],
+    "parameters": {
+     "content": "",
+     "width": 170,
+     "height": 165,
+     "color": 1
+    }
+   },
+   {
+    "id": "c2-00",
     "name": "Cada minuto",
     "type": "n8n-nodes-base.scheduleTrigger",
     "typeVersion": 1.2,
     "position": [
      0,
-     100
+     620
     ],
     "parameters": {
      "rule": {
@@ -233,13 +281,13 @@
     }
    },
    {
-    "id": "c2-02",
-    "name": "¿Agus pidió algo?",
+    "id": "c2-01",
+    "name": "¿Hay algo para hacer?",
     "type": "n8n-nodes-base.httpRequest",
     "typeVersion": 4.2,
     "position": [
-     240,
-     100
+     250,
+     620
     ],
     "parameters": {
      "method": "POST",
@@ -261,13 +309,13 @@
     }
    },
    {
-    "id": "c2-03",
+    "id": "c2-02",
     "name": "Una tarea",
     "type": "n8n-nodes-base.splitOut",
     "typeVersion": 1,
     "position": [
-     480,
-     100
+     500,
+     620
     ],
     "parameters": {
      "fieldToSplitOut": "tareas",
@@ -275,13 +323,13 @@
     }
    },
    {
-    "id": "c2-04",
-    "name": "¿Qué pidió?",
+    "id": "c2-03",
+    "name": "¿Qué toca?",
     "type": "n8n-nodes-base.switch",
     "typeVersion": 3.2,
     "position": [
-     720,
-     100
+     750,
+     560
     ],
     "parameters": {
      "rules": {
@@ -429,6 +477,54 @@
         },
         "renameOutput": true,
         "outputKey": "producir"
+       },
+       {
+        "conditions": {
+         "options": {
+          "caseSensitive": true,
+          "leftValue": "",
+          "typeValidation": "loose",
+          "version": 2
+         },
+         "combinator": "and",
+         "conditions": [
+          {
+           "id": "a",
+           "leftValue": "={{ $json.tarea }}",
+           "rightValue": "post",
+           "operator": {
+            "type": "string",
+            "operation": "equals"
+           }
+          }
+         ]
+        },
+        "renameOutput": true,
+        "outputKey": "post"
+       },
+       {
+        "conditions": {
+         "options": {
+          "caseSensitive": true,
+          "leftValue": "",
+          "typeValidation": "loose",
+          "version": 2
+         },
+         "combinator": "and",
+         "conditions": [
+          {
+           "id": "a",
+           "leftValue": "={{ $json.tarea }}",
+           "rightValue": "copia",
+           "operator": {
+            "type": "string",
+            "operation": "equals"
+           }
+          }
+         ]
+        },
+        "renameOutput": true,
+        "outputKey": "copia"
        }
       ]
      },
@@ -436,13 +532,13 @@
     }
    },
    {
-    "id": "c2-05",
-    "name": "Escribir guion con la estructura de su guía",
+    "id": "c2-04",
+    "name": "Escribir el guion",
     "type": "n8n-nodes-base.httpRequest",
     "typeVersion": 4.2,
     "position": [
-     960,
-     -200
+     1250,
+     -150
     ],
     "parameters": {
      "method": "POST",
@@ -462,15 +558,17 @@
       "name": "Servicio local del canal"
      }
     },
-    "onError": "continueErrorOutput"
+    "onError": "continueErrorOutput",
+    "notes": "Claude",
+    "notesInFlow": true
    },
    {
-    "id": "c2-06",
-    "name": "Corregir con sus notas",
+    "id": "c2-05",
+    "name": "Corregir con las notas de Agus",
     "type": "n8n-nodes-base.httpRequest",
     "typeVersion": 4.2,
     "position": [
-     960,
+     1250,
      0
     ],
     "parameters": {
@@ -491,16 +589,18 @@
       "name": "Servicio local del canal"
      }
     },
-    "onError": "continueErrorOutput"
+    "onError": "continueErrorOutput",
+    "notes": "Claude",
+    "notesInFlow": true
    },
    {
-    "id": "c2-07",
+    "id": "c2-06",
     "name": "Anotar que aprobó",
     "type": "n8n-nodes-base.httpRequest",
     "typeVersion": 4.2,
     "position": [
-     960,
-     200
+     1250,
+     150
     ],
     "parameters": {
      "method": "POST",
@@ -523,13 +623,13 @@
     "onError": "continueErrorOutput"
    },
    {
-    "id": "c2-08",
+    "id": "c2-07",
     "name": "Corregir la ortografía",
     "type": "n8n-nodes-base.httpRequest",
     "typeVersion": 4.2,
     "position": [
-     1200,
-     -200
+     1500,
+     0
     ],
     "parameters": {
      "method": "POST",
@@ -549,15 +649,17 @@
       "name": "Servicio local del canal"
      }
     },
-    "onError": "continueErrorOutput"
+    "onError": "continueErrorOutput",
+    "notes": "Claude",
+    "notesInFlow": true
    },
    {
-    "id": "c2-09",
+    "id": "c2-08",
     "name": "Control de escritura",
     "type": "n8n-nodes-base.httpRequest",
     "typeVersion": 4.2,
     "position": [
-     1200,
+     1750,
      0
     ],
     "parameters": {
@@ -578,15 +680,17 @@
       "name": "Servicio local del canal"
      }
     },
-    "onError": "continueErrorOutput"
+    "onError": "continueErrorOutput",
+    "notes": "Claude",
+    "notesInFlow": true
    },
    {
-    "id": "c2-10",
+    "id": "c2-09",
     "name": "¿Pasa las reglas?",
     "type": "n8n-nodes-base.if",
     "typeVersion": 2.2,
     "position": [
-     1440,
+     2000,
      0
     ],
     "parameters": {
@@ -616,12 +720,12 @@
     }
    },
    {
-    "id": "c2-11",
+    "id": "c2-10",
     "name": "Verificar cada dato",
     "type": "n8n-nodes-base.httpRequest",
     "typeVersion": 4.2,
     "position": [
-     1680,
+     2250,
      -100
     ],
     "parameters": {
@@ -642,15 +746,17 @@
       "name": "Servicio local del canal"
      }
     },
-    "onError": "continueErrorOutput"
+    "onError": "continueErrorOutput",
+    "notes": "Claude",
+    "notesInFlow": true
    },
    {
-    "id": "c2-12",
+    "id": "c2-11",
     "name": "¿Todo con fuente?",
     "type": "n8n-nodes-base.if",
     "typeVersion": 2.2,
     "position": [
-     1920,
+     2500,
      -100
     ],
     "parameters": {
@@ -680,13 +786,13 @@
     }
    },
    {
-    "id": "c2-13",
+    "id": "c2-12",
     "name": "¿Agus ya lo aprobó?",
     "type": "n8n-nodes-base.if",
     "typeVersion": 2.2,
     "position": [
-     2160,
-     -200
+     2750,
+     -100
     ],
     "parameters": {
      "conditions": {
@@ -715,13 +821,13 @@
     }
    },
    {
-    "id": "c2-14",
+    "id": "c2-13",
     "name": "Marcar guion aprobado",
     "type": "n8n-nodes-base.httpRequest",
     "typeVersion": 4.2,
     "position": [
-     2280,
-     -20
+     3000,
+     -150
     ],
     "parameters": {
      "method": "POST",
@@ -744,12 +850,12 @@
     "onError": "continueErrorOutput"
    },
    {
-    "id": "c2-15",
+    "id": "c2-14",
     "name": "¿Puede corregirlo solo?",
     "type": "n8n-nodes-base.if",
     "typeVersion": 2.2,
     "position": [
-     1920,
+     2500,
      150
     ],
     "parameters": {
@@ -779,13 +885,13 @@
     }
    },
    {
-    "id": "c2-16",
+    "id": "c2-15",
     "name": "Corregir solo (2 veces máximo)",
     "type": "n8n-nodes-base.httpRequest",
     "typeVersion": 4.2,
     "position": [
-     1680,
-     250
+     2000,
+     200
     ],
     "parameters": {
      "method": "POST",
@@ -805,16 +911,18 @@
       "name": "Servicio local del canal"
      }
     },
-    "onError": "continueErrorOutput"
+    "onError": "continueErrorOutput",
+    "notes": "Claude",
+    "notesInFlow": true
    },
    {
-    "id": "c2-17",
-    "name": "Avisar en Obsidian",
+    "id": "c2-16",
+    "name": "Preparar el aviso",
     "type": "n8n-nodes-base.httpRequest",
     "typeVersion": 4.2,
     "position": [
-     2400,
-     150
+     4000,
+     620
     ],
     "parameters": {
      "method": "POST",
@@ -837,13 +945,41 @@
     "onError": "continueErrorOutput"
    },
    {
+    "id": "c2-17",
+    "name": "Avisar por Telegram",
+    "type": "n8n-nodes-base.httpRequest",
+    "typeVersion": 4.2,
+    "position": [
+     4250,
+     620
+    ],
+    "parameters": {
+     "method": "POST",
+     "url": "http://host.docker.internal:8765/accion/telegram",
+     "authentication": "genericCredentialType",
+     "genericAuthType": "httpHeaderAuth",
+     "sendBody": true,
+     "specifyBody": "json",
+     "jsonBody": "={{ { video: $json.video, mensaje: $json.mensaje } }}",
+     "options": {
+      "timeout": 5400000
+     }
+    },
+    "credentials": {
+     "httpHeaderAuth": {
+      "id": "canalservicio001",
+      "name": "Servicio local del canal"
+     }
+    }
+   },
+   {
     "id": "c2-18",
     "name": "Anotar la falla",
     "type": "n8n-nodes-base.httpRequest",
     "typeVersion": 4.2,
     "position": [
-     1920,
-     450
+     4000,
+     1240
     ],
     "parameters": {
      "method": "POST",
@@ -868,8 +1004,8 @@
     "type": "n8n-nodes-base.switch",
     "typeVersion": 3.2,
     "position": [
-     960,
-     820
+     1250,
+     620
     ],
     "parameters": {
      "rules": {
@@ -908,12 +1044,36 @@
    },
    {
     "id": "c2-20",
+    "name": "Guía 01-archivo-rojo-lapiz",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     1500,
+     620
+    ],
+    "parameters": {},
+    "notes": "Análisis político e histórico. Sale: ensayo a X; clip a X",
+    "notesInFlow": true
+   },
+   {
+    "id": "c2-21",
+    "name": "Guía sin camino en n8n",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     1500,
+     830
+    ],
+    "parameters": {}
+   },
+   {
+    "id": "c2-22",
     "name": "Generar la voz",
     "type": "n8n-nodes-base.httpRequest",
     "typeVersion": 4.2,
     "position": [
-     1480,
-     820
+     1750,
+     620
     ],
     "parameters": {
      "method": "POST",
@@ -936,13 +1096,13 @@
     "onError": "continueErrorOutput"
    },
    {
-    "id": "c2-21",
+    "id": "c2-23",
     "name": "¿Salió la voz?",
     "type": "n8n-nodes-base.if",
     "typeVersion": 2.2,
     "position": [
-     1720,
-     820
+     2000,
+     620
     ],
     "parameters": {
      "conditions": {
@@ -971,13 +1131,13 @@
     }
    },
    {
-    "id": "c2-22",
+    "id": "c2-24",
     "name": "Armar las escenas",
     "type": "n8n-nodes-base.httpRequest",
     "typeVersion": 4.2,
     "position": [
-     1960,
-     820
+     2250,
+     620
     ],
     "parameters": {
      "method": "POST",
@@ -997,16 +1157,18 @@
       "name": "Servicio local del canal"
      }
     },
-    "onError": "continueErrorOutput"
+    "onError": "continueErrorOutput",
+    "notes": "Claude",
+    "notesInFlow": true
    },
    {
-    "id": "c2-23",
+    "id": "c2-25",
     "name": "Elegir la música",
     "type": "n8n-nodes-base.httpRequest",
     "typeVersion": 4.2,
     "position": [
-     2200,
-     820
+     2500,
+     620
     ],
     "parameters": {
      "method": "POST",
@@ -1029,13 +1191,13 @@
     "onError": "continueErrorOutput"
    },
    {
-    "id": "c2-24",
-    "name": "Buscar y elegir el archivo",
+    "id": "c2-26",
+    "name": "Buscar las imágenes",
     "type": "n8n-nodes-base.httpRequest",
     "typeVersion": 4.2,
     "position": [
-     2440,
-     820
+     2750,
+     620
     ],
     "parameters": {
      "method": "POST",
@@ -1056,17 +1218,17 @@
      }
     },
     "onError": "continueErrorOutput",
-    "notes": "Fotos, filmaciones y archivo de medios citado. Años del tema, 10 para cada lado",
+    "notes": "Claude. Primero internet; lo ya bajado, solo si no aparece nada",
     "notesInFlow": true
    },
    {
-    "id": "c2-25",
+    "id": "c2-27",
     "name": "Control de las imágenes",
     "type": "n8n-nodes-base.httpRequest",
     "typeVersion": 4.2,
     "position": [
-     2680,
-     820
+     3000,
+     620
     ],
     "parameters": {
      "method": "POST",
@@ -1086,16 +1248,18 @@
       "name": "Servicio local del canal"
      }
     },
-    "onError": "continueErrorOutput"
+    "onError": "continueErrorOutput",
+    "notes": "Claude. Cambia o reemplaza lo malo. No pregunta",
+    "notesInFlow": true
    },
    {
-    "id": "c2-26",
+    "id": "c2-28",
     "name": "¿Pasan las imágenes?",
     "type": "n8n-nodes-base.if",
     "typeVersion": 2.2,
     "position": [
-     2920,
-     820
+     3250,
+     620
     ],
     "parameters": {
      "conditions": {
@@ -1124,13 +1288,13 @@
     }
    },
    {
-    "id": "c2-27",
+    "id": "c2-29",
     "name": "Armar el video",
     "type": "n8n-nodes-base.httpRequest",
     "typeVersion": 4.2,
     "position": [
-     3160,
-     820
+     3250,
+     810
     ],
     "parameters": {
      "method": "POST",
@@ -1150,16 +1314,18 @@
       "name": "Servicio local del canal"
      }
     },
-    "onError": "continueErrorOutput"
+    "onError": "continueErrorOutput",
+    "notes": "Claude",
+    "notesInFlow": true
    },
    {
-    "id": "c2-28",
+    "id": "c2-30",
     "name": "Poner la música",
     "type": "n8n-nodes-base.httpRequest",
     "typeVersion": 4.2,
     "position": [
-     3400,
-     820
+     3500,
+     810
     ],
     "parameters": {
      "method": "POST",
@@ -1182,13 +1348,13 @@
     "onError": "continueErrorOutput"
    },
    {
-    "id": "c2-29",
+    "id": "c2-31",
     "name": "Control final",
     "type": "n8n-nodes-base.httpRequest",
     "typeVersion": 4.2,
     "position": [
-     3640,
-     820
+     3750,
+     810
     ],
     "parameters": {
      "method": "POST",
@@ -1211,78 +1377,101 @@
     "onError": "continueErrorOutput"
    },
    {
-    "id": "c2-30",
-    "name": "Falta: Agus aprueba el video",
-    "type": "n8n-nodes-base.noOp",
-    "typeVersion": 1,
-    "position": [
-     1480,
-     1460
-    ],
-    "parameters": {},
-    "notes": "Botones Aprobar y Pedir cambios en Telegram",
-    "notesInFlow": true
-   },
-   {
-    "id": "c2-31",
-    "name": "Falta: rehacer con sus cambios",
-    "type": "n8n-nodes-base.noOp",
-    "typeVersion": 1,
-    "position": [
-     1720,
-     1460
-    ],
-    "parameters": {},
-    "notes": "Solo las escenas que marcó",
-    "notesInFlow": true
-   },
-   {
     "id": "c2-32",
-    "name": "Falta: texto del post",
-    "type": "n8n-nodes-base.noOp",
-    "typeVersion": 1,
+    "name": "Escribir el texto del post",
+    "type": "n8n-nodes-base.httpRequest",
+    "typeVersion": 4.2,
     "position": [
-     1960,
-     1460
+     1250,
+     1240
     ],
-    "parameters": {},
-    "notes": "Claude, con las reglas de escritura",
+    "parameters": {
+     "method": "POST",
+     "url": "http://host.docker.internal:8765/accion/post",
+     "authentication": "genericCredentialType",
+     "genericAuthType": "httpHeaderAuth",
+     "sendBody": true,
+     "specifyBody": "json",
+     "jsonBody": "={{ { video: $json.video } }}",
+     "options": {
+      "timeout": 5400000
+     }
+    },
+    "credentials": {
+     "httpHeaderAuth": {
+      "id": "canalservicio001",
+      "name": "Servicio local del canal"
+     }
+    },
+    "onError": "continueErrorOutput",
+    "notes": "Claude",
     "notesInFlow": true
    },
    {
     "id": "c2-33",
+    "name": "Copia de seguridad",
+    "type": "n8n-nodes-base.httpRequest",
+    "typeVersion": 4.2,
+    "position": [
+     1250,
+     1430
+    ],
+    "parameters": {
+     "method": "POST",
+     "url": "http://host.docker.internal:8765/accion/copia",
+     "authentication": "genericCredentialType",
+     "genericAuthType": "httpHeaderAuth",
+     "sendBody": true,
+     "specifyBody": "json",
+     "jsonBody": "={{ {} }}",
+     "options": {
+      "timeout": 5400000
+     }
+    },
+    "credentials": {
+     "httpHeaderAuth": {
+      "id": "canalservicio001",
+      "name": "Servicio local del canal"
+     }
+    },
+    "onError": "continueErrorOutput",
+    "notes": "Una por día, en D:. Guarda las últimas 5",
+    "notesInFlow": true
+   },
+   {
+    "id": "c2-34",
     "name": "Falta: clips",
     "type": "n8n-nodes-base.noOp",
     "typeVersion": 1,
     "position": [
-     2200,
-     1460
+     1250,
+     1900
     ],
     "parameters": {},
     "notes": "De 30 a 90 segundos, horizontal y vertical",
     "notesInFlow": true
    },
    {
-    "id": "c2-34",
+    "id": "c2-35",
     "name": "Falta: agenda",
     "type": "n8n-nodes-base.noOp",
     "typeVersion": 1,
     "position": [
-     2440,
-     1460
+     1500,
+     1900
     ],
     "parameters": {},
     "notes": "Día y hora; nunca dos veces el mismo video",
     "notesInFlow": true
    },
    {
-    "id": "c2-35",
+    "id": "c2-36",
     "name": "Un camino por destino",
     "type": "n8n-nodes-base.splitOut",
     "typeVersion": 1,
     "position": [
-     2680,
-     1460
+     1750,
+     1900
     ],
     "parameters": {
      "fieldToSplitOut": "salidas",
@@ -1292,13 +1481,13 @@
     }
    },
    {
-    "id": "c2-36",
+    "id": "c2-37",
     "name": "¿A dónde sale?",
     "type": "n8n-nodes-base.switch",
     "typeVersion": 3.2,
     "position": [
-     2920,
-     1460
+     2000,
+     1900
     ],
     "parameters": {
      "rules": {
@@ -1408,169 +1597,150 @@
     }
    },
    {
-    "id": "c2-37",
+    "id": "c2-38",
+    "name": "X (sin conectar)",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     2250,
+     1750
+    ],
+    "parameters": {}
+   },
+   {
+    "id": "c2-39",
+    "name": "YouTube (sin conectar)",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     2250,
+     1880
+    ],
+    "parameters": {}
+   },
+   {
+    "id": "c2-40",
+    "name": "Instagram (sin conectar)",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     2250,
+     2010
+    ],
+    "parameters": {}
+   },
+   {
+    "id": "c2-41",
+    "name": "TikTok (sin conectar)",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     2250,
+     2140
+    ],
+    "parameters": {}
+   },
+   {
+    "id": "c2-42",
     "name": "Falta: medir y reporte semanal",
     "type": "n8n-nodes-base.noOp",
     "typeVersion": 1,
     "position": [
-     1480,
-     1690
+     2750,
+     1900
     ],
     "parameters": {},
     "notes": "Vistas y retención, los lunes por Telegram",
     "notesInFlow": true
    },
    {
-    "id": "c2-38",
+    "id": "c2-43",
+    "name": "Falta: mejora continua",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     3000,
+     1900
+    ],
+    "parameters": {},
+    "notes": "Qué corrige Agus y qué regla propone; él decide",
+    "notesInFlow": true
+   },
+   {
+    "id": "c2-44",
     "name": "Falta: aviso de reclamos",
     "type": "n8n-nodes-base.noOp",
     "typeVersion": 1,
     "position": [
-     1720,
-     1690
+     3250,
+     1900
     ],
     "parameters": {},
     "notes": "Se prepara la respuesta; la envía Agus",
     "notesInFlow": true
    },
    {
-    "id": "c2-39",
-    "name": "Falta: copia de seguridad",
-    "type": "n8n-nodes-base.noOp",
-    "typeVersion": 1,
-    "position": [
-     1960,
-     1690
-    ],
-    "parameters": {},
-    "notes": "Cada noche: proyecto, notas y n8n",
-    "notesInFlow": true
-   },
-   {
-    "id": "c2-40",
+    "id": "c2-45",
     "name": "Falta: limpiar el disco",
     "type": "n8n-nodes-base.noOp",
     "typeVersion": 1,
     "position": [
-     2200,
-     1690
+     3500,
+     1900
     ],
     "parameters": {},
-    "notes": "Cada video pesa más de 1 GB",
+    "notes": "Cada video pesa unos 6 GB",
     "notesInFlow": true
    },
    {
-    "id": "c2-41",
+    "id": "c2-46",
     "name": "Falta: temas automáticos",
     "type": "n8n-nodes-base.noOp",
     "typeVersion": 1,
     "position": [
-     2440,
-     1690
+     3750,
+     1900
     ],
     "parameters": {},
     "notes": "Recién en el nivel 3",
     "notesInFlow": true
-   },
-   {
-    "id": "c2-42",
-    "name": "Avisar por Telegram",
-    "type": "n8n-nodes-base.httpRequest",
-    "typeVersion": 4.2,
-    "position": [
-     2640,
-     150
-    ],
-    "parameters": {
-     "method": "POST",
-     "url": "http://host.docker.internal:8765/accion/telegram",
-     "authentication": "genericCredentialType",
-     "genericAuthType": "httpHeaderAuth",
-     "sendBody": true,
-     "specifyBody": "json",
-     "jsonBody": "={{ { video: $json.video, mensaje: $json.mensaje } }}",
-     "options": {
-      "timeout": 5400000
-     }
-    },
-    "credentials": {
-     "httpHeaderAuth": {
-      "id": "canalservicio001",
-      "name": "Servicio local del canal"
-     }
-    }
-   },
-   {
-    "id": "c2-43",
-    "name": "Guía 01-archivo-rojo-lapiz",
-    "type": "n8n-nodes-base.noOp",
-    "typeVersion": 1,
-    "position": [
-     1220,
-     820
-    ],
-    "parameters": {},
-    "notes": "Análisis político e histórico. Sale: ensayo a X; clip a X",
-    "notesInFlow": true
-   },
-   {
-    "id": "c2-44",
-    "name": "Guía sin camino en n8n",
-    "type": "n8n-nodes-base.noOp",
-    "typeVersion": 1,
-    "position": [
-     1220,
-     1020
-    ],
-    "parameters": {}
-   },
-   {
-    "id": "c2-45",
-    "name": "X (sin conectar)",
-    "type": "n8n-nodes-base.noOp",
-    "typeVersion": 1,
-    "position": [
-     3360,
-     1260
-    ],
-    "parameters": {}
-   },
-   {
-    "id": "c2-46",
-    "name": "YouTube (sin conectar)",
-    "type": "n8n-nodes-base.noOp",
-    "typeVersion": 1,
-    "position": [
-     3360,
-     1410
-    ],
-    "parameters": {}
-   },
-   {
-    "id": "c2-47",
-    "name": "Instagram (sin conectar)",
-    "type": "n8n-nodes-base.noOp",
-    "typeVersion": 1,
-    "position": [
-     3360,
-     1560
-    ],
-    "parameters": {}
-   },
-   {
-    "id": "c2-48",
-    "name": "TikTok (sin conectar)",
-    "type": "n8n-nodes-base.noOp",
-    "typeVersion": 1,
-    "position": [
-     3360,
-     1710
-    ],
-    "parameters": {}
    }
   ],
   "connections": {
-   "Escribir guion con la estructura de su guía": {
+   "Cada minuto": {
+    "main": [
+     [
+      {
+       "node": "¿Hay algo para hacer?",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "¿Hay algo para hacer?": {
+    "main": [
+     [
+      {
+       "node": "Una tarea",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Una tarea": {
+    "main": [
+     [
+      {
+       "node": "¿Qué toca?",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Escribir el guion": {
     "main": [
      [
       {
@@ -1588,7 +1758,7 @@
      ]
     ]
    },
-   "Corregir con sus notas": {
+   "Corregir con las notas de Agus": {
     "main": [
      [
       {
@@ -1682,7 +1852,7 @@
     "main": [
      [
       {
-       "node": "Avisar en Obsidian",
+       "node": "Preparar el aviso",
        "type": "main",
        "index": 0
       }
@@ -1714,7 +1884,7 @@
      ]
     ]
    },
-   "Avisar en Obsidian": {
+   "Preparar el aviso": {
     "main": [
      [
       {
@@ -1732,51 +1902,18 @@
      ]
     ]
    },
-   "Cada minuto": {
+   "¿Qué toca?": {
     "main": [
      [
       {
-       "node": "¿Agus pidió algo?",
-       "type": "main",
-       "index": 0
-      }
-     ]
-    ]
-   },
-   "¿Agus pidió algo?": {
-    "main": [
-     [
-      {
-       "node": "Una tarea",
-       "type": "main",
-       "index": 0
-      }
-     ]
-    ]
-   },
-   "Una tarea": {
-    "main": [
-     [
-      {
-       "node": "¿Qué pidió?",
-       "type": "main",
-       "index": 0
-      }
-     ]
-    ]
-   },
-   "¿Qué pidió?": {
-    "main": [
-     [
-      {
-       "node": "Escribir guion con la estructura de su guía",
+       "node": "Escribir el guion",
        "type": "main",
        "index": 0
       }
      ],
      [
       {
-       "node": "Corregir con sus notas",
+       "node": "Corregir con las notas de Agus",
        "type": "main",
        "index": 0
       }
@@ -1797,7 +1934,7 @@
      ],
      [
       {
-       "node": "Avisar en Obsidian",
+       "node": "Preparar el aviso",
        "type": "main",
        "index": 0
       }
@@ -1805,6 +1942,20 @@
      [
       {
        "node": "¿Qué guía de estilo usa?",
+       "type": "main",
+       "index": 0
+      }
+     ],
+     [
+      {
+       "node": "Escribir el texto del post",
+       "type": "main",
+       "index": 0
+      }
+     ],
+     [
+      {
+       "node": "Copia de seguridad",
        "type": "main",
        "index": 0
       }
@@ -1858,7 +2009,7 @@
      ],
      [
       {
-       "node": "Avisar en Obsidian",
+       "node": "Preparar el aviso",
        "type": "main",
        "index": 0
       }
@@ -1876,7 +2027,47 @@
      ],
      [
       {
-       "node": "Avisar en Obsidian",
+       "node": "Preparar el aviso",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "¿Qué guía de estilo usa?": {
+    "main": [
+     [
+      {
+       "node": "Guía 01-archivo-rojo-lapiz",
+       "type": "main",
+       "index": 0
+      }
+     ],
+     [
+      {
+       "node": "Guía sin camino en n8n",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Guía 01-archivo-rojo-lapiz": {
+    "main": [
+     [
+      {
+       "node": "Generar la voz",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Guía sin camino en n8n": {
+    "main": [
+     [
+      {
+       "node": "Anotar la falla",
        "type": "main",
        "index": 0
       }
@@ -1912,7 +2103,7 @@
      ],
      [
       {
-       "node": "Avisar en Obsidian",
+       "node": "Preparar el aviso",
        "type": "main",
        "index": 0
       }
@@ -1941,7 +2132,7 @@
     "main": [
      [
       {
-       "node": "Buscar y elegir el archivo",
+       "node": "Buscar las imágenes",
        "type": "main",
        "index": 0
       }
@@ -1955,7 +2146,7 @@
      ]
     ]
    },
-   "Buscar y elegir el archivo": {
+   "Buscar las imágenes": {
     "main": [
      [
       {
@@ -2002,7 +2193,7 @@
      ],
      [
       {
-       "node": "Avisar en Obsidian",
+       "node": "Preparar el aviso",
        "type": "main",
        "index": 0
       }
@@ -2049,7 +2240,7 @@
     "main": [
      [
       {
-       "node": "Avisar en Obsidian",
+       "node": "Preparar el aviso",
        "type": "main",
        "index": 0
       }
@@ -2063,22 +2254,30 @@
      ]
     ]
    },
-   "Falta: Agus aprueba el video": {
+   "Escribir el texto del post": {
     "main": [
      [
       {
-       "node": "Falta: texto del post",
+       "node": "Preparar el aviso",
+       "type": "main",
+       "index": 0
+      }
+     ],
+     [
+      {
+       "node": "Anotar la falla",
        "type": "main",
        "index": 0
       }
      ]
     ]
    },
-   "Falta: texto del post": {
+   "Copia de seguridad": {
     "main": [
+     [],
      [
       {
-       "node": "Falta: clips",
+       "node": "Anotar la falla",
        "type": "main",
        "index": 0
       }
@@ -2112,46 +2311,6 @@
      [
       {
        "node": "¿A dónde sale?",
-       "type": "main",
-       "index": 0
-      }
-     ]
-    ]
-   },
-   "¿Qué guía de estilo usa?": {
-    "main": [
-     [
-      {
-       "node": "Guía 01-archivo-rojo-lapiz",
-       "type": "main",
-       "index": 0
-      }
-     ],
-     [
-      {
-       "node": "Guía sin camino en n8n",
-       "type": "main",
-       "index": 0
-      }
-     ]
-    ]
-   },
-   "Guía 01-archivo-rojo-lapiz": {
-    "main": [
-     [
-      {
-       "node": "Generar la voz",
-       "type": "main",
-       "index": 0
-      }
-     ]
-    ]
-   },
-   "Guía sin camino en n8n": {
-    "main": [
-     [
-      {
-       "node": "Anotar la falla",
        "type": "main",
        "index": 0
       }

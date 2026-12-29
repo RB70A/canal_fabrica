@@ -36,7 +36,7 @@ Gancho, en todo guion: la narración tiene que iniciar inmediatamente con una pr
 - La imagen cambia cada 1 o 2 segundos cuando el ritmo lo pide. Acercamiento lento, fundidos cortos.
 - Todo lo dibujado parece hecho por una persona no muy talentosa: lápiz, pulso flojo, trazos que no cierran.
 - Lo dibujado se mueve suave, como en la Prueba 3: se traza solo, tiembla apenas y se funde. Dibujar no hace ruido.
-- Calco: el dibujo rastrea la silueta del objeto del que trata el video, y de otros parecidos si son importantes, en fotos y en filmaciones (ahí el dibujo sigue al objeto). Sin abusar. La imagen va en el fondo y el dibujo aparece encima. No tiene que ser exacto: trazos tranquilos, como en la Prueba 3. Nunca se rastrea a una persona. Tampoco paisajes, tomas aéreas ni panorámicas.
+- Calco: el dibujo rastrea la silueta del objeto del que trata el video, y de otros parecidos si son importantes, en fotos y en filmaciones (ahí el dibujo sigue al objeto). Sin abusar. La imagen va en el fondo y el dibujo aparece encima. No tiene que ser exacto: trazos tranquilos, como en la Prueba 3. Nunca se rastrea a una persona real. Tampoco paisajes, tomas aéreas ni panorámicas. A un personaje ficticio, como Martín Fierro, siempre (Agus, 29/12/2026).
 - Una línea dibujada recorre todo el video y une las ideas. Si dos cosas se contraponen, una va arriba y la otra abajo.
 - En pantalla, arriba, se cita solo un texto (documento, libro, nota periodística), un programa de televisión o una cuenta de red social. El origen de fotos y filmaciones nunca va en pantalla: va en `material.csv`, en la carpeta del video.
 - Subtítulos siempre, porque en X el video arranca en silencio. Todo video arranca con la portada.
@@ -78,6 +78,7 @@ En todos los niveles: un dato sin fuente frena el video y avisa; solo Agus lo ha
 - No publiques nada ni gastes plata sin su OK.
 - Los reclamos de derechos se registran y se prepara la respuesta. La envía él.
 - Agus usa esta PC para jugar: renders de madrugada o en pausa si hay un juego abierto.
+- No uses el disco C: para nada del canal: copias, temporales y programas van en D: (Agus, 29/12/2026).
 - Fijá la versión de cada repo y leé su instalador antes de correrlo.
 
 ## Orden de trabajo

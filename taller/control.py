@@ -10,7 +10,7 @@ P_CONTROL = '''Controlás un video de análisis político e histórico antes de 
 Marcá solo las tomas que hay que cambiar, por uno de estos motivos:
 - No ayuda a entender la frase, la contradice, o solo repite una palabra suelta. Una imagen relacionada por el concepto está bien.
 - En un documento, lo subrayado en rojo no es lo que dice la voz.
-- En una foto o filmación con un contorno crema dibujado encima, el contorno sigue la pared, la sombra u otra cosa y no al objeto, o el objeto sale cortado. Que todavía esté a medio trazar o que no cierre está bien.
+- En una foto o filmación con un contorno crema dibujado encima, el contorno sigue la pared, la sombra u otra cosa y no al objeto, o el objeto sale cortado. Que todavía esté a medio trazar o que no cierre está bien. Rastrear a un personaje ficticio, como Martín Fierro, también está bien.
 - Muestra a una persona, un lugar o un cartel que se confunde con otro, o acusa a alguien que la voz no nombra.
 - La ficha dice que es otra cosa: un homenaje, un acto o un lugar que no tiene que ver y que quedaría ofendido o acusado al lado de esa frase. El título de una película usada como imagen general no importa.
 - La voz habla de sindicatos y se ve otra cosa.
@@ -28,7 +28,8 @@ def tomas(v):     # [(toma, escena, desde, hasta)]
     return o
 def cuentas(a, armado, dura):     # lo que se puede contar sin Claude: (graves, para saber)
     es = a['escenas']; vac = [k for k, x in enumerate(es) if x['tipo'] in (*arc.CON_ARCHIVO,) and not x['archivo'] and not x.get('sigue')]; cl = [x['archivo']['clase'] for x in es if x['archivo']]; fi, fo = cl.count('filmacion'), cl.count('foto'); g, i = [], []
-    if vac: (g if sum(es[k]['hasta'] - es[k]['desde'] for k in vac) > max(6, .03 * dura) else i).append(f'{len(vac)} escenas sin imagen')
+    if vac: (g if sum(es[k]['hasta'] - es[k]['desde'] for k in vac) > max(2, .01 * dura) else i).append(f'{len(vac)} escenas sin imagen')
+    p = arc.dibujado(es) / max(1, dura); (g if p > (arc.DIBUJO_ULTIMO if a.get('ultimo') else arc.DIBUJO_MAX) + .01 else i).append(f'{p:.0%} del tiempo con dibujos') if p > arc.DIBUJO_NORMAL else None
     if fi + fo >= 12 and fi / (fi + fo) < .4: i.append(f'{fi} filmaciones de {fi + fo} imágenes')     # la meta es 5 de cada 10, sin rellenar (Agus, 29/12/2026)
     if af := arc.seguidas(es): i.append(f'{len(af)} veces hay dos imágenes de afuera seguidas: ' + ', '.join(map(str, af[:12])))
     if fu := arc.fuera(a): g.append(f'{len(fu)} imágenes de otra época: ' + ', '.join(map(str, fu[:12])))
@@ -40,6 +41,7 @@ def cuentas(a, armado, dura):     # lo que se puede contar sin Claude: (graves, 
     sin = sorted({r['nombre'] for x in es if x['archivo'] and x['archivo'].get('retratos') for r in x['archivo']['retratos'] if not r['ruta']})
     if sin: i.append('sin foto libre, va el nombre: ' + ', '.join(sin))
     return g, i
+def sin_silueta(a, armado): return [{'escena': k, 'regla': 'Personaje ficticio', 'motivo': f"{x['ficticio']} quedó sin su silueta"} for k, x in enumerate(a['escenas']) if x.get('ficticio') and x['archivo'] and x['archivo']['clase'] in ('foto', 'filmacion') and str(k) not in armado.get('calcos', {})]     # siempre va rastreado (Agus, 29/12/2026)
 def repetidas(a):     # las compara el programa: la misma foto, aunque tenga otro nombre. Se marca la segunda
     o, vis = [], []
     for k, x in [(-1, {'archivo': a.get('portada')}), *enumerate(a['escenas'])]:

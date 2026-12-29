@@ -1,0 +1,100 @@
+filters:
+  and:
+    - file.inFolder("archivo")
+    - 'file.ext == "md"'
+formulas:
+  veces: 'if(usado_en, usado_en.length, 0)'
+properties:
+  note.se_ve:
+    displayName: "Qué se ve"
+  note.tipo:
+    displayName: "Tipo"
+  note.año:
+    displayName: "Año"
+  note.lugar:
+    displayName: "Lugar"
+  note.pais:
+    displayName: "País"
+  note.personas:
+    displayName: "Personas"
+  note.temas:
+    displayName: "Temas"
+  note.objetos:
+    displayName: "Objetos"
+  note.no_usar:
+    displayName: "No usar"
+  note.usado_en:
+    displayName: "Usado en"
+  note.licencia:
+    displayName: "Licencia"
+  formula.veces:
+    displayName: "Veces usada"
+views:
+  - type: cards
+    name: "Todo"
+    image: note.miniatura
+    imageFit: contain
+    imageAspectRatio: 0.65
+    cardSize: 240
+    order:
+      - se_ve
+      - año
+      - lugar
+      - temas
+      - no_usar
+    sort:
+      - property: año
+        direction: ASC
+  - type: cards
+    name: "Personas"
+    image: note.miniatura
+    imageFit: contain
+    imageAspectRatio: 0.65
+    cardSize: 240
+    filters: '!personas.isEmpty()'
+    order:
+      - personas
+      - se_ve
+      - año
+      - no_usar
+  - type: cards
+    name: "Filmaciones"
+    image: note.miniatura
+    imageFit: contain
+    imageAspectRatio: 0.65
+    cardSize: 240
+    filters: 'tipo == "filmacion"'
+    order:
+      - se_ve
+      - año
+      - lugar
+      - temas
+      - no_usar
+  - type: cards
+    name: "Sin usar todavía"
+    image: note.miniatura
+    imageFit: contain
+    imageAspectRatio: 0.65
+    cardSize: 240
+    filters: 'usado_en.isEmpty() && tipo != "documento"'
+    order:
+      - se_ve
+      - año
+      - temas
+      - no_usar
+  - type: table
+    name: "Planilla"
+    order:
+      - file.name
+      - se_ve
+      - tipo
+      - año
+      - lugar
+      - pais
+      - personas
+      - temas
+      - objetos
+      - formula.veces
+      - usado_en
+      - licencia
+      - no_usar

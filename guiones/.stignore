@@ -2,3 +2,8 @@
 (?d).trash
 .gitkeep
 (?d)*.tmp
+// El archivo propio no va al celular (Agus, 29/12/2026)
+/archivo
+/Archivo.base
+// Las escenas quedan en la PC: no van al celular (Agus, 29/12/2026)
+/escenas

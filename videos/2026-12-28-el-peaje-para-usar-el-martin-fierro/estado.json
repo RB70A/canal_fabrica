@@ -1,33 +1,39 @@
 {
  "video": "2026-12-28-el-peaje-para-usar-el-martin-fierro",
- "estado": "verificado",
+ "estado": "audio",
  "idea": "Idea guion dominio público pagante.md",
  "aclaracion": "",
  "guion": "guiones/guiones/El peaje para usar el Martín Fierro.md",
- "autor": "sistema",
+ "autor": "agus",
  "control_escritura": {
   "guion": {
    "resultado": "pasa",
-   "huella": "a2e0fe182777c2f4"
+   "huella": "2791beca463125d7"
   }
  },
  "verificacion": {
-  "huella": "263155e2b33d0e5d",
-  "fecha": "2026-12-28",
+  "huella": "014fb0e641017341",
+  "fecha": "2026-12-29",
   "afirmaciones": [
+   {
+    "frase": "¿Cuánto tiempo tiene que pasar de muerto un autor para que el Estado argentino deje de querer cobrarte por su obra?",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es una pregunta retórica de apertura."
+   },
    {
     "frase": "¿Por qué habría que pagarle al Estado argentino para editar el Martín Fierro, si José Hernández murió en 1886 [1]?",
     "fuentes": [
      1
     ],
     "estado": "confirmada",
-    "motivo": "Biografías y Vidas dice que Hernández murió el 21 de octubre de 1886."
+    "motivo": "Biografías y Vidas da la muerte de Hernández el 21 de octubre de 1886, y la pregunta en sí es de Agus."
    },
    {
     "frase": "Uno supone que, cuando los derechos de un autor vencen, la obra pasa a ser de todos y cualquiera puede imprimirla, leerla en voz alta o adaptarla.",
     "fuentes": [],
     "estado": "opinion",
-    "motivo": "Es una suposición planteada como tal para abrir el tema, que la frase siguiente matiza."
+    "motivo": "Plantea una suposición común para discutirla y no afirma un dato."
    },
    {
     "frase": "En la Argentina la primera parte es cierta, porque ya no necesitás pedirle permiso a nadie, pero igual tenés que pagar un gravamen al Fondo Nacional de las Artes [2].",
@@ -35,7 +41,7 @@
      2
     ],
     "estado": "confirmada",
-    "motivo": "La página del Fondo dice que la obra en dominio público no requiere autorización, pero que el pago es obligatorio."
+    "motivo": "La página del Fondo dice que, vencido el plazo, usar la obra igual exige pagar el gravamen al FNA."
    },
    {
     "frase": "Se llama dominio público pagante y nació en febrero de 1958, con el mismo decreto ley que creó el Fondo [3].",
@@ -43,7 +49,7 @@
      3
     ],
     "estado": "confirmada",
-    "motivo": "El Decreto-Ley 1224, del 3 de febrero de 1958, crea el Fondo y en su artículo 6, inciso c, el dominio público pagante."
+    "motivo": "El Decreto-Ley 1224, del 3 de febrero de 1958, crea el Fondo (art. 1) y el dominio público pagante (art. 6 c)."
    },
    {
     "frase": "La regla general es que se paga cuando el autor murió hace más de 70 años [2].",
@@ -51,7 +57,7 @@
      2
     ],
     "estado": "confirmada",
-    "motivo": "La página del Fondo da la regla de los 70 años y aclara que algunas obras tienen plazos especiales."
+    "motivo": "El Fondo habla de obras de autores fallecidos hace más de 70 años y aclara que hay plazos especiales."
    },
    {
     "frase": "El propio Fondo pone un ejemplo: si una radio pasa una canción de Carlos Gardel, tiene que pagar [2].",
@@ -59,7 +65,7 @@
      2
     ],
     "estado": "confirmada",
-    "motivo": "La página usa como ejemplo una radio que emite una canción de Gardel."
+    "motivo": "La página pone el caso de una radio que emite «El día que me quieras» y debe pagar el gravamen."
    },
    {
     "frase": "¿Y a dónde va esa plata? Según el Estado, vuelve a los artistas de hoy en becas, subsidios y préstamos [4].",
@@ -67,7 +73,7 @@
      4
     ],
     "estado": "confirmada",
-    "motivo": "La página del trámite dice que el dinero se destina a artistas contemporáneos mediante becas, subsidios y préstamos."
+    "motivo": "La página del trámite dice que el arancel retorna a los artistas contemporáneos mediante becas, subsidios y préstamos."
    },
    {
     "frase": "Y para el organismo pesa mucho: en 2016, algo más de la mitad de lo que recaudó salió de ahí [5].",
@@ -75,16 +81,15 @@
      5
     ],
     "estado": "confirmada",
-    "motivo": "La Nación informa que en 2016 el dominio público pagante fue el 50,82% de la recaudación total del Fondo."
+    "motivo": "La Nación informa que en 2016 el dominio público pagante fue el 50,82% de la recaudación."
    },
    {
     "frase": "En diciembre de 2023 pareció que se terminaba. El proyecto original de la Ley Ómnibus, que el gobierno de Javier Milei mandó al Congreso, derogaba en su artículo 589 el decreto ley de 1958, o sea que se iban juntos el Fondo y el gravamen [6].",
     "fuentes": [
-     6,
-     3
+     6
     ],
     "estado": "confirmada",
-    "motivo": "La nota de Noticias Argentinas dice que el artículo 589 derogaba el Decreto-Ley 1224, que es la norma que crea tanto el Fondo como el gravamen."
+    "motivo": "Noticias Argentinas, el 28/12/2023, informa que el artículo 589 del proyecto derogaba el Decreto-Ley 1224/1958."
    },
    {
     "frase": "Hubo críticas del sector cultural y de la oposición, y el artículo quedó afuera [7].",
@@ -92,7 +97,7 @@
      7
     ],
     "estado": "confirmada",
-    "motivo": "La Nación dice que la supresión se retiró del proyecto tras las críticas del sector cultural y de la oposición."
+    "motivo": "La Nación dice que, tras las críticas del sector cultural y la oposición, esa sección quedó fuera de la propuesta."
    },
    {
     "frase": "La Ley Bases que se publicó en julio de 2024 ni siquiera nombra al Fondo [8].",
@@ -100,15 +105,15 @@
      8
     ],
     "estado": "confirmada",
-    "motivo": "En el texto publicado de la Ley 27.742, revisado en sus tres tramos, no aparecen ni el Fondo Nacional de las Artes ni el decreto 1224."
+    "motivo": "La Ley 27.742, publicada el 8/7/2024, no menciona al Fondo, al decreto 1224 ni al dominio público pagante."
    },
    {
-    "frase": "Mientras tanto apareció otro camino. En marzo de 2024, el diputado radical Rodrigo de Loredo y otros tres legisladores presentaron un proyecto para eliminar solamente el cobro [7].",
+    "frase": "En marzo de 2024, el diputado radical Rodrigo de Loredo y otros tres legisladores presentaron un proyecto para eliminar solamente el cobro [7].",
     "fuentes": [
      7
     ],
     "estado": "confirmada",
-    "motivo": "La Nación dice que De Loredo presentó en marzo, con Antola, Tavela y Vallejos, un proyecto para suprimir el dominio público pagante."
+    "motivo": "La Nación nombra a De Loredo, Antola, Tavela y Vallejos como autores de un proyecto de marzo de 2024 para eliminar el gravamen."
    },
    {
     "frase": "Decían que casi ningún país lo mantiene y que encarece el uso de las obras, aunque el texto no explicaba con qué se iba a financiar el Fondo después [7].",
@@ -116,7 +121,7 @@
      7
     ],
     "estado": "confirmada",
-    "motivo": "La Nación recoge que la supresión fue casi unánime en el mundo, que el gravamen encarece el uso y que el proyecto no indica cómo se financiaría el Fondo."
+    "motivo": "La nota recoge que pocos países conservan el sistema, que encarece los usos y que el proyecto no prevé otro financiamiento."
    },
    {
     "frase": "Y en noviembre de ese año Milei firmó un decreto que reformó el Fondo, le cambió reglas sobre becas y subsidios y lo habilitó a recibir donaciones, pero sobre el dominio público no dice una palabra [9].",
@@ -124,7 +129,7 @@
      9
     ],
     "estado": "confirmada",
-    "motivo": "El Decreto 1029/2024, firmado por Milei y Francos, cambia las reglas de becas y subsidios, habilita donaciones y no menciona el dominio público."
+    "motivo": "El Decreto 1029/2024, del 21/11/2024 y firmado por Milei y Francos, cambia becas y subsidios, habilita donaciones y no menciona el dominio público."
    },
    {
     "frase": "Así llegamos a diciembre de 2026 con el gravamen todavía en el texto actualizado de la norma [3].",
@@ -132,7 +137,7 @@
      3
     ],
     "estado": "confirmada",
-    "motivo": "El texto actualizado conserva el inciso c, sustituido por la Ley 27.591, y las búsquedas no mostraron ninguna derogación posterior."
+    "motivo": "El texto actualizado del Decreto-Ley 1224/1958 conserva el artículo 6, inciso c, con el dominio público pagante."
    },
    {
     "frase": "Si editás un libro en papel, el arancel general es del 1 por ciento del precio de venta de cada ejemplar [10].",
@@ -140,7 +145,7 @@
      10
     ],
     "estado": "confirmada",
-    "motivo": "El rubro 12.1 fija el 1% del precio de venta al público por ejemplar, con tasas menores para obras derivadas y literatura infantil producida en el país."
+    "motivo": "El rubro 12.1 de la Resolución 662/2022 fija el 1% del precio de venta al público de cada ejemplar editado."
    },
    {
     "frase": "Pero en 2022 el Fondo agregó una tarifa para internet: por editar una obra literaria en el entorno digital se pagan tres módulos por año y por cada obra [10].",
@@ -148,16 +153,15 @@
      10
     ],
     "estado": "confirmada",
-    "motivo": "La Resolución 662/2022 incorpora el rubro 12.3, con tres módulos anuales por cada obra literaria puesta a disposición en el entorno digital."
+    "motivo": "El rubro 12.3 de la Resolución 662/2022 fija tres módulos anuales por cada obra literaria en el entorno digital."
    },
    {
     "frase": "El módulo es una unidad que el Estado usa en sus compras, y en julio de 2024 quedó fijado en 40.000 pesos [11].",
     "fuentes": [
-     11,
-     10
+     11
     ],
     "estado": "confirmada",
-    "motivo": "El Decreto 666/2024 fija el módulo en 40.000 pesos para el régimen de contrataciones, y la Resolución 662/2022 remite a ese módulo."
+    "motivo": "El Decreto 666/2024, publicado el 25/7/2024, fija en $40.000 el módulo del régimen de contrataciones."
    },
    {
     "frase": "Con ese valor son 120.000 pesos anuales, vendas mucho, poco o nada.",
@@ -165,23 +169,14 @@
      10,
      11
     ],
-    "estado": "confirmada",
-    "motivo": "Es el cálculo de tres módulos de 40.000 pesos como arancel anual fijo por obra, y no encontré un cambio posterior del valor del módulo."
-   },
-   {
-    "frase": "Para llegar a esa cifra en papel, tendrías que editar ejemplares por 12 millones de pesos.",
-    "fuentes": [
-     10,
-     11
-    ],
-    "estado": "confirmada",
-    "motivo": "El cálculo es correcto, porque el 1% de 12 millones son 120.000 pesos, con la tasa general para obras originarias."
+    "estado": "no_confirmada",
+    "motivo": "La cuenta da bien con $40.000, que sigue en el texto consolidado del Decreto 1030/16, pero no se puede dar como monto actual porque el Ministerio de Transporte publica un módulo vigente de $106.000 (https://www.argentina.gob.ar/transporte/fase/transparencia-activa/compras-y-contrataciones) e iProfesional lo ubicaba en poco más de $50.000 en 2026, y no encontré la norma que explique esas cifras."
    },
    {
     "frase": "¿Y si leés un poema viejo en tus redes, gratis? Ahí la cosa se pone borrosa.",
     "fuentes": [],
     "estado": "opinion",
-    "motivo": "Es una pregunta al que mira seguida de una valoración del guionista sobre la claridad de las reglas."
+    "motivo": "Es una pregunta al que mira y una lectura de Agus sobre la norma."
    },
    {
     "frase": "La ley alcanza a todos los que obtengan \"algún beneficio directo o indirecto\" de la obra [3].",
@@ -189,7 +184,7 @@
      3
     ],
     "estado": "confirmada",
-    "motivo": "El inciso c dice que alcanza a todos los sujetos que obtuvieren «algún beneficio directo o indirecto» de las obras."
+    "motivo": "El artículo 6, inciso c, dice «a todos los sujetos que obtuvieren algún beneficio directo o indirecto de las obras»."
    },
    {
     "frase": "A la vez, una resolución de 1977 exceptúa el uso con fines exclusivamente culturales o didácticos en lugares de acceso libre y gratuito, pero hay que pedirle el beneficio al Fondo con al menos quince días de anticipación [12].",
@@ -197,7 +192,13 @@
      12
     ],
     "estado": "confirmada",
-    "motivo": "El artículo 6 de la Resolución 15.850/77 establece esa excepción y ese plazo, y la Resolución 662/2022 modifica la norma sin derogarla."
+    "motivo": "El artículo 6 de la Resolución 15.850/1977 establece esa excepción y el pedido con quince días de anticipación."
+   },
+   {
+    "frase": "¿Una cuenta de Instagram es un lugar? ¿Un video con publicidad deja de ser cultural?",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Son preguntas de interpretación que Agus deja abiertas."
    },
    {
     "frase": "La resolución que sumó internet tiene un rubro para las obras literarias y orales que se difunden en el entorno digital, pero no usa ni la palabra \"gratuito\" ni la palabra \"oneroso\" [10].",
@@ -205,25 +206,31 @@
      10
     ],
     "estado": "confirmada",
-    "motivo": "El rubro 15.1 incluye las obras literarias y «cualquier otra obra oral» en el entorno digital, y la consulta del texto no halló «gratuito» ni «oneroso»."
+    "motivo": "La Resolución 662/2022 incluye en el rubro 15 las obras literarias y orales en entorno digital, y en su texto no aparecen esas dos palabras."
    },
    {
-    "frase": "Se puede defender que el Estado apoye a los artistas y, al mismo tiempo, preguntarse por qué la cuenta le toca justo al que rescata un libro viejo.",
+    "frase": "¿Por qué el Estado se empeña en financiar artistas?\n¿Por qué la cuenta le toca justo al que rescata un libro viejo?",
     "fuentes": [],
     "estado": "opinion",
-    "motivo": "Es una valoración presentada expresamente como opinión."
+    "motivo": "Son preguntas valorativas de Agus."
    },
    {
-    "frase": "Pienso en alguien que graba cuentos en su pieza y los sube gratis, y me queda la duda de cómo hace para saber si debe algo.",
+    "frase": "Imaginemos a una persona que graba cuentos en su pieza y los sube gratis, ¿no les causa curiosidad que el Estado le quiera cobrar por hacer eso sobre el dominio público?",
     "fuentes": [],
     "estado": "opinion",
-    "motivo": "Es una duda personal del guionista sobre un caso hipotético."
+    "motivo": "Es un caso hipotético con una pregunta al que mira."
    },
    {
-    "frase": "Quizás nunca le reclamen nada. Pero si para saberlo tiene que consultar a un abogado antes de leer en voz alta a un autor muerto hace más de un siglo, ¿cuántos van a preferir dejar el libro cerrado?",
+    "frase": "Y me queda la duda de cómo hace para saber si debe algo.",
     "fuentes": [],
     "estado": "opinion",
-    "motivo": "Es una conjetura condicional y una pregunta al que mira, dentro del tramo de opinión."
+    "motivo": "Es una duda personal de quien firma."
+   },
+   {
+    "frase": "En Argentina se necesita un abogado hasta para leer en voz alta a un autor muerto hace más de un siglo, ¿eso es defender la cultura, o usufructuar del esfuerzo ajeno?",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es una frase figurada y una valoración que cierra la columna de Agus."
    }
   ]
  },
@@ -233,5 +240,99 @@
  ],
  "correcciones": 0,
  "huella_sistema": "263155e2b33d0e5d",
- "canal": "Principal"
+ "canal": "Principal",
+ "decisiones": [
+  {
+   "fecha": "2026-12-29T19:16",
+   "quien": "Agus",
+   "que": "aprobar"
+  },
+  {
+   "fecha": "2026-12-29T19:22",
+   "quien": "Agus",
+   "que": "aprobar_sin_fuente"
+  },
+  {
+   "fecha": "2026-12-29T19:22",
+   "quien": "Agus",
+   "que": "aprobar"
+  },
+  {
+   "fecha": "2026-12-29T19:36",
+   "quien": "Agus",
+   "que": "frenar el video: primero la fábrica. La voz queda hecha"
+  }
+ ],
+ "ortografia": {
+  "huella": "014fb0e641017341",
+  "cambios": [
+   {
+    "frase": "¿Cuanto tiempo tiene que pasar",
+    "correccion": "¿Cuánto tiempo tiene que pasar",
+    "motivo": "Tilde en interrogativo"
+   },
+   {
+    "frase": "para que el estado argentino",
+    "correccion": "para que el Estado argentino",
+    "motivo": "Estado va con mayúscula"
+   },
+   {
+    "frase": "¿Por que el Estado se empeña",
+    "correccion": "¿Por qué el Estado se empeña",
+    "motivo": "Tilde en interrogativo"
+   },
+   {
+    "frase": "Imaginemos a una perosna que",
+    "correccion": "Imaginemos a una persona que",
+    "motivo": "Letras invertidas"
+   },
+   {
+    "frase": "hace más de un siglo, ¿Eso es",
+    "correccion": "hace más de un siglo, ¿eso es",
+    "motivo": "Minúscula después de coma"
+   },
+   {
+    "frase": "usufructuar del esfuerzo ageno?",
+    "correccion": "usufructuar del esfuerzo ajeno?",
+    "motivo": "Se escribe con j"
+   }
+  ],
+  "dejados": []
+ },
+ "estilo": {
+  "huella": "014fb0e641017341",
+  "avisos": []
+ },
+ "estado_anterior": "verificado",
+ "frenado_por": "",
+ "motivo": "",
+ "aceptadas_sin_fuente": {
+  "fecha": "2026-12-29",
+  "huella": "014fb0e641017341",
+  "frases": [
+   {
+    "frase": "Con ese valor son 120.000 pesos anuales, vendas mucho, poco o nada.",
+    "motivo": "La cuenta da bien con $40.000, que sigue en el texto consolidado del Decreto 1030/16, pero no se puede dar como monto actual porque el Ministerio de Transporte publica un módulo vigente de $106.000 (https://www.argentina.gob.ar/transporte/fase/transparencia-activa/compras-y-contrataciones) e iProfesional lo ubicaba en poco más de $50.000 en 2026, y no encontré la norma que explique esas cifras."
+   }
+  ]
+ },
+ "aprobado": "2026-12-29",
+ "huella_aprobada": "014fb0e641017341",
+ "guia": "01-archivo-rojo-lapiz",
+ "salidas": [
+  {
+   "formato": "ensayo",
+   "destino": "X"
+  },
+  {
+   "formato": "clip",
+   "destino": "X"
+  }
+ ],
+ "voz": {
+  "huella": "014fb0e641017341",
+  "dura": 243.23,
+  "escuchar": 0
+ },
+ "pospuesto": true
 }

@@ -10,7 +10,7 @@ Borrador de Claude, sin aprobar. Sale de la nota «Idea guion dominio público p
 
 ## Guion
 
-¿Cuanto tiempo tiene que pasar de muerto un autor para que el estado argentino deje de querer cobrarte por su obra?
+¿Cuánto tiempo tiene que pasar de muerto un autor para que el Estado argentino deje de querer cobrarte por su obra?
 
 ¿Por qué habría que pagarle al Estado argentino para editar el Martín Fierro, si José Hernández murió en 1886 [1]?
 
@@ -38,14 +38,14 @@ El módulo es una unidad que el Estado usa en sus compras, y en julio de 2024 qu
 
 ¿Una cuenta de Instagram es un lugar? ¿Un video con publicidad deja de ser cultural? La resolución que sumó internet tiene un rubro para las obras literarias y orales que se difunden en el entorno digital, pero no usa ni la palabra "gratuito" ni la palabra "oneroso" [10].
 
-¿Por que el Estado se empeña en financiar artistas?
+¿Por qué el Estado se empeña en financiar artistas?
 ¿Por qué la cuenta le toca justo al que rescata un libro viejo?
 
-Imaginemos a una perosna que graba cuentos en su pieza y los sube gratis, ¿no les causa curiosidad que el Estado le quiera cobrar por hacer eso sobre el dominio público?
+Imaginemos a una persona que graba cuentos en su pieza y los sube gratis, ¿no les causa curiosidad que el Estado le quiera cobrar por hacer eso sobre el dominio público?
 
 Y me queda la duda de cómo hace para saber si debe algo.
 
-En Argentina se necesita un abogado hasta para leer en voz alta a un autor muerto hace más de un siglo, ¿Eso es defender la cultura, o usufructuar del esfuerzo ageno?
+En Argentina se necesita un abogado hasta para leer en voz alta a un autor muerto hace más de un siglo, ¿eso es defender la cultura, o usufructuar del esfuerzo ajeno?
 
 ## Fuentes
 

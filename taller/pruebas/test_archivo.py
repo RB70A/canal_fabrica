@@ -66,8 +66,25 @@ class Pruebas(unittest.TestCase):
         o=a.por_tema('Partido Justicialista','acto',red,(2000,2002));self.assertEqual([x['titulo'] for x in o],['Acto 01','Marcha']);self.assertTrue(all(a.de_aca(x) for x in o));self.assertIn('deepcat:"Partido Justicialista" acto insource:/[Dd]ate *= *[^|]*(2000|2001|2002)/',us[0])
     def test_fotos_gemelas(self):
         g=a.cv2.GaussianBlur(np.random.default_rng(3).integers(0,255,(400,600,3),np.uint8),(0,0),40);g=a.cv2.normalize(g,None,0,255,a.cv2.NORM_MINMAX);h=a.huella_de(g);self.assertTrue(a.gemelas(h,a.huella_de(a.cv2.resize(a.cv2.convertScaleAbs(g,alpha=.8),(300,200)))));self.assertFalse(a.gemelas(h,a.huella_de(g[:,::-1])))
-    def test_reemplazos(self):     # nada sirvió: sigue la anterior hasta 6 segundos; después, un dibujo; el documento no se dibuja
-        f=dict(clase='foto');x=lambda d,h,v=None,t='foto':dict(tipo=t,desde=d,hasta=h,archivo=v);self.assertEqual(a.reemplazos([x(0,3,f),x(3,5),x(5,8),x(8,11,None,'documento'),x(11,60,f)]),({1},{2}));self.assertEqual(a.reemplazos([x(0,9,f),x(9,12),x(12,15),x(15,60,f)]),(set(),{1}));self.assertEqual([a.de_aca(dict(titulo=t)) for t in('The Fed Today','Marcha en Buenos Aires')],[False,True])
+    def test_reemplazos(self):     # sigue la anterior hasta 4,5 segundos; después un dibujo, sin pasar del 20 % del tiempo; al lado de otro dibujo o en un documento, una frase
+        f=dict(clase='foto');x=lambda d,h,v=None,t='foto':dict(tipo=t,desde=d,hasta=h,archivo=v,dibujo='',idea='una deuda',cita='',calco='')
+        self.assertEqual(a.reemplazos([x(0,2,f),x(2,4),x(4,8),x(8,60,f)]),({1},{2},set()));self.assertEqual(a.reemplazos([x(0,3,f),x(3,5),x(5,60,f)]),(set(),{1},set()))
+        self.assertEqual(a.reemplazos([x(0,9,f),x(9,12,None,'documento'),x(12,60,f)]),(set(),{1},{1}));self.assertEqual(a.reemplazos([x(0,9,f),x(9,12,None,'dibujo'),x(12,15),x(15,60,f)]),(set(),{2},{2}))
+        self.assertEqual(a.reemplazos([x(0,9,f),x(9,20,None,'dibujo'),x(20,22,f),x(22,25),x(25,60,f)]),(set(),set(),set()))     # ya hay 11 de 60 segundos dibujados: no entra otro
+        es=[x(i*4,i*4+4,None if i%3==1 else f) for i in range(70)];self.assertEqual(len(a.reemplazos(es)[1]),8);self.assertEqual([a.de_aca(dict(titulo=t)) for t in('The Fed Today','Marcha en Buenos Aires')],[False,True])
+        es=[x(i*4,i*4+4,None if i%4==1 else f) for i in range(25)];r=a.rellena(dict(portada=f,escenas=es),set());self.assertTrue(r['ultimo']);self.assertTrue(.2<a.dibujado(es)/100<=.25)     # último recurso: hasta 25 %
+        o=dict(portada=f,escenas=[x(0,9,f),x(9,12,f),x(12,20,f),x(20,23,None,'dibujo'),x(23,60,f)]);r=a.rellena(o,{-1,1,3});self.assertEqual((r['portada'],r['escenas'][1]['tipo'],r['escenas'][1]['dibujo'],r['escenas'][3]['dibujo'],r['faltan']),(None,'dibujo','una deuda',a.FRASE,[]))
+        self.assertEqual(round(a.dibujado(r['escenas'])),6)
+    def test_archivo_propio_es_respaldo(self):     # solo se mira lo ya bajado si internet no dio nada, y lo reciente no se repite
+        no=lambda k,t:dict(escena=k,opciones=[1],motivo='m',otras_busquedas=[]);b0=a.BIB;self.addCleanup(lambda:setattr(a,'BIB',b0));ru='vieja.jpg';np.frombuffer(a.jpg(np.random.default_rng(5).integers(0,255,(9,12,3),np.uint8).repeat(100,0).repeat(100,1)),np.uint8).tofile(a.BIB+'/'+ru);v=[]
+        def propio(x,ep,us): v.append(x['se_ve']);return [] if 'propio:'+ru in us else [dict(id='propio:'+ru,titulo='Vieja',detalle='d',autor='u',licencia='CC0',fecha='2000',enlace='e',origen='o',clase='foto',local=ru,mini=a.BIB+'/'+ru)]
+        r=self.arma([esc(d=0.,h=9.)],no,propio=propio)['escenas'][0]['archivo'];self.assertEqual((r['titulo'],v),('perro' if 0 else r['titulo'],[]));self.assertFalse(r.get('propio'))
+        x=self.arma([esc(q=['nada'],d=0.,h=9.)],no,propio=propio)['escenas'][0]['archivo'];self.assertEqual((x['ruta'],x['propio'],len(v)),(ru,True,1))
+        y=self.arma([esc(d=0.,h=9.)],no,recientes=({r['enlace']},{}))['escenas'][0]['archivo'];self.assertTrue(y is None or y['enlace']!=r['enlace'])
+    def test_ficticio(self):     # Martín Fierro puede ser un grabado de 1880 en un video de 2020, y va siempre rastreado, fuera del tope
+        import armado as R
+        g=dict(clase='foto',fecha='1880',titulo='Grabado');z=lambda **q:dict(tipo='foto',archivo=g,calco='',personas=[],desde=0,hasta=4,**q);self.assertEqual(a.fuera(dict(epoca=dict(desde=2016,hasta=2026),escenas=[z(),z(ficticio='Martín Fierro')])),[0])
+        self.assertEqual(R.ficticios([z(),z(ficticio='Martín Fierro')]),[1]);self.assertEqual(R.reparte_calcos([z(ficticio='Martín Fierro')]),[])
     def test_calco_entero(self):     # si el objeto no entra en pantalla no se rastrea; si entra, la cámara nunca lo corta
         import armado as m
         self.assertFalse(m.cabe([239,28,775,962],1000,1500));self.assertTrue(m.cabe([300,300,600,700],1000,1500))

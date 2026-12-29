@@ -36,3 +36,6 @@ guiones/.trash/
 
 # Grabaciones de voluntarios (OpenSLR 61): se bajan de nuevo
 voz/openslr61/
+
+# Miniaturas del archivo propio: se vuelven a generar
+guiones/archivo/miniaturas/

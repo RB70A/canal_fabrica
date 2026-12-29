@@ -1,0 +1,46 @@
+{
+ "archivo": "post.md",
+ "tipo": "post",
+ "autor": "sistema",
+ "huella": "2664d31fa0255beb",
+ "vueltas": [
+  {
+   "marcas": [],
+   "preguntas": [
+    {
+     "numero": 1,
+     "falla": false,
+     "motivo": "Las dos oraciones dicen algo concreto: el pago para cobrarle al PAMI, la carta de Favaloro de 1997 y la reflexión sobre \"roban, pero hacen\"."
+    },
+    {
+     "numero": 2,
+     "falla": false,
+     "motivo": "La pregunta, la carta y la frase \"roban, pero hacen\" se relacionan por el tema de aceptar pagos irregulares."
+    },
+    {
+     "numero": 3,
+     "falla": false,
+     "motivo": "No hay ningún recurso retórico repetido más de dos veces."
+    },
+    {
+     "numero": 4,
+     "falla": false,
+     "motivo": "El final abre una reflexión nueva sobre lo que aceptamos y no repite lo anterior."
+    },
+    {
+     "numero": 5,
+     "falla": false,
+     "motivo": "No hay fragmentos sueltos para generar drama."
+    }
+   ],
+   "fallas": [],
+   "consumo": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 2767,
+    "cache_read_input_tokens": 728,
+    "output_tokens": 572
+   }
+  }
+ ],
+ "resultado": "pasa"
+}

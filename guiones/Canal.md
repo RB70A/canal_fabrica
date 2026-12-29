@@ -14,7 +14,7 @@ Esta nota la escribe el sistema. Lo que cambies acá se pierde.
 ### Principal
 Guía 01-archivo-rojo-lapiz: ensayo a X; clip a X.
 - [[Juguetes 2005-2015]]: video aprobado
-- [[El peaje para usar el Martín Fierro]]: espera tu respuesta
+- [[El precio de cobrar en 48 horas]]: video aprobado
 
 ### Próceres
 Sin guía de estilo: sus guiones no avanzan.
@@ -24,7 +24,10 @@ Nada por ahora.
 - [[Idea conicet sistema de grants americano]]: sin pedir
 
 ## Pospuestos
-- [[El precio de cobrar en 48 horas]]: guion, canal Principal
+- [[El peaje para usar el Martín Fierro]]: guion, canal Principal
 - [[El sable que Lavalle le mostró a Bolívar]]: guion, canal Próceres
 - [[Por qué el Falcon verde da miedo]]: guion, canal Principal
 - [[Idea Bolivia]]: idea, canal Principal
+
+## Trabajando ahora
+- copia

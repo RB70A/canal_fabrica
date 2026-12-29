@@ -30,7 +30,7 @@ Fuentes: https://docs.n8n.io/deploy/host-n8n/install-options/install-with-docker
 - 28/12/2026: n8n estaba vacío. Se importó "Canal: proceso completo (maqueta)" (`proceso-canal.json`, lo arma `armar_proceso.py`). Los pasos no hacen nada todavía; corrió bien de punta a punta por el camino del sí. Volver a importarla pisa los cambios hechos en n8n. Es solo el dibujo del proceso entero; lo que ya trabaja de verdad es el flujo de abajo.
 
 ## Primer tramo real: de la idea al guion (28/12/2026)
-- Flujo «Canal 1: de la idea al guion» (`1-idea-a-guion.json`, lo arma `armar_guion.py`), con formularios. **Apagado**: lo reemplaza el de Obsidian.
+- Flujo «Canal 1: de la idea al guion» (`1-idea-a-guion.json`, lo arma `armar_guion.py`), con formularios. **Archivado el 29/12/2026**, igual que la maqueta: el único que trabaja es «Fábrica de videos».
 - Servicio local: `.venv/Scripts/python.exe taller/servicio.py`. Tiene que estar prendido. **Todavía no arranca solo con Windows.** Escucha en 127.0.0.1:8765; n8n lo ve como `host.docker.internal:8765`.
 - Clave: `herramientas/servicio/clave.txt`, fuera de Git. En n8n está cifrada como «Servicio local del canal». Con una clave mala responde 401.
 - Acciones que funcionan: ideas, guion, control_guion, verificar, corregir, aprobar_guion. Las demás responden que no están conectadas.
@@ -39,7 +39,7 @@ Fuentes: https://docs.n8n.io/deploy/host-n8n/install-options/install-with-docker
 - Reimportar pisa los cambios hechos en n8n. Después de importar: `n8n publish:workflow --id=canalguion000001` y reiniciar el contenedor.
 
 ## Manejo desde Obsidian (pedido de Agus, 28/12/2026)
-- Flujo «Canal 2: manejado desde Obsidian» (`2-obsidian.json`, lo arma `armar_obsidian.py`, id `canalobsidian001`). Cada minuto pide `pendientes` al servicio y llama a Claude solo si hay algo para crear.
+- Flujo «Fábrica de videos» (`2-obsidian.json`, lo arma `armar_obsidian.py`, id `canalobsidian001`). Cada minuto pide `pendientes` al servicio y llama a Claude solo si hay algo para crear.
 - Una nota cuenta solo si está en su carpeta: ideas en `ideas/`, guiones en `guiones/`.
 - Se decide solo por Telegram (28/12/2026): las notas ya no llevan casillas. Los cambios de un guion se escriben en Obsidian, en «Tus notas», y el bot nunca manda el guion entero. Lo decidido queda en `estado.json` (`pedido`, `pospuesto`, `canal`, `decisiones`) y, para las ideas, en `herramientas/servicio/ideas.json`.
 - `guiones/Canales.md` (la edita Agus) une cada canal con su guía de `fichas/lineas/`. Canal sin guía: no avanza.
@@ -69,8 +69,14 @@ Fuentes: https://docs.n8n.io/deploy/host-n8n/install-options/install-with-docker
 - Telegram (`taller/telegram.py`): va después de «Avisar en Obsidian», con los botones para decidir. La clave la carga Agus con `.venv\Scripts\python.exe taller\telegram.py clave` y queda en el Administrador de credenciales de Windows, no en n8n. El bot es @canal_private_n8n_bot, con dos personas (28/12/2026).
 - Notas nuevas: el bot avisa a los dos cuando llega una idea, o un guion que no escribió el sistema. Espera un minuto sin cambios y no avisa las ediciones. Un guion escrito a mano solo se avisa: el sistema no lo procesa.
 - Segunda persona en el bot: Agus escribe «sumar» al bot y le pasa el código; con «sacar» y el nombre, la saca. Los avisos de guiones van a los dos y las fallas técnicas solo a Agus. Quién decidió qué por Telegram queda en `decisiones`, en `estado.json`.
-- Fallas: el flujo «Canal: alarma» (`3-alarma.json`, id `canalalarma00001`) avisa si «Canal 2» se corta. La misma falla se avisa una vez por hora como máximo. Si se apaga el servicio no hay aviso, porque es el que manda los mensajes; Windows intenta volver a prenderlo.
+- Fallas: el flujo «Alarma de la fábrica» (`3-alarma.json`, id `canalalarma00001`) avisa si «Fábrica de videos» se corta. La misma falla se avisa una vez por hora como máximo. Si se apaga el servicio no hay aviso, porque es el que manda los mensajes; Windows intenta volver a prenderlo.
 - Checklist de n8n: quedó hecho el aviso de errores. Se descartaron el tiempo ahorrado (corre cada minuto y daría un número falso) y el acceso MCP (abre un acceso que no se usa).
+
+## La fábrica sola (29/12/2026)
+- Con el video, el bot le manda a Agus dos botones: «Aprobar el video» y «Cambiar una escena». Para cambiar, escribe el minuto y el problema («1:23 ese hospital no es argentino»), un renglón por cambio. Se rehacen solo esas escenas.
+- Aprobado el video, la acción `post` escribe el texto y lo manda para copiar. No publica.
+- La acción `copia` corre una vez por día y deja un zip en `D:\Copias del canal`. Nada del canal usa C:, tampoco los temporales, que van a `D:\Canal temporal` (Agus, 29/12/2026). Es el mismo disco que el proyecto: si se rompe D:, se pierden los dos. Guarda los últimos 5. No lleva claves, videos armados ni el volumen de n8n: los flujos se rehacen con `armar_obsidian.py`.
+- El control de las imágenes no le pregunta nada a Agus. Busca tres veces en internet, después en el archivo propio y, si falta algo, dos veces más en internet. No espera a la madrugada: si aun así faltan imágenes, el video sale con hasta 25 % de dibujos y el aviso dice en qué minutos. Los números están en `taller/archivo.py` (`SIGUE`, `DIBUJO_NORMAL`, `DIBUJO_MAX`, `DIBUJO_ULTIMO`, `HUECOS`) y en `taller/servicio.py` (`VUELTAS_CONTROL`, `PROPIO`).
 
 ### Prender
 Arrancan solos al iniciar sesión en Windows (`taller/arranque.ps1`; con `-Sacar` se desinstala). Falta probarlo reiniciando la PC. A mano:
