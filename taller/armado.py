@@ -157,15 +157,48 @@ def trazos_calco(si, w, h):     # silueta en 0-1 de la imagen -> dos trazos del 
     return [p[:int(.56 * n)], p[int(.55 * n):int(.965 * n)]] + [np.c_[gf(q[:, 0], 5, mode='nearest'), gf(q[:, 1], 5, mode='nearest')] for l in ad for q in [denso(l * [w, h], max(1.5, w / 640))]]
 def lapiz(y, T, t, u, op=1.): return tinta(baja(y, 1 - .38 * op * float(suave(u / .6))), T, t, op=op)     # la foto se oscurece mientras se dibuja: si no, el lápiz se pierde
 GRUESO = 13
-LEER, RESTO = 2.4, 1.2     # segundos que necesita un documento, y lo que le tiene que quedar a la toma que cede
-def tiempo_de_leer(es, ini=0.):     # un documento que dura muy poco le toma tiempo a la toma de al lado
+LEER, VER, RESTO = 2.4, 2.2, 1.2     # segundos que necesita un documento, los de un dibujo, y lo que le tiene que quedar a la toma que cede
+LETRA, LETRA_BIEN, LETRA_TOPE = 34, 56, 88     # alto de la letra en pantalla, de 1080: con menos no se lee en el celular; a cuánto se lleva; y el máximo (Agus, 29/12/2026)
+def agranda(g, R_, mk, bien=LETRA_BIEN):
+    """Una cita de letra chica: corta los renglones de la captura y los pone uno debajo del otro, más grandes. Entra la frase marcada completa y, si queda lugar, lo que la rodea.
+    Devuelve (papel nuevo, marcas nuevas, escala en pantalla) o None. No reescribe nada: son pedazos de la captura."""
+    ws = [(n, z) for n, l in enumerate(R_) for z in sorted(l, key=lambda z: z[1])]; de = lambda z: any(abs(y - z[2] - z[4]) < .7 * z[4] and x0 - 2 <= z[1] + z[3] / 2 <= x1 + 2 for x0, y, x1 in mk); si = [i for i, (_, z) in enumerate(ws) if de(z)]
+    if not si: return None
+    al = float(np.median([ws[i][1][4] for i in si])); hu, ren, an_, alto_ = .4 * al, 1.75 * al, 1640, 570; arr = {n: min(z[2] for z in l) for n, l in enumerate(R_) if l}; aba = {n: max(z[2] + z[4] for z in l) for n, l in enumerate(R_) if l}; pie_ = {n: float(np.percentile([z[2] + z[4] for z in l], 25)) for n, l in enumerate(R_) if l}     # pie_: donde se apoya la letra
+    def reparte(a, b):     # los renglones que dejan la letra más grande
+        def corta(tope):
+            o, x, r = [], 0, 0
+            for i in range(a, b + 1):
+                n, z = ws[i]; sig = i > a and ws[i - 1][0] == n; h = max(2, z[1] - ws[i - 1][1][1] - ws[i - 1][1][3]) if sig else hu if i > a else 0
+                if x and (x + h + z[3] > tope or not sig and arr[n] - aba[ws[i - 1][0]] > .8 * al): r += 1; x = h = 0
+                o.append((i, r, x + h)); x += h + z[3]
+            return o, r + 1, max(x + ws[i][1][3] for i, _, x in o)
+        tot = corta(9e9)[2]; may = max(ws[i][1][3] for i in range(a, b + 1)); return max(((min(an_ / w, alto_ / (n * ren), LETRA_TOPE / al), -n, o) for o, n, w in (corta(max(may, tot / k * q)) for k in range(1, 9) for q in (1, 1.08, 1.2))), key=lambda c: c[:2])
+    a, b = si[0], si[-1]; m = reparte(a, b); va = [True, True]
+    while any(va):     # suma palabras de los costados mientras la letra siga bien grande
+        for j in (0, 1):
+            na, nb = (a - 1, b) if j == 0 else (a, b + 1)
+            if not va[j] or na < 0 or nb >= len(ws) or (p := reparte(na, nb))[0] * al < bien: va[j] = False
+            else: a, b, m = na, nb, p
+    e, nr, o = m; nr = -nr; mx, my = 1.1 * al, .75 * al; w = int(max(x + ws[i][1][3] for i, _, x in o) + 2 * mx); h = int(nr * ren - (ren - 1.2 * al) + 2 * my); pa = float(np.percentile(g, 85)); G = np.full((h, w), pa, np.uint8); M = {}
+    for i, r, x in o:
+        n, z = ws[i]; s0 = max(arr[n] - .3 * al, *(aba[q] for q in aba if aba[q] <= arr[n] + .3 * al), 0) if any(aba[q] <= arr[n] + .3 * al for q in aba) else max(0, arr[n] - .3 * al); s1 = min([aba[n] + .3 * al, g.shape[0]] + [arr[q] for q in arr if arr[q] >= aba[n] - .3 * al]); s1 = max(s1, aba[n]); s0 = min(s0, arr[n]); d = .16 * al
+        c = g[int(s0):int(s1), max(0, int(z[1] - d)):int(z[1] + z[3] + d)]; y = int(my + r * ren + al + s0 - pie_[n]); x_ = int(mx + x - min(d, z[1])); c = c[max(0, -y):]; y = max(0, y); c = c[:h - y, :w - x_]; v = G[y:y + c.shape[0], x_:x_ + c.shape[1]]; np.minimum(v, c, out=v)
+        if i in si: q = M.setdefault(r, [mx + x, my + r * ren + al + aba[n] - pie_[n] + .06 * al, 0]); q[2] = mx + x + z[3]
+    return G, [tuple(M[r]) for r in sorted(M)], e
+def tiempo_de_leer(es, ini=0.):     # un documento o un dibujo que dura muy poco le toma tiempo a la toma de al lado
+    dib = lambda x: not x['archivo'] and x.get('tipo') == 'dibujo'
     for k, x in enumerate(es):
-        if not x['archivo'] or x['archivo']['clase'] != 'documento': continue
+        if not dib(x) and (not x['archivo'] or x['archivo']['clase'] != 'documento'): continue
         for j, p, q in ((k + 1, 'hasta', 'desde'), (k - 1, 'desde', 'hasta')):
-            if not 0 <= j < len(es) or es[j]['archivo'] and es[j]['archivo']['clase'] == 'documento': continue
+            if not 0 <= j < len(es) or dib(es[j]) or es[j]['archivo'] and es[j]['archivo']['clase'] == 'documento': continue
             if j > k and es[j].get('personas'): continue     # la persona nombrada tiene que verse cuando la voz la nombra: su toma no se corre (Alderete, 29/12/2026)
-            f = LEER - (x['hasta'] - x['desde']); y = es[j]; d = min(f, y['hasta'] - max(y['desde'], ini) - RESTO)
+            f = (VER if dib(x) else LEER) - (x['hasta'] - x['desde']); y = es[j]; d = min(f, y['hasta'] - max(y['desde'], ini) - RESTO)
             if f > .05 and d > 0: x[p] += d if j > k else -d; y[q] = x[p]
+def a_tiempo(P, t0, seg):     # un dibujo termina siempre antes del corte y queda un momento entero a la vista: si no llega, todo se traza más rápido (Agus, 29/12/2026)
+    fin = max((a + e for _, a, e in P), default=0); lim = t0 + seg - min(.9, .35 * seg); i = t0 + .1
+    if fin <= lim: return P
+    k = (lim - i) / (fin - i); return [(q, i + (a - i) * k, e * k) for q, a, e in P]
 class Video:
     def __init__(s, c, bib=None):
         lee = lambda *p: json.load(open(os.path.join(c, *p), encoding='utf8')); s.c = c; s.a, s.voz, s.d = lee('archivo.json'), lee('audio', 'voz.json'), lee('armado.json'); s.DUR = round(s.voz['dura'] + 1.6, 2)
@@ -278,18 +311,26 @@ class Video:
             l = max(ren[:14], key=lambda l: np.median([z[4] for z in l])); mk = [(l[0][1], max(z[2] + z[4] for z in l), l[-1][1] + l[-1][3])]
         cerca = [l for l in ren if mk and abs(l[0][2] - mk[0][1]) < .35 * w] or ren; iz, de = (min(l[0][1] for l in cerca), max(l[-1][1] + l[-1][3] for l in cerca)) if cerca else (0, w); an = np.clip((de - iz) * 1.12, .35 * w, 1.1 * w); cx = (iz + de) / 2     # nunca corta un renglón a la derecha
         alto = lambda a: a * H / W; cy = np.mean([m[1] for m in mk]) + .07 * alto(an) if mk else alto(an) / 2
-        vb = (cx, max(cy, .32 * alto(an)), an); va = antes or (cx, vb[1] + .05 * alto(an), an * 1.12); e = W / an; X = lambda p, q: ((p - vb[0]) * e + W / 2, (q - vb[1]) * e + H / 2); t1 = next((a for z, a, _ in dich if mejor[0] > 1 and z == P[mejor[1]][0]), t0 + .5); t1 = min(max(t1, t0 + .3), t0 + max(.3, .3 * seg)); lar = sum(m[2] - m[0] for m in mk) or 1; du = min(max(.5, .38 * seg), t0 + .7 * seg - t1);     # termina de marcar con tiempo para leer
+        vb = (cx, max(cy, .32 * alto(an)), an); va = antes or (cx, vb[1] + .05 * alto(an), an * 1.12); e = W / an
+        le = [z[4] for l in ren for z in l if any(abs(m[1] - z[2] - z[4]) < .7 * z[4] for m in mk)]; gr = None
+        if le and (np.median(le) * e < LETRA or v.get('letra')): gr = agranda(g, R_, mk, min(LETRA_TOPE, LETRA_BIEN + 12 * max(0, v.get('letra', 1) - 1)))     # «letra» la pone Agus cuando avisa que no se lee
+        if gr: g, mk, e = gr; h, w = g.shape; an = W / e; vb = (w / 2, h / 2 + 95 / e, an); va = (w / 2, h / 2 + 95 / e, an * 1.05)     # el papel queda arriba del subtítulo
+        X = lambda p, q: ((p - vb[0]) * e + W / 2, (q - vb[1]) * e + H / 2); t1 = next((a for z, a, _ in dich if mejor[0] > 1 and z == P[mejor[1]][0]), t0 + .5); t1 = min(max(t1, t0 + .3), t0 + max(.3, .3 * seg)); lar = sum(m[2] - m[0] for m in mk) or 1; du = min(max(.5, .38 * seg), t0 + .7 * seg - t1);     # termina de marcar con tiempo para leer
         TT = []; q = t1
         for a, y, b in mk: d = du * (b - a) / lar; p0, p1 = X(a, y + 3), X(b, y + 3); TT.append(Trazo([p0, ((p0[0] + p1[0]) / 2, p0[1] + 4), (p1[0], p1[1] - 2)], q, q + d, 9, 2, 1.3, 9)); q += d
         def f(t, u, n, d):
             z = [va[j] + (vb[j] - va[j]) * float(suave(u / min(1., .4 * d))) for j in range(3)]; e = W / z[2]; b = W * 0 + 20
             y = DUO[cv2.warpAffine(g, np.float32([[e, 0, W / 2 - z[0] * e], [0, e, H / 2 - z[1] * e]]), (W, H), flags=cv2.INTER_AREA if e < 1 else cv2.INTER_CUBIC, borderValue=b)]; return tinta(y, TT, t, ACENTO)
-        return f, vb
+        return f, None if gr else vb
     def dibujo(s, k, x, t0, seg):
         d = s.d['dibujos'].get(str(k), {'trazos': [], 'textos': []}); fin = max(.8, min(seg * .72, 5.)); L_ = [np.ptp(np.array(t['puntos'], float), axis=0).sum() + 60 for t in d['trazos']]; tx = [90 * len(t['texto']) for t in d['textos']]; tot = sum(L_) or 1; t = t0 + .1; C, A = [], []; fin *= .5 if tx else 1
-        for q, l in zip(d['trazos'], L_): e = fin * l / tot; (A if q['rojo'] else C).append(Trazo(np.clip(np.array(q['puntos'], float), [40, 60], [1880, 850]), t, t + e * .92, 11, 5, 1.4, 6)); t += e
+        P = []     # primero el horario de cada trazo y de cada palabra; después se dibuja
+        for q, l in zip(d['trazos'], L_): e = fin * l / tot; P.append((q, t, e)); t += e
         for q, l in zip(d['textos'], tx):     # cada palabra se escribe cuando la voz la dice
-            p = norma(q['texto'].split()[0]) if q['texto'].split() else ''; t = max(t, next((a - .1 for b in s.voz['bloques'] for z, a, _ in b['palabras'] if t0 - .3 <= a < t0 + seg and norma(z) == p), t)); e = min(.7, max(.35, l / 900)); al = float(np.clip(q['alto'], 80, 320)); xx = float(np.clip(q['x'], 80, 1700)); (A if q['rojo'] else C).extend(a_mano(q['texto'], xx, float(np.clip(q['y'], 80, 820 - al)), al, t, e, w=int(np.clip(al / 13, 9, 22)), centro=False, tope=1860 - xx)); t += e
+            p = norma(q['texto'].split()[0]) if q['texto'].split() else ''; t = max(t, next((a - .1 for b in s.voz['bloques'] for z, a, _ in b['palabras'] if t0 - .3 <= a < t0 + seg and norma(z) == p), t)); e = min(.7, max(.35, l / 900)); P.append((q, t, e)); t += e
+        for q, a, e in a_tiempo(P, t0, seg):
+            if 'puntos' in q: (A if q['rojo'] else C).append(Trazo(np.clip(np.array(q['puntos'], float), [40, 60], [1880, 850]), a, a + e * .92, 11, 5, 1.4, 6)); continue
+            al = float(np.clip(q['alto'], 80, 320)); xx = float(np.clip(q['x'], 80, 1700)); (A if q['rojo'] else C).extend(a_mano(q['texto'], xx, float(np.clip(q['y'], 80, 820 - al)), al, a, e, w=int(np.clip(al / 13, 9, 22)), centro=False, tope=1860 - xx))
         s.y = max(s.y, 795); l = [s.linea(t0 - .1, min(1.5, seg * .6), 800 + (k * 37) % 40)]     # por debajo del dibujo, sin cruzarlo
         return lambda t, u, n, d: tinta(tinta(tinta(PAPEL.copy(), l, t, ACENTO), C, t), A, t, ACENTO)
     def collage(s, k, x, v, t0, seg):     # la foto pegada como papel recortado sobre el rojo, quieta

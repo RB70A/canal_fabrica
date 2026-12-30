@@ -96,6 +96,15 @@ class Pruebas(unittest.TestCase):
     def test_documento_se_llega_a_leer(self):
         import armado as m
         D,F=dict(clase='documento'),dict(clase='foto');es=[dict(desde=0.,hasta=3.,archivo=F),dict(desde=3.,hasta=4.,archivo=D),dict(desde=4.,hasta=8.,archivo=F)];m.tiempo_de_leer(es);self.assertEqual([(round(x['desde'],1),round(x['hasta'],1)) for x in es],[(0.,3.),(3.,5.4),(5.4,8.)])
+    def test_cita_se_agranda(self):     # un renglón largo de letra chica: se parte y la frase marcada queda completa (Agus, 29/12/2026)
+        import armado as m
+        R=[[[f'palabra{i}',20+i*105,30,95,19] for i in range(20)]];g=np.full((80,2150),240,np.uint8);[g.__setitem__((slice(32,48),slice(z[1],z[1]+z[3])),20) for z in R[0]];mk=[(R[0][8][1],49,R[0][12][1]+95)]
+        G,M,e=m.agranda(g,R,mk);self.assertGreaterEqual(19*e,m.LETRA_BIEN-1);self.assertLessEqual(G.shape[1]*e,1780);self.assertLessEqual(G.shape[0]*e,700);self.assertGreater(len(M),0);self.assertAlmostEqual(sum(x1-x0 for x0,_,x1 in M),5*95+10*(5-len(M)),delta=1);self.assertIsNone(m.agranda(g,R,[(0,900,50)]))
+        for x0,y,x1 in M: self.assertLess(G[int(y-12),int((x0+x1)/2)-60:int((x0+x1)/2)+60].min(),60)     # arriba de cada marca hay letra
+    def test_dibujo_termina_antes_del_corte(self):
+        import armado as m
+        P=[('a',10.1,.8),('b',11.2,.7)];q=m.a_tiempo(P,10.,1.6);self.assertLessEqual(max(a+e for _,a,e in q),10+1.6*.65+1e-6);self.assertGreaterEqual(q[0][1],10.);self.assertEqual(m.a_tiempo(P,10.,6.),P)
+        F=dict(clase='foto');es=[dict(desde=0.,hasta=4.,archivo=F),dict(desde=4.,hasta=5.6,archivo=None,tipo='dibujo'),dict(desde=5.6,hasta=9.,archivo=F)];m.tiempo_de_leer(es);self.assertEqual([round(x['hasta'],1) for x in es],[4.,6.2,9.])
     def test_personas(self):     # nombradas juntas: recortadas juntas; la que no tiene foto libre queda con su nombre
         self.hay={'Ana Ruiz':[pagina('Ana Ruiz')],'Leo Paz':[]};self.otra=lambda e:dict(personas=[dict(nombre='Ana Ruiz',fotos=[dict(numero=1,x0=0,y0=0,x1=500,y1=1000)],cuadros=[])]) if e is a.E_PERSONAS else dict(ingles=[],castellano=[]) if e is a.E_TEMAS else {}
         r=self.arma([esc('collage',personas=['Ana Ruiz','Leo Paz'])],lambda k,t:dict(escena=k,opciones=[],motivo='no',otras_busquedas=[]));x=r['escenas'][0]['archivo'];self.assertEqual((x['clase'],[(y['nombre'],bool(y['ruta'])) for y in x['retratos']]),('personas',[('Ana Ruiz',True),('Leo Paz',False)]));self.assertEqual(a.cv2.imread(self.t.name+'/'+x['ruta']).shape[:2],(900,600));self.assertEqual(len(a.filas(r)),1)
@@ -149,7 +158,14 @@ class Pruebas(unittest.TestCase):
         ep=a.anos(dict(desde=2000,hasta=2000));f=lambda x,t='',**k:dict(fecha=x,titulo=t,**k)
         self.assertEqual(ep,(1990,2010));self.assertEqual([a.en_rango(f(x),ep) for x in('1946','1989-12-31','1990-01-01','circa 1999','2010','2011','')],[False,False,True,True,True,False,False]);self.assertTrue(a.en_rango(f('1946'),None))
         self.assertEqual(a.fuera(dict(epoca=dict(desde=2000,hasta=2000),portada=None,escenas=[dict(archivo=f('1946',clase='foto')),dict(archivo=f('',clase='foto',nombre='Ana')),dict(archivo=f('2001',clase='filmacion')),dict(archivo=None)])),[0])
-        self.assertEqual([a.subida(f'https://www.flickr.com/photos/x/{n}') for n in(3000000000,60000000000)],['subida a Flickr hacia 2008',''])
+        self.assertEqual([a.subida(f'https://www.flickr.com/photos/x/{n}') for n in(3000000000,49750000000,60000000000)],['subida a Flickr hacia 2008','subida a Flickr hacia 2020',''])
+    def test_otras_bibliotecas(self):     # Wikimedia no puede ser lo único: primero las demás, y el buscador general al final (Agus, 29/12/2026)
+        h='<img data-src="/media/djmediatools/cache/320x240-crop-90-images_202612_acto.jpg" alt="Acto del Presidente en el Sal&oacute;n Blanco" class="x"><img data-src="/media/djmediatools/cache/320x240-crop-90-images_202612_acto.jpg" alt="President Blanco">'.encode()
+        r=a.casa_rosada('salón blanco','foto',lambda u:h,(2016,2036));self.assertEqual([(x['url'],x['fecha'],x['licencia']) for x in r],[('https://www.casarosada.gob.ar/images/202612/acto.jpg','2026-12','CC BY 2.5 AR')]);self.assertEqual((a.casa_rosada('gaucho','foto',lambda u:h),a.casa_rosada('salón blanco','foto',lambda u:h,(1990,2010))),([],[]))
+        u=[];l=lambda x:u.append(x) or json.dumps(dict(response=dict(docs=[dict(identifier='mf',title='Martín Fierro',date='1894-01-01',creator=['Hernández'])]))).encode();self.assertEqual(a.libros('grabado Martín Fierro','foto',l)[0]['fecha'],'1894-01-01');self.assertIn('NOT_IN_COPYRIGHT',u[0]);self.assertNotIn('grabado',u[0]);self.assertEqual(a.libros('Martín Fierro','foto',l,(2006,2036)),[])
+        o=[];f=lambda n,k:lambda q,t,red,ep=None:o.append(n) or [dict(id=f'{n}{i}',titulo=n+'abcd'[i],enlace='e',clase='foto') for i in range(k)]
+        from unittest import mock
+        with mock.patch.multiple(a,aca=f('aca',1),casa_rosada=f('cr',1),openverse=f('ov',4),libros=f('li',0),internet_archive=f('ia',0),general=f('ge',1)),mock.patch.object(a.claves,'clave',lambda n:'x'): a.busca(['q'],'foto',a.baja);self.assertEqual(o,['aca','cr','ov','aca','ia'])
     def test_medios(self):
         self.assertEqual([a.cita_medio(t) for t in('Fragmento Telenoche | Canal 13 | 2002','Telenoche','Charla 2002')],[('(Telenoche, 2002)','2002'),('',''),('','')])
         red=lambda u:a.json.dumps(dict(response=dict(docs=[dict(identifier='x',title='Telenoche 2002'),dict(identifier='y',title='Telenoche 2015')])));self.assertEqual([c['cita'] for c in a.medios(red,(1990,2010))],['(Telenoche, 2002)']);self.assertEqual(a.medios(red,None),[])

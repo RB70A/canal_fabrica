@@ -1,0 +1,149 @@
+{
+ "archivo": "Quién le paga al científico.md",
+ "tipo": "guion",
+ "autor": "sistema",
+ "huella": "c49811e5196cab88",
+ "vueltas": [
+  {
+   "marcas": [
+    {
+     "regla": 14,
+     "frase": "En 2003 el CONICET echó a una investigadora a la que cuestionaba por plagio, y años después la Justicia cambió esa expulsión por 30 días de suspensión.",
+     "marca": "arranca con saludo, presentación o fecha"
+    }
+   ],
+   "preguntas": [
+    {
+     "numero": 1,
+     "falla": false,
+     "motivo": "Las frases aportan un dato, un ejemplo o una opinión concreta."
+    },
+    {
+     "numero": 2,
+     "falla": true,
+     "motivo": "En el anteúltimo párrafo, el respeto a quienes ya están adentro se justifica con los concursos ganados y no cumplidos, que afectan a quienes todavía esperan entrar."
+    },
+    {
+     "numero": 3,
+     "falla": false,
+     "motivo": "Las comparaciones cotidianas (la escuela y el taller) se usan dos veces y la enumeración de tres una sola; las preguntas con respuesta son parte del estilo narrado."
+    },
+    {
+     "numero": 4,
+     "falla": false,
+     "motivo": "El cierre avanza: suma el caso de los 272 seleccionados y la posibilidad de que el CONICET tenga que competir por ellos."
+    },
+    {
+     "numero": 5,
+     "falla": false,
+     "motivo": "No hay fragmentos sueltos puestos solo para generar drama."
+    }
+   ],
+   "fallas": [
+    {
+     "regla": 14,
+     "frase": "En 2003 el CONICET echó a una investigadora a la que cuestionaba por plagio, y años después la Justicia cambió esa expulsión por 30 días de suspensión [1].",
+     "motivo": "La narración abre con una fecha y un relato de antecedentes, y el contraste que engancha recién aparece al final de la oración.",
+     "reescritura": "¿Cómo una expulsión por una acusación de plagio termina en 30 días de suspensión? Le pasó a una investigadora que el CONICET echó en 2003, y el cambio lo hizo la Justicia años después [1].",
+     "aplicada": "sí"
+    },
+    {
+     "regla": 4,
+     "frase": "Y que el cambio sea gradual, respetando a quienes ya están adentro, porque un concurso que se gana y después no se cumple tampoco le sirve a nadie.",
+     "motivo": "El motivo que se da habla de concursos ganados y no cumplidos, que no explica por qué respetar a quienes ya están adentro.",
+     "reescritura": "Y que el cambio sea gradual, respetando a quienes ya están adentro y también a quienes ganaron un concurso y esperan entrar, porque un concurso que se gana y después no se cumple tampoco le sirve a nadie.",
+     "aplicada": "sí"
+    }
+   ],
+   "consumo": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5382,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 2459
+   }
+  },
+  {
+   "marcas": [],
+   "preguntas": [
+    {
+     "numero": 1,
+     "falla": false,
+     "motivo": "Las frases aportan un dato, un ejemplo o una opinión concreta."
+    },
+    {
+     "numero": 2,
+     "falla": true,
+     "motivo": "El paso del conteo de fraudes al presupuesto se arma con un «en cambio» que contrapone dos temas sin relación lógica directa."
+    },
+    {
+     "numero": 3,
+     "falla": false,
+     "motivo": "Las preguntas con respuesta son parte del estilo narrado, y no hay otra figura repetida más de dos veces."
+    },
+    {
+     "numero": 4,
+     "falla": false,
+     "motivo": "El cierre suma una implicancia: con el subsidio atado al proyecto, el CONICET tendría que competir por los investigadores."
+    },
+    {
+     "numero": 5,
+     "falla": false,
+     "motivo": "No hay fragmentos sueltos puestos solo para generar drama; «Hay.» contesta la pregunta anterior."
+    }
+   ],
+   "fallas": [
+    {
+     "regla": 4,
+     "frase": "La plata, en cambio, se puede seguir mejor.",
+     "motivo": "El «en cambio» enlaza la falta de cifras sobre fraude con el reparto del presupuesto, que son temas distintos.",
+     "reescritura": "Ahora miremos la plata.",
+     "aplicada": "sí"
+    }
+   ],
+   "consumo": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 2560,
+    "cache_read_input_tokens": 2779,
+    "output_tokens": 2262
+   }
+  },
+  {
+   "marcas": [],
+   "preguntas": [
+    {
+     "numero": 1,
+     "falla": false,
+     "motivo": "Las frases aportan un dato, una comparación o una postura concreta."
+    },
+    {
+     "numero": 2,
+     "falla": false,
+     "motivo": "Las ideas se encadenan con una relación reconocible: el caso, los controles, la magnitud del fraude, la plata y la alternativa de subsidios."
+    },
+    {
+     "numero": 3,
+     "falla": false,
+     "motivo": "Las comparaciones cotidianas aparecen dos veces, y preguntar y contestar es parte del estilo narrado."
+    },
+    {
+     "numero": 4,
+     "falla": false,
+     "motivo": "El cierre avanza: lleva la propuesta a los 272 seleccionados y plantea que el CONICET tendría que competir por ellos."
+    },
+    {
+     "numero": 5,
+     "falla": false,
+     "motivo": "No hay fragmentos sueltos puestos solo para generar drama. \"Hay.\" contesta la pregunta anterior."
+    }
+   ],
+   "fallas": [],
+   "consumo": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 2551,
+    "cache_read_input_tokens": 2779,
+    "output_tokens": 2231
+   }
+  }
+ ],
+ "resultado": "pasa"
+}

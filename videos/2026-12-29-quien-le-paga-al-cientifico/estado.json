@@ -1,0 +1,311 @@
+{
+ "video": "2026-12-29-quien-le-paga-al-cientifico",
+ "estado": "frenado",
+ "idea": "ideas/Idea conicet sistema de grants americano.md",
+ "aclaracion": "",
+ "guion": "guiones/guiones/Quién le paga al científico.md",
+ "canal": "Principal",
+ "guia_guion": "01-archivo-rojo-lapiz",
+ "autor": "sistema",
+ "huella_sistema": "a256d9f7d975a9d2",
+ "ortografia": {
+  "huella": "8083d4e08fd4d776",
+  "cambios": [],
+  "dejados": []
+ },
+ "control_escritura": {
+  "guion": {
+   "resultado": "pasa",
+   "huella": "c49811e5196cab88"
+  }
+ },
+ "verificacion": {
+  "huella": "a256d9f7d975a9d2",
+  "fecha": "2026-12-29",
+  "afirmaciones": [
+   {
+    "frase": "¿Cómo una expulsión por una acusación de plagio termina en 30 días de suspensión?",
+    "fuentes": [
+     1
+    ],
+    "estado": "confirmada",
+    "motivo": "Diario Judicial cuenta que la Sala II redujo a 30 días de suspensión una exoneración dispuesta por una acusación de plagio."
+   },
+   {
+    "frase": "Le pasó a una investigadora que el CONICET echó en 2003, y el cambio lo hizo la Justicia años después [1].",
+    "fuentes": [
+     1
+    ],
+    "estado": "confirmada",
+    "motivo": "La nota dice que el CONICET la exoneró el 4 de diciembre de 2003 y que la Cámara cambió luego la sanción, con noticia publicada en 2007."
+   },
+   {
+    "frase": "Seguro te acordás del compañero que copiaba el trabajo práctico en la escuela. La maestra se daba cuenta, le ponía un uno y el asunto se terminaba esa misma semana.",
+    "fuentes": [],
+    "estado": "sabida",
+    "motivo": "Es un recuerdo dirigido al que mira y no aporta un dato a verificar."
+   },
+   {
+    "frase": "¿Por qué con un sueldo público cuesta tanto más?",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es una pregunta que plantea la valoración del autor."
+   },
+   {
+    "frase": "El informe discutido era del período 1997 y 1998, la expulsión llegó en diciembre de 2003 y la noticia del fallo se publicó en agosto de 2007 [1].",
+    "fuentes": [
+     1
+    ],
+    "estado": "confirmada",
+    "motivo": "La nota da el informe 1997/1998, la exoneración del 4 de diciembre de 2003 y su publicación el 22 de agosto de 2007."
+   },
+   {
+    "frase": "Ella negaba haber presentado esos trabajos como parte del informe, y la mayoría de la Cámara encontró \"una razonable duda\" [1].",
+    "fuentes": [
+     1
+    ],
+    "estado": "confirmada",
+    "motivo": "La nota recoge esa negativa y la \"razonable duda\" sobre las circunstancias de la presentación del informe."
+   },
+   {
+    "frase": "Para esos jueces pudo ser un informe descuidado y negligente, una falta que no alcanzaba para echarla, aunque una jueza votó en contra [1].",
+    "fuentes": [
+     1
+    ],
+    "estado": "confirmada",
+    "motivo": "La nota habla de una \"descuidada y negligente confección\", distinta del plagio, y de la disidencia de la jueza Garzón de Conte Grand."
+   },
+   {
+    "frase": "O sea que ni siquiera quedó probado el plagio, y para llegar a esa respuesta hizo falta casi una década.",
+    "fuentes": [
+     1
+    ],
+    "estado": "confirmada",
+    "motivo": "Se desprende de la duda razonable que señaló la Cámara y de las fechas de la nota (informe 1997/1998, fallo publicado en 2007)."
+   },
+   {
+    "frase": "Por ley, el investigador del CONICET es personal permanente del Estado, y su estabilidad depende solo de que haga sus tareas y cumpla sus obligaciones [2].",
+    "fuentes": [
+     2
+    ],
+    "estado": "confirmada",
+    "motivo": "La Ley 20.464 lo considera personal permanente (art. 5) y condiciona la estabilidad exclusivamente a sus tareas y obligaciones (art. 18 a)."
+   },
+   {
+    "frase": "¿Hay controles? Hay. Si le rechazan dos informes seguidos, una comisión especial estudia el caso y el Directorio decide si se queda; si se queda y le rechazan el siguiente, sale automáticamente [2].",
+    "fuentes": [
+     2
+    ],
+    "estado": "confirmada",
+    "motivo": "El art. 40 prevé ese procedimiento ante dos informes \"No Aceptables\" consecutivos y la separación automática si el siguiente también lo es."
+   },
+   {
+    "frase": "Como la mayoría de las categorías informa cada dos años [3], ese camino puede llevar unos seis.",
+    "fuentes": [
+     3,
+     2
+    ],
+    "estado": "confirmada",
+    "motivo": "El art. 33 c fija informe anual solo para la clase Asistente y bienal para las demás, por lo que tres informes bienales suman unos seis años."
+   },
+   {
+    "frase": "¿Y cuánto fraude hay? Con lo que se conoce, nadie puede dar una cifra seria.",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es un juicio del autor sobre lo que permiten concluir los datos disponibles, sin cifra ni hecho atribuido."
+   },
+   {
+    "frase": "Un proyecto independiente revisó el catálogo público del CONICET, con 290.534 trabajos, y marcó 27 como retractados, es decir, retirados de la publicación [4].",
+    "fuentes": [
+     4
+    ],
+    "estado": "confirmada",
+    "motivo": "El sitio, que se presenta como independiente y toma CONICET Digital, informa 290.534 trabajos y 27 retirados de la publicación."
+   },
+   {
+    "frase": "Es uno cada diez mil, más o menos",
+    "fuentes": [
+     4
+    ],
+    "estado": "confirmada",
+    "motivo": "27 sobre 290.534 es aproximadamente 0,93 cada 10.000."
+   },
+   {
+    "frase": "y una retractación también puede deberse a un error honesto.",
+    "fuentes": [],
+    "estado": "sabida",
+    "motivo": "Es de conocimiento general que un trabajo puede retirarse por un error sin mala fe; la fuente 4 no lo menciona."
+   },
+   {
+    "frase": "Según un análisis publicado en Perfil, en 2025 el 96% del presupuesto del CONICET se fue en salarios y becas, y quedó menos del 4% para todo lo demás [5].",
+    "fuentes": [
+     5
+    ],
+    "estado": "confirmada",
+    "motivo": "El análisis de Coluccio Leskow da 96,11% para salarios y estipendios en 2025 y 3,89% para el resto."
+   },
+   {
+    "frase": "Imaginate un taller que paga a todos sus mecánicos y casi no tiene con qué comprar repuestos.",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es una analogía ilustrativa del autor."
+   },
+   {
+    "frase": "En Estados Unidos, buena parte de la ciencia pública funciona con \"grants\", subsidios que se ganan proyecto por proyecto.",
+    "fuentes": [
+     6
+    ],
+    "estado": "sabida",
+    "motivo": "El sistema estadounidense de subsidios por proyecto es ampliamente conocido y no está en discusión."
+   },
+   {
+    "frase": "En la Fundación Nacional de Ciencias, por ejemplo, cada propuesta la leen normalmente entre tres y diez personas de afuera, y el que se presentó recibe copia de esas evaluaciones, sin los nombres [6].",
+    "fuentes": [
+     6
+    ],
+    "estado": "confirmada",
+    "motivo": "La guía de la NSF dice que usualmente evalúan entre tres y diez personas externas y que se envían copias sin datos que identifiquen al evaluador."
+   },
+   {
+    "frase": "¿Y si alguien hace trampa? Un asistente científico de una universidad del estado de Washington falsificó archivos de ADN en una investigación pagada con un subsidio federal.",
+    "fuentes": [
+     7
+    ],
+    "estado": "confirmada",
+    "motivo": "La ORI concluyó que Ryan Evanoff, asistente científico de Washington State University, falsificó y/o fabricó seis archivos de secuencias de ADN en una investigación con subsidio de los NIH."
+   },
+   {
+    "frase": "En 2025 quedó excluido por tres años de los fondos y contratos federales, y no discutió la medida [7].",
+    "fuentes": [
+     7
+    ],
+    "estado": "confirmada",
+    "motivo": "La ORI informa la exclusión por tres años desde el 16 de junio de 2025, no impugnada."
+   },
+   {
+    "frase": "Es un caso distinto del argentino, porque ahí la falta quedó establecida, pero muestra una herramienta concreta: cortar el acceso a la plata pública, trabaje donde trabaje.",
+    "fuentes": [
+     7
+    ],
+    "estado": "confirmada",
+    "motivo": "La ORI dio por probada la falta y la exclusión alcanza las transacciones federales de la persona, no solo un empleo."
+   },
+   {
+    "frase": "Ahora, ese sistema también tiene su precio. En el último año fiscal, los institutos de salud de Estados Unidos financiaron apenas el 13% de los pedidos [8].",
+    "fuentes": [
+     8
+    ],
+    "estado": "no_confirmada",
+    "motivo": "STAT, en abril de 2026, habla del año fiscal anterior a esa fecha (presumiblemente 2025), pero al 29/12/2026 el último año fiscal es 2026, que cerró en septiembre; hay que decir \"en 2025\" o \"en el año fiscal anterior a abril de 2026\"."
+   },
+   {
+    "frase": "Y en una encuesta a casi mil investigadores con esos fondos, el 41% dijo que había cambiado sus prioridades para alinearse con el gobierno [8].",
+    "fuentes": [
+     8
+    ],
+    "estado": "confirmada",
+    "motivo": "STAT informa una encuesta a 989 investigadores financiados por los NIH, de los cuales el 41% cambió prioridades para alinearse con el gobierno."
+   },
+   {
+    "frase": "El que reparte la plata sigue teniendo poder, aunque haya concurso.",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es la conclusión valorativa del autor."
+   },
+   {
+    "frase": "¿Se podría hacer algo así en la Argentina? Lo curioso es que ya lo teníamos.",
+    "fuentes": [
+     9,
+     10
+    ],
+    "estado": "confirmada",
+    "motivo": "Las fuentes 9 y 10 muestran que hubo en la Argentina un fondo con subsidios por proyecto (FONCyT y sus PICT)."
+   },
+   {
+    "frase": "Desde 1997 funciona una agencia, separada del CONICET, con un fondo para la investigación científica [9].",
+    "fuentes": [
+     9
+    ],
+    "estado": "confirmada",
+    "motivo": "La página dice que la Agencia empezó a funcionar el 20 de mayo de 1997 con el FONCyT y que es un organismo descentralizado y autárquico, aunque no menciona al CONICET."
+   },
+   {
+    "frase": "Sus subsidios más conocidos, los PICT, iban a proyectos de dos o cuatro años, y se podían presentar investigadores de instituciones públicas o privadas sin fines de lucro [10].",
+    "fuentes": [
+     10
+    ],
+    "estado": "confirmada",
+    "motivo": "La convocatoria PICT 2023 fija proyectos de 2 o 4 años para investigadores de instituciones públicas o privadas sin fines de lucro."
+   },
+   {
+    "frase": "En diciembre de 2025 la Agencia dio de baja las convocatorias 2022 y 2023. El motivo oficial era que ese modelo \"diluía los recursos en una multiplicidad de proyectos\"",
+    "fuentes": [
+     11
+    ],
+    "estado": "confirmada",
+    "motivo": "Prensared informa la baja de PICT 2022 y 2023 y reproduce textualmente esa frase del comunicado de la Agencia."
+   },
+   {
+    "frase": "la red de institutos científicos respondió que la de 2022 ya estaba adjudicada [11].",
+    "fuentes": [
+     11
+    ],
+    "estado": "confirmada",
+    "motivo": "El comunicado de RAICYT citado por Prensared dice \"PICT 2022 (ya adjudicados)\"."
+   },
+   {
+    "frase": "En su lugar se anunció otro programa, orientado a salud, agroindustria, energía y minería [12].",
+    "fuentes": [
+     12
+    ],
+    "estado": "confirmada",
+    "motivo": "Agencia CTyS informa el programa Apoyo a la Investigación Científica en reemplazo de los PICT, para salud, agroindustria, energía y minería."
+   },
+   {
+    "frase": "Mi opinión es que el camino empieza por separar dos cosas que hoy están pegadas: el sueldo de la persona y la plata del proyecto. Que el proyecto compita, que los fundamentos de cada decisión sean públicos y que el que falsifica pierda el acceso a los fondos, con derecho a defenderse.",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es una propuesta declarada como opinión del autor."
+   },
+   {
+    "frase": "Y que el cambio sea gradual, respetando a quienes ya están adentro y también a quienes ganaron un concurso y esperan entrar, porque un concurso que se gana y después no se cumple tampoco le sirve a nadie.",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es una recomendación y una valoración del autor."
+   },
+   {
+    "frase": "De eso saben bastante los 272 seleccionados del concurso de 2022 del CONICET que, según el reclamo que llegó al Senado, todavía esperan su nombramiento [13].",
+    "fuentes": [
+     13
+    ],
+    "estado": "confirmada",
+    "motivo": "Rosario Plus da 272 pendientes de 2022, y Parlamentario confirma que el proyecto de De Pedro en el Senado usa esa cifra."
+   },
+   {
+    "frase": "Hoy dependen de que un solo organismo les abra la puerta.",
+    "fuentes": [
+     13
+    ],
+    "estado": "confirmada",
+    "motivo": "Repite lo ya establecido: son seleccionados en un concurso del CONICET que esperan que ese sistema efectivice su ingreso."
+   },
+   {
+    "frase": "Si el subsidio viajara con el proyecto, podrían golpear también la de una universidad, un hospital o una empresa, y el CONICET tendría que competir por ellos.",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es una hipótesis del autor sobre un sistema propuesto."
+   }
+  ]
+ },
+ "estado_anterior": "guion",
+ "frenado_por": "verificar",
+ "motivo": "1 frase sin fuente",
+ "pospuesto": true,
+ "decisiones": [
+  {
+   "fecha": "2026-12-29T22:04",
+   "quien": "Agus",
+   "que": "posponer"
+  }
+ ]
+}

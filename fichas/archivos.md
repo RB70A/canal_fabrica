@@ -44,6 +44,19 @@ Todos son gratis, sin cuenta y con licencia que permite usarlos en videos que ga
 | Gobierno de Estados Unidos | ia | FedFlix | filmacion | Películas oficiales: salud, justicia, plata, trabajo, tecnología | 1930 a 2005 |
 | Archivos Nacionales de Estados Unidos | ia | newsandpublicaffairs_nara | filmacion | Guerra, diplomacia, América Latina | 1930 a 1980 |
 
+## Orden de la búsqueda
+Cambiado el 29/12/2026, a pedido de Agus: Wikimedia no puede ser lo único.
+1. Los archivos de la tabla que Claude eligió para la escena.
+2. Fotos argentinas de Wikimedia, con las palabras de la escena.
+3. **Casa Rosada:** unas 300 fotos oficiales recientes, licencia CC BY 2.5 AR.
+4. **Flickr,** a través de Openverse, con las licencias que permiten ganar plata.
+5. **Libros viejos** de Internet Archive: portadas anteriores a 1930, para temas de esa época y personajes ficticios.
+6. El buscador general de Wikimedia, solo si falta. Es el que contesta «ocupado».
+
+Google y Bing no se pueden usar: Google no acepta clientes nuevos y cierra el 1/1/2027, y Bing cerró el 11/8/2025. Además, un buscador muestra fotos con dueño.
+
+Faltan Pexels y Pixabay, para filmaciones de objetos comunes. Son gratis, pero la cuenta la abre Agus.
+
 ## Archivo de medios
 Aprobado por Agus el 28/12/2026. No tiene licencia libre: va en tomas cortas y siempre citado en pantalla.
 - **Solo:** el programa busca en Internet Archive programas de la televisión argentina de los años del tema.

@@ -1,6 +1,6 @@
 {
  "video": "2026-12-28-el-peaje-para-usar-el-martin-fierro",
- "estado": "audio",
+ "estado": "escenas",
  "idea": "Idea guion dominio público pagante.md",
  "aclaracion": "",
  "guion": "guiones/guiones/El peaje para usar el Martín Fierro.md",
@@ -261,6 +261,48 @@
    "fecha": "2026-12-29T19:36",
    "quien": "Agus",
    "que": "frenar el video: primero la fábrica. La voz queda hecha"
+  },
+  {
+   "fecha": "2026-12-29T19:58",
+   "quien": "Agus",
+   "que": "retomar el video con el guion aprobado, por chat"
+  },
+  {
+   "fecha": "2026-12-29T22:16",
+   "quien": "Agus",
+   "que": "videorehacer",
+   "cambios": [
+    {
+     "minuto": "0:19",
+     "escena": 5,
+     "texto": "el dibujo queda cortado y no se termina de ver completo."
+    },
+    {
+     "minuto": "1:29",
+     "escena": 26,
+     "texto": "el dibujo hablando del sector cultural se corta al medio y no se ve completo."
+    },
+    {
+     "minuto": "2:33",
+     "escena": 45,
+     "texto": "el recorte de esa escena es muy chico para verlo, encontrar la manera de que se lea bien cuando se lo subraya."
+    },
+    {
+     "minuto": "2:56",
+     "escena": 52,
+     "texto": "el recorte de la cita es demasiado chico como para leerse, pero esta en un solo renglón, podes cortar la captura a la mitad y poner una encima de la otra para que se pueda ver mas grande y se pueda leer."
+    },
+    {
+     "minuto": "3:26",
+     "escena": 60,
+     "texto": "mismo problema que el anterior, no se puede leer bien la cita que es subrayada."
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-29T22:24",
+   "quien": "Agus",
+   "que": "por chat: arreglar las citas y los dibujos en el programa; esas cinco escenas quedan con la misma cita o el mismo dibujo"
   }
  ],
  "ortografia": {
@@ -334,5 +376,12 @@
   "dura": 243.23,
   "escuchar": 0
  },
- "pospuesto": true
+ "pospuesto": false,
+ "escenas": {
+  "huella": "014fb0e641017341",
+  "cuantas": 72,
+  "flojas": 0
+ },
+ "nota_imagenes": "No encontré imágenes para todo: 21% del tiempo va con dibujos o frases, más de lo que pediste. Están en 0:02, 0:19, 0:22, 0:57, 1:25, 1:28, 1:39, 2:07, 2:21, 2:43, 2:49, 3:11, 3:20, 3:39, 3:59",
+ "solo": []
 }

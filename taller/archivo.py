@@ -15,8 +15,13 @@ CON_ARCHIVO = ('foto', 'filmacion', 'documento', 'collage')
 MIRAN, POR_ESCENA, POR_TANDA, VUELTAS, ANCHO_MIN = 3, 6, 12, 2, 900     # pocas opciones, muchas escenas por llamada y dos vueltas: así gasta poco (Agus, 28/12/2026)
 
 # ---- red: uno o dos pedidos por sitio a la vez, con pausa; si el sitio dice basta, espera
-_sitios, _cerrojo, PAUSA = {}, threading.Lock(), {'upload.wikimedia.org': 1., 'commons.wikimedia.org': .8, 'archive.org': .3}
+_sitios, _cerrojo, PAUSA = {}, threading.Lock(), {'upload.wikimedia.org': 1., 'commons.wikimedia.org': .8, 'archive.org': .3, 'api.openverse.org': .7}
 BASE = dict(PAUSA); A_LA_VEZ = {'archive.org': 2}     # el buscador de Commons corta si se le pide más de uno por segundo
+POR_WINDOWS = ('www.casarosada.gob.ar',)     # su certificado viene incompleto: Windows lo completa y lo verifica igual; Python no sabe
+def con_windows(u, tope):
+    r = subprocess.run([r'C:\Windows\System32\curl.exe', '-sSf', '-m', '40', '--proto', '=https', '--max-filesize', str(tope), '-A', UA['User-Agent'], u], capture_output=True, creationflags=0x08000000)
+    if r.returncode: raise OSError(f"{up.urlsplit(u).hostname}: {r.stderr.decode('utf8', 'replace').strip()[:100]}")
+    return r.stdout
 def baja(u, tope=80_000_000):
     h = up.urlsplit(u).hostname or ''
     if not u.startswith('https://'): raise OSError('enlace no seguro')
@@ -25,7 +30,9 @@ def baja(u, tope=80_000_000):
         with s[0]:
             time.sleep(max(0, s[1] + PAUSA.get(h, 1.) - time.time()))
             try:
-                with ur.urlopen(ur.Request(u, headers=claves.cabeceras(h, UA)), timeout=40) as r: b = r.read(tope + 1)
+                if h in POR_WINDOWS: b = con_windows(u, tope)
+                else:
+                    with ur.urlopen(ur.Request(u, headers=claves.cabeceras(h, UA)), timeout=40) as r: b = r.read(tope + 1)
                 s[1] = time.time()
                 if h in PAUSA: PAUSA[h] = max(BASE.get(h, 1.), .8 * PAUSA[h])     # si responde bien, de a poco vuelve a su ritmo
                 if len(b) > tope: raise OSError('archivo demasiado grande')
@@ -80,13 +87,13 @@ def surtido(cs):     # de una misma tanda (Acto 01, Acto 02...), una sola
     o = {}
     for c in cs: o.setdefault(junto(re.sub(r'[\d()]+', '', c['titulo'])), c)
     return list(o.values())
-def por_tema(cat, q, red, ep=None):     # el tema argentino con las palabras de la escena; si trae poco, el tema solo
+def por_tema(cat, q, red, ep=None):     # el tema argentino con las palabras de la escena. Sin palabras trae cualquier cosa del tema: eso va recién al final de busca
     o = commons(q, 'foto', red, '', ep, cat)
-    if len(o) < 4: o += [c for c in commons('', 'foto', red, '', ep, cat) if c['id'] not in {x['id'] for x in o}]
     return [{**c, 'aca': True} for c in surtido(o)]
 def commons(q, tipo, red, fondo='', ep=None, tema=''):
-    b = f"filetype:{'video' if tipo == 'filmacion' else 'bitmap'} " + (f'incategory:"{fondo}" ' if fondo else '') + (f'deepcat:"{tema}" ' if tema else '') + q
+    b = f"filetype:{'video' if tipo == 'filmacion' else 'bitmap'} " + (f'deepcat:"{fondo}" ' if fondo else '') + (f'deepcat:"{tema}" ' if tema else '') + q
     if tema and ep: b += ' insource:/[Dd]ate *= *[^|]*(' + '|'.join(map(str, range(ep[0], ep[1] + 1))) + ')/'     # solo las de esos años, ya desde el pedido
+    # con incategory contesta «ocupado» casi siempre; con deepcat, nunca (medido el 29/12/2026)
     d = json.loads(recordado(red, 'https://commons.wikimedia.org/w/api.php?' + up.urlencode(dict(action='query', format='json', generator='search', gsrnamespace=6, gsrsearch=b.strip(), gsrlimit=50 if ep or tema else 10, prop='imageinfo', iiprop='extmetadata|size|mime|url', iiurlwidth=500)))); o = []     # busca y trae las fichas en un solo pedido
     for p in sorted(d.get('query', {}).get('pages', {}).values(), key=lambda x: x.get('index', 99)):
         if not p.get('imageinfo'): continue
@@ -96,17 +103,41 @@ def commons(q, tipo, red, fondo='', ep=None, tema=''):
         o.append(dict(id=p['title'], titulo=re.sub(r'^File:|\.\w+$', '', p['title']), detalle=m('ImageDescription')[:300], autor=m('Artist')[:120] or 'sin autor indicado', licencia=m('LicenseShortName'), fecha=m('DateTimeOriginal')[:40], enlace=i['descriptionurl'], url=gr, mini=mi, dura=i.get('duration') or 0, origen='Wikimedia Commons', clase='filmacion' if tipo == 'filmacion' else 'foto'))
     return [c for c in o if en_rango(c, ep)]
 _ov = [0]
-FLICKR = ((7e7, 2005), (3.4e8, 2006), (2.15e9, 2007), (3.16e9, 2008), (4.24e9, 2009), (5.32e9, 2010))     # el número de una foto de Flickr dice en qué año se subió
+FLICKR = ((7e7, 2005), (3.4e8, 2006), (2.15e9, 2007), (3.16e9, 2008), (4.24e9, 2009), (5.32e9, 2010), (6.6e9, 2011), (8.4e9, 2012), (1.2e10, 2013), (1.6e10, 2014), (2.4e10, 2015), (3.2e10, 2016), (3.9e10, 2017), (4.6e10, 2018), (4.93e10, 2019), (5.08e10, 2020), (5.18e10, 2021), (5.26e10, 2022), (5.345e10, 2023), (5.42e10, 2024), (5.5e10, 2025), (5.6e10, 2026))     # el número de una foto de Flickr dice en qué año se subió, con un año de error (medido el 29/12/2026 con 600 fotos argentinas)
 def subida(u): m = re.search(r'flickr\.com/photos/[^/]+/(\d+)', u or ''); y = next((y for t, y in FLICKR if m and int(m[1]) < t), None); return f'subida a Flickr hacia {y}' if y else ''
-def openverse(q, tipo, red, ep=None):     # sin cuenta hay un cupo por día: va solo cuando Commons trae poco
-    if tipo == 'filmacion' or _ov[0] >= (1000 if claves.clave('openverse') else 150): return []
+def openverse(q, tipo, red, ep=None):     # casi todo Flickr. Lo de Wikimedia ya se busca allá. Con cuenta da 10.000 por día
+    if tipo == 'filmacion' or _ov[0] >= (5000 if claves.clave('openverse') else 150): return []
     _ov[0] += 1; o = []
-    try: d = json.loads(red('https://api.openverse.org/v1/images/?' + up.urlencode(dict(q=q, license_type='commercial,modification', page_size=20 if ep else 6, **({'source': 'flickr'} if ep else {})))))
-    except OSError: _ov[0] = 999; raise     # se acabó el cupo: no se insiste, que demora todo lo demás
+    try: d = json.loads(red('https://api.openverse.org/v1/images/?' + up.urlencode(dict(q=q, license_type='commercial,modification', page_size=20, excluded_source='wikimedia'))))
+    except OSError: _ov[0] += 1000; raise     # se acabó el cupo: no se insiste, que demora todo lo demás
     for r in d.get('results', []):
         if not libre(r.get('license') or '') or (r.get('width') or 0) < ANCHO_MIN or not str(r.get('url')).startswith('https://'): continue
         o.append(dict(id='File:' + r['title'].removeprefix('File:') if r.get('source') == 'wikimedia' else r['id'], titulo=limpio(r['title']), detalle=', '.join(t['name'] for t in (r.get('tags') or [])[:10]), autor=limpio(r.get('creator'))[:120] or 'sin autor indicado', licencia=('CC ' if r['license'].startswith('by') else '') + r['license'].upper() + ' ' + (r.get('license_version') or ''), fecha=subida(r.get('foreign_landing_url')), enlace=r.get('foreign_landing_url') or '', url=r['url'], mini=r['thumbnail'], dura=0, origen=f"{r.get('source')}, por Openverse", clase='foto'))
     return o
+_rosada, _caida = threading.Lock(), [0.]
+def casa_rosada(q, tipo, red, ep=None):     # la galería oficial, unas 300 fotos recientes con su epígrafe: se baja una vez por día y se busca acá
+    if tipo == 'filmacion': return []
+    r = os.path.join(RAIZ, 'herramientas', 'busquedas', 'casa-rosada.html'); guardada = de_red(red)
+    with _rosada:
+        if guardada and time.time() < _caida[0]: return []     # si no contesta, no se insiste en cada escena
+        if guardada and os.path.exists(r) and time.time() - os.path.getmtime(r) < 86400: b = open(r, 'rb').read()
+        else:
+            try: b = red('https://www.casarosada.gob.ar/informacion/fotos')
+            except OSError: _caida[0] = time.time() + 1800; raise
+            if guardada: os.makedirs(os.path.dirname(r), exist_ok=True); open(r, 'wb').write(b)
+    pal = [junto(w) for w in re.findall(r'\w+', q) if len(w) > 3]; o = {}
+    for i, t in re.findall(r'data-src="(/media/djmediatools/cache/[^"]*?-images_[^"]+)" alt="([^"]*)"', b.decode('utf8', 'replace')):
+        m = re.search(r'-images_((?:19|20)\d\d)(\d\d)_(.+)$', i); t = limpio(t)
+        if not m or not pal or not all(w in junto(t) for w in pal): continue
+        u = f'https://www.casarosada.gob.ar/images/{m[1]}{m[2]}/{m[3]}'
+        o.setdefault(u, dict(id='cr:' + m[1] + m[2] + m[3], titulo=t, detalle='', autor='Casa Rosada', licencia='CC BY 2.5 AR', fecha=f'{m[1]}-{m[2]}', enlace=u, url=u, mini='https://www.casarosada.gob.ar' + i, dura=0, origen='Casa Rosada', clase='foto', aca=True))
+    return [c for c in o.values() if en_rango(c, ep)][:POR_ESCENA]
+def libros(q, tipo, red, ep=None):     # portadas de ediciones viejas en Internet Archive. «1900» lo ponen cuando no saben la fecha: no entra
+    if tipo == 'filmacion' or ep and ep[0] >= 1930: return []
+    pal = ' AND '.join(re.findall(r'\w+', re.sub(r'(?i)\b(l[aá]mina|grabado|ilustraci[oó]n|dibujo|edici[oó]n|libro|tapa|portada|retrato|foto|antigu[ao])\b', ' ', q))[:4])
+    if not pal: return []
+    d = json.loads(red('https://archive.org/advancedsearch.php?' + up.urlencode([('q', f'mediatype:texts AND title:({pal}) AND possible-copyright-status:NOT_IN_COPYRIGHT AND date:[1500-01-01 TO 1929-12-31] AND NOT date:[1900-01-01 TO 1900-12-31]')] + [('fl[]', x) for x in ('identifier', 'title', 'date', 'creator')] + [('rows', 3), ('output', 'json')])))
+    return [c for c in (dict(id='ia:' + r['identifier'], titulo=limpio(r.get('title')) + ', portada del libro', detalle='', autor=limpio(r.get('creator') if isinstance(r.get('creator'), str) else ', '.join(r.get('creator') or []))[:120] or 'sin autor indicado', licencia='Dominio público, según Internet Archive', fecha=str(r.get('date') or '')[:10], enlace='https://archive.org/details/' + r['identifier'], url=f"https://archive.org/download/{r['identifier']}/page/title_w1600.jpg", mini=f"https://archive.org/download/{r['identifier']}/page/title_w500.jpg", dura=0, origen='Internet Archive', clase='foto') for r in d.get('response', {}).get('docs', [])) if en_rango(c, ep)]
 fechas = lambda ep: f' AND date:[{ep[0]}-01-01 TO {ep[1]}-12-31]' if ep else ''
 COLECCIONES = ('prelinger', 'universal_newsreels', 'FedFlix', 'newsandpublicaffairs_nara')     # en Internet Archive cualquiera pone «dominio público»: solo colecciones conocidas
 def internet_archive(q, tipo, red, fondo='', ep=None):
@@ -123,9 +154,9 @@ def del_tema(x, clase, sin=(), ep=None):     # lo propio va primero: no depende 
         if re.search(r.replace(r'\b', '').replace(' ', ''), t) and os.path.exists(i):
             with open(i, encoding='utf8') as f: o += [{**c, 'url': 'local:' + c['local'], 'mini': 'local:' + c['local']} if c.get('local') else c for c in json.load(f) if c['clase'] == clase and c['id'] not in sin and en_rango(c, ep)]
     return o
-PAIS = 'Buenos Aires'; SOBRA = r'\b(buenos aires|argentin\w*|porte[nñ]\w*|caba|\d{4}s?|de|del|la|el|en|the|of|in)\b'
+PAIS, VIDEOS = 'Buenos Aires', 'Videos from Argentina'; SOBRA = r'\b(buenos aires|argentin\w*|porte[nñ]\w*|caba|\d{4}s?|de|del|la|el|en|the|of|in)\b'
 def aca(q, tipo, red, ep=None):     # antes que en todo el mundo, en lo argentino de esos años. Además responde cuando el buscador general dice «ocupado» (29/12/2026)
-    q = ' '.join(re.sub(SOBRA, ' ', q, flags=re.I).split()); return [{**c, 'aca': True} for c in surtido(commons(q, 'foto', red, '', ep, PAIS))] if q else []     # solo fotos: de filmaciones argentinas de 1987 a 2010 hay tres en todo Wikimedia
+    q = ' '.join(re.sub(SOBRA, ' ', q, flags=re.I).split()); return [{**c, 'aca': True} for c in surtido(commons(q, tipo, red, '', ep, VIDEOS if tipo == 'filmacion' else PAIS))] if q else []     # filmaciones argentinas hay 384, casi todas de 2006 para acá
 _ocupado = [0, 0.]     # tres búsquedas seguidas sin respuesta y el buscador general descansa tres minutos: insistir solo demora
 de_red = lambda red: red is baja or red is baja_local
 def general(q, tipo, red, ep=None):     # dice «ocupado» seguido, pero al reintentar contesta la mitad de las veces (medido el 29/12/2026)
@@ -141,7 +172,7 @@ def busca(qs, tipo, red, vetada=lambda t: None, sin=(), en=(), ep=None):     # p
     def suma(f, q, k):
         try: r = [c for c in f(q, k, red, **({'ep': ep} if ep else {})) if en_rango(c, ep)]
         except (OSError, ValueError, KeyError) as x: print('archivo:', f.__name__, q, str(x)[:120], flush=True); return
-        for c in r:
+        for c in surtido(r) if f is openverse else r:     # en Flickr suben la misma foto diez veces, numerada
             if c['id'] not in ya and not vetada(f"{c['titulo']} {c['enlace']}"): ya.add(c['id']); o[c['clase']].append(c)
     ti = 'filmacion' if tipo == 'filmacion' else 'foto'; lf = fondos()
     for f in [f for f in en if f in lf and lf[f][2] == ti][:2]:     # primero, los archivos que Claude eligió para esta escena
@@ -150,14 +181,19 @@ def busca(qs, tipo, red, vetada=lambda t: None, sin=(), en=(), ep=None):     # p
     if len(o[ti]) >= 4: return o[ti][:POR_ESCENA]
     for q in qs[:3]:
         if len(o['foto']) < 4: suma(aca, q, 'foto')
-    if de_red(red) and claves.clave('openverse'):     # con cuenta, Openverse va antes que el buscador general
+    otros = [casa_rosada] + ([openverse] if de_red(red) and claves.clave('openverse') else []) + [libros]
+    for f in otros:     # el buscador general de Wikimedia queda último: 7 de cada 10 veces contesta «ocupado»; por tema contesta siempre (medido el 29/12/2026)
         for q in qs[:3]:
-            if len(o['foto']) < 4: suma(openverse, q, 'foto')
-    for n, q in enumerate(qs[:3]):
-        if len(o['filmacion']) < (3 if tipo == 'filmacion' else 1): suma(general, q, 'filmacion'); suma(internet_archive, q, 'filmacion')
-        if len(o['foto']) < (1 if tipo == 'filmacion' else 4): suma(general, q, 'foto')
-    if len(o['foto']) + len(o['filmacion']) < 4:
+            if len(o['foto']) < 4: suma(f, q, 'foto')
+    for q in qs[:3]:
+        if len(o['filmacion']) < (3 if tipo == 'filmacion' else 1): suma(aca, q, 'filmacion'); suma(internet_archive, q, 'filmacion')
+    for q in qs[:3]:
+        if tipo == 'filmacion' and len(o['filmacion']) < 2: suma(general, q, 'filmacion')
+        if len(o['foto']) < (1 if tipo == 'filmacion' else 2): suma(general, q, 'foto')
+    if openverse not in otros and len(o['foto']) + len(o['filmacion']) < 4:
         for q in qs[:2]: suma(openverse, q, 'foto')
+    if len(o['foto']) + len(o['filmacion']) < 2:     # último recurso: el tema solo, sin las palabras de la escena
+        for f in [f for f in en if f in lf and lf[f][0] == 'tema'][:2]: suma(lambda q, k, red, ep=None, f=f: en_fondo(f, q, k, red, ep), '', 'foto')
     a, b = (o['filmacion'], o['foto']) if tipo == 'filmacion' else (o['foto'], o['filmacion']); return (a[:max(POR_ESCENA - 2, POR_ESCENA - len(b))] + b)[:POR_ESCENA]
 
 # ---- imágenes
@@ -390,7 +426,7 @@ EN_RANGO = '(FedFlix OR usgovfilms OR stock_footage) AND NOT licenseurl:(*nc* OR
 def peliculas(ingles, castellano, red, vetada=lambda t: None, ep=None):     # el título alcanza para encontrarlas; elegir la toma es después, mirando los cuadros (Agus, 28/12/2026: 5 de cada 10 son filmaciones)
     col, ya = COLECCIONES + ('prelingerhomemovies',), {}; gr = []
     for q in castellano[:6]:
-        try: gr.append(commons(q, 'filmacion', red, ep=ep)[:2])
+        try: gr.append((aca(q, 'filmacion', red, ep) or general(q, 'filmacion', red, ep))[:2])
         except (OSError, ValueError, KeyError) as x: print('archivo: banco', q, str(x)[:120], flush=True)
     for q in ([PUBLICOS] if ep and ep[0] <= 2009 <= ep[1] else []) + ingles[:18]:
         w = ' '.join(re.findall(r'\w+', q)[:2])
@@ -509,6 +545,9 @@ def arma(r, voz, fuentes, carpeta, mira, red=None, linea='', vetada=lambda t: No
             for q in (p, p.split()[-1]) if len(p.split()) > 1 else (p,):
                 try: fo += [c for c in commons(q, 'foto', red, ep=None) if junto(p.split()[-1]) in junto(c['titulo'] + c['detalle']) and c['id'] not in ya and not ya.add(c['id'])]
                 except (OSError, ValueError, KeyError) as x: print('archivo: persona', q, str(x)[:120], flush=True)
+            for f in (casa_rosada, openverse) if de_red(red) else ():
+                try: fo += [c for c in f(p, 'foto', red) if junto(p.split()[-1]) in junto(c['titulo'] + c['detalle']) and c['id'] not in ya and not ya.add(c['id'])][:4]
+                except (OSError, ValueError, KeyError) as x: print('archivo: persona', p, str(x)[:120], flush=True)
             try: pe = de_persona(p, red)
             except (OSError, ValueError, KeyError) as x: print('archivo: persona', p, str(x)[:120], flush=True)
             fo = [c for c in fo if not vetada(c['titulo'])]; return p, ([c for c in fo if en_rango(c, ep)] or fo)[:12], [c for c in pe if en_rango(c, ep)][:2]     # de esos años si hay; si no, la que haya

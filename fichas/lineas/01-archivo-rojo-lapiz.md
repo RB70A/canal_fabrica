@@ -113,6 +113,7 @@ Va sobre fondo rojo pleno, sin foto. La vara son la ruta del dinero y la factura
 
 Cómo se hace:
 - Se arma de a poco, en el orden en que la voz nombra cada parte.
+- Siempre termina antes del corte y queda un momento entero a la vista. Ninguna palabra queda a medio escribir. Si la escena es corta, se traza más rápido y dura al menos 2,2 segundos cuando la de al lado puede ceder tiempo. (Agus, 29/12/2026)
 - Pocos trazos y pocas palabras a mano, solo las que dice la voz.
 - No va si hay una foto, una filmación o un documento real que lo muestre mejor. El archivo sigue llevando el peso.
 - Nunca dos dibujos seguidos, salvo que el segundo continúe el mismo.
@@ -123,7 +124,7 @@ Cómo se hace:
 - Si una imagen no pasa el control, no se le pregunta a Agus: se reemplaza. Sigue la imagen anterior, hasta 4,5 segundos; después un dibujo, y si queda al lado de otro dibujo, una frase corta escrita a mano.
 - Los videos buscan siempre material original en internet. El archivo propio es el respaldo: se mira después de tres búsquedas en internet. Si ahí tampoco hay, se hacen dos búsquedas más.
 - El video no espera a otro día por una imagen.
-- Dibujos, frases y fondos plenos ocupan hasta el 15 % del tiempo; 20 % es el máximo, para cubrir lo que no se encontró. El calco no cuenta: ahí se ve la foto o la filmación.
+- Dibujos, frases y fondos plenos ocupan hasta el 15 % del tiempo; 20 % es el máximo, para cubrir lo que no se encontró. Si después de todas las búsquedas sigue faltando material, llegan hasta el 25 %: es una buena salida para casos críticos (Agus, 29/12/2026). El calco no cuenta: ahí se ve la foto o la filmación.
 
 ## 6. Texto en pantalla
 | Pieza | Cómo es |
@@ -135,7 +136,8 @@ Cómo se hace:
 | Fechas y números clave | A mano, grandes, en crema. |
 
 ### Documentos, diarios y posteos
-- Se muestra el texto real, virado a blanco y negro. No se rearma.
+- **Toda cita se lee en el celular (Agus, 29/12/2026).** Si la letra queda chica, el renglón de la captura se corta y las partes van una debajo de la otra, más grandes. La frase subrayada entra completa. No se reescribe nada: son pedazos de la captura real.
+- Se muestra el texto real, virado a blanco y negro. No se reescribe.
 - La frase importante se subraya en rojo cuando la voz la dice.
 - **Se subraya la frase que prueba lo que dice la voz, completa (Agus, 29/12/2026).** Entera, aunque ocupe dos renglones, y terminada a tiempo para leerla.
 - Lo que va entre comillas en el guion se busca textual en las fuentes, y se muestra ese renglón. Si la frase no está en la nota, la nota no se muestra.

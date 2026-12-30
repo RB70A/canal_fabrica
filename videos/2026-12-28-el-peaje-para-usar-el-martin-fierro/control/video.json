@@ -1,0 +1,172 @@
+[
+ {
+  "vuelta": 1,
+  "graves": [
+   "7 escenas sin imagen"
+  ],
+  "saber": [
+   "19% del tiempo con dibujos",
+   "2 filmaciones de 37 imágenes",
+   "2 calcos; van 4 o más"
+  ],
+  "malas": [
+   {
+    "escena": 46,
+    "regla": "La ficha dice que es otra cosa",
+    "motivo": "Huellas de balazos en Economía: memoria de violencia, ajena a compras."
+   }
+  ]
+ },
+ {
+  "vuelta": 2,
+  "graves": [
+   "2 escenas sin imagen"
+  ],
+  "saber": [
+   "19% del tiempo con dibujos",
+   "3 filmaciones de 42 imágenes"
+  ],
+  "malas": [
+   {
+    "escena": 50,
+    "regla": "No ayuda a entender la frase",
+    "motivo": "Fondo rojo vacío, solo una línea; no ilustra la pregunta."
+   },
+   {
+    "escena": 65,
+    "regla": "Contorno que corta el objeto",
+    "motivo": "El contorno crema deja afuera las cabezas de los jinetes."
+   },
+   {
+    "escena": 70,
+    "regla": "No ayuda a entender la frase",
+    "motivo": "Fondo rojo vacío, sin dibujo ni texto sobre defender cultura."
+   }
+  ]
+ },
+ {
+  "vuelta": 3,
+  "graves": [
+   "3 escenas sin imagen"
+  ],
+  "saber": [
+   "19% del tiempo con dibujos",
+   "3 filmaciones de 41 imágenes",
+   "3 calcos; van 4 o más"
+  ],
+  "malas": [
+   {
+    "escena": 7,
+    "regla": "No ayuda a entender la frase",
+    "motivo": "Himno en el Centro Kirchner no ilustra leer o adaptar obras."
+   },
+   {
+    "escena": 51,
+    "regla": "No ayuda a entender la frase",
+    "motivo": "La tumba de Hernández no explica la ambigüedad legal."
+   },
+   {
+    "escena": 52,
+    "regla": "Documento: lo mostrado no es lo que dice la voz",
+    "motivo": "Solo se ve \"obtuvieren\"; falta \"beneficio directo o indirecto\" subrayado."
+   }
+  ]
+ },
+ {
+  "vuelta": 4,
+  "graves": [
+   "6 escenas sin imagen"
+  ],
+  "saber": [
+   "19% del tiempo con dibujos",
+   "2 filmaciones de 39 imágenes",
+   "3 calcos; van 4 o más"
+  ],
+  "malas": [
+   {
+    "escena": 37,
+    "regla": "No ayuda a entender",
+    "motivo": "Fondo rojo vacío, solo la línea; no ilustra nada."
+   },
+   {
+    "escena": 50,
+    "regla": "No ayuda a entender",
+    "motivo": "Fondo vacío: falta leer un poema en redes."
+   },
+   {
+    "escena": 51,
+    "regla": "No ayuda a entender",
+    "motivo": "Fondo rojo vacío, sin imagen ni texto."
+   },
+   {
+    "escena": 52,
+    "regla": "No ayuda a entender",
+    "motivo": "Fondo vacío mientras se cita la ley."
+   },
+   {
+    "escena": 59,
+    "regla": "Insinúa método de muerte",
+    "motivo": "El contorno colgante sobre la persona parece una horca."
+   },
+   {
+    "escena": 65,
+    "regla": "No ayuda a entender",
+    "motivo": "Fondo rojo vacío, sin imagen ni texto."
+   },
+   {
+    "escena": 70,
+    "regla": "No ayuda a entender",
+    "motivo": "Fondo vacío en la pregunta sobre defender la cultura."
+   }
+  ]
+ },
+ {
+  "vuelta": 5,
+  "graves": [
+   "2 escenas sin imagen"
+  ],
+  "saber": [
+   "20% del tiempo con dibujos",
+   "3 filmaciones de 42 imágenes"
+  ],
+  "malas": [
+   {
+    "escena": 51,
+    "regla": "No ayuda / repite palabra suelta",
+    "motivo": "Lago con niebla solo ilustra \"borrosa\"; no habla de redes."
+   },
+   {
+    "escena": 59,
+    "regla": "No ayuda a entender la frase",
+    "motivo": "Estudio de radio oscuro; la frase habla del rubro de internet."
+   }
+  ]
+ },
+ {
+  "vuelta": 6,
+  "graves": [],
+  "saber": [
+   "1 escenas sin imagen",
+   "19% del tiempo con dibujos",
+   "3 filmaciones de 42 imágenes"
+  ],
+  "malas": [
+   {
+    "escena": 7,
+    "regla": "No ayuda a entender la frase",
+    "motivo": "Dos conductores en un fondo negro no muestran lectura ni adaptación."
+   }
+  ]
+ },
+ {
+  "vuelta": "reemplazo",
+  "sacadas": [
+   7
+  ],
+  "graves": [],
+  "saber": [
+   "21% del tiempo con dibujos",
+   "2 filmaciones de 41 imágenes"
+  ]
+ }
+]

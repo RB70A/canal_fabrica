@@ -66,3 +66,7 @@ Correcciones de Agus. Una lección pasa a regla solo si él la aprueba.
 | 29/12/2026 | Todos | La fábrica tiene que funcionar sola. Agus recibe el video ya controlado y lo aprueba con un botón, o manda el minuto y qué está mal, y se rehace solo esa escena | Sí, pedido de Agus. Programado y con pruebas; falta usarlo con un video real |
 | 29/12/2026 | Todos | A los personajes ficticios, como Martín Fierro, se les rastrea la silueta siempre que se los ve | Sí, pedido de Agus. En la guía 1 y programado |
 | 29/12/2026 | Todos | Nada del canal usa el disco C: | Sí, pedido de Agus. Copias y temporales van en D: |
+| 29/12/2026 | Todos | Las imágenes no se buscan solo en Wikimedia: también en Casa Rosada, Flickr y libros viejos. Una foto cualquiera del tema no frena la búsqueda | Sí, pedido de Agus. Programado y en `fichas/archivos.md` |
+| 29/12/2026 | Martín Fierro | Una cita que no se lee en el celular se corta en partes, una debajo de la otra, y se agranda. La frase subrayada va completa | Sí, pedido de Agus. En la guía 1 y programado |
+| 29/12/2026 | Martín Fierro | Un dibujo termina siempre antes del corte y se ve entero | Sí, pedido de Agus. En la guía 1 y programado |
+| 29/12/2026 | Todos | Hasta 25 % de dibujos cuando ya no hay más donde buscar | Sí, le pareció una buena alternativa para casos críticos. En la guía 1 |

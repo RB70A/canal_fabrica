@@ -1,0 +1,1695 @@
+{
+ "objeto": "El libro: un ejemplar del Martín Fierro, la obra de dominio público por la que se paga",
+ "linea": "La línea nace subrayando «cobrarte» en la portada y baja hasta la tapa del Martín Fierro. De ahí pasa al decreto ley de 1958, acompaña la plata hasta los artistas y sigue por el Congreso, donde casi se corta en 2023 y vuelve a seguir. Después entra en la casa del que edita o lee, une el libro con los módulos, el celular y el pedido con quince días, y termina en el retrato de Hernández y en el libro, con todos los puntos conectados.",
+ "epoca": {
+  "desde": 2016,
+  "hasta": 2026
+ },
+ "personas": [
+  {
+   "nombre": "José Hernández",
+   "papel": "protagonista"
+  },
+  {
+   "nombre": "Carlos Gardel",
+   "papel": "otra"
+  },
+  {
+   "nombre": "Javier Milei",
+   "papel": "politica"
+  },
+  {
+   "nombre": "Rodrigo de Loredo",
+   "papel": "politica"
+  }
+ ],
+ "portada": {
+  "fondo": "Estantes de una librería de usados de Buenos Aires, con lomos viejos en penumbra, desenfocados y sin títulos legibles",
+  "busquedas": [
+   "librería usados",
+   "libros antiguos",
+   "Biblioteca Nacional"
+  ],
+  "palabra_subrayada": "cobrarte",
+  "gancho": "¿Cuánto tiempo tiene que pasar de muerto un autor para que el Estado argentino deje de querer cobrarte por su obra?",
+  "titulo": "El peaje para usar el Martín Fierro"
+ },
+ "escenas": [
+  {
+   "bloque": 0,
+   "empieza": "¿Cuánto tiempo tiene que",
+   "idea": "El autor murió hace muchísimo tiempo",
+   "tipo": "filmacion",
+   "se_ve": "Calle interna del Cementerio de la Recoleta, con bóvedas antiguas y la cámara avanzando despacio",
+   "busquedas": [
+    "Cementerio Recoleta",
+    "Recoleta cemetery Buenos Aires"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja nace subrayando «cobrarte» en la portada",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 0.0,
+   "hasta": 2.44
+  },
+  {
+   "bloque": 0,
+   "empieza": "para que el Estado argentino",
+   "idea": "El que cobra es un organismo del Estado",
+   "tipo": "foto",
+   "se_ve": "Fachada de la sede del Fondo Nacional de las Artes en Buenos Aires, vista desde la vereda",
+   "busquedas": [
+    "Fondo Nacional Artes",
+    "Fondo Artes sede"
+   ],
+   "archivos": [
+    "Gobierno argentino",
+    "Calles de Buenos Aires"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 2.44,
+   "hasta": 7.04
+  },
+  {
+   "bloque": 1,
+   "empieza": "¿Por qué habría que pagarle",
+   "idea": "Hasta el libro más argentino paga",
+   "tipo": "foto",
+   "se_ve": "Tapa de la primera edición de El gaucho Martín Fierro, el ejemplar entero y de frente",
+   "busquedas": [
+    "Gaucho Martín Fierro 1872",
+    "Martín Fierro tapa",
+    "Martín Fierro libro"
+   ],
+   "archivos": [
+    "Argentina histórica"
+   ],
+   "dibujo": "",
+   "calco": "libro",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 7.04,
+   "hasta": 10.78
+  },
+  {
+   "bloque": 1,
+   "empieza": "si José Hernández murió en",
+   "idea": "Hernández murió hace más de un siglo",
+   "tipo": "foto",
+   "se_ve": "Retrato de José Hernández con barba, de frente, foto del siglo XIX",
+   "busquedas": [
+    "José Hernández",
+    "José Hernández escritor"
+   ],
+   "archivos": [
+    "Argentina histórica",
+    "Archivo General de la Nación"
+   ],
+   "dibujo": "La fecha a mano en crema, al lado del retrato",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "1886",
+   "cita": "",
+   "color": false,
+   "personas": [
+    "José Hernández"
+   ],
+   "desde": 10.78,
+   "hasta": 15.26
+  },
+  {
+   "bloque": 2,
+   "empieza": "Uno supone que, cuando",
+   "idea": "Con los años, el derecho del autor se termina",
+   "tipo": "filmacion",
+   "se_ve": "Librerías de la avenida Corrientes, gente que entra y revisa las mesas de libros",
+   "busquedas": [
+    "librería Corrientes",
+    "Buenos Aires bookstore"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 15.26,
+   "hasta": 19.15
+  },
+  {
+   "bloque": 2,
+   "empieza": "la obra pasa a ser",
+   "idea": "El libro queda en manos de todos",
+   "tipo": "foto",
+   "se_ve": "Público de todas las edades hojeando libros en la Feria del Libro de Buenos Aires",
+   "busquedas": [
+    "Feria Libro",
+    "Feria Libro público"
+   ],
+   "archivos": [
+    "Comercios argentinos",
+    "Gobierno argentino"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": true,
+   "personas": [],
+   "desde": 19.15,
+   "hasta": 20.73
+  },
+  {
+   "bloque": 2,
+   "empieza": "cualquiera puede imprimirla",
+   "idea": "Cualquiera puede volver a publicarla",
+   "tipo": "filmacion",
+   "se_ve": "Imprenta argentina en marcha, pliegos de un libro que salen de la máquina",
+   "busquedas": [
+    "imprenta libros",
+    "printing press books"
+   ],
+   "archivos": [
+    "Prelinger"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": true,
+   "personas": [],
+   "desde": 20.73,
+   "hasta": 22.57
+  },
+  {
+   "bloque": 2,
+   "empieza": "leerla en voz alta",
+   "idea": "La obra sigue viva en escenarios y lecturas",
+   "tipo": "foto",
+   "se_ve": "Payador o actor vestido de gaucho recitando con guitarra ante el público en una fiesta criolla argentina",
+   "busquedas": [
+    "payador",
+    "recitador gaucho"
+   ],
+   "archivos": [
+    "Campo argentino",
+    "Argentina histórica"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": true,
+   "personas": [],
+   "desde": 22.57,
+   "hasta": 25.85
+  },
+  {
+   "bloque": 3,
+   "empieza": "En la Argentina la primera",
+   "idea": "El libro viejo circula libremente",
+   "tipo": "filmacion",
+   "se_ve": "Puestos de libros usados del Parque Rivadavia, gente que elige y hojea",
+   "busquedas": [
+    "Parque Rivadavia libros",
+    "Buenos Aires book market"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 25.85,
+   "hasta": 28.28
+  },
+  {
+   "bloque": 3,
+   "empieza": "porque ya no necesitás",
+   "idea": "Ya no hay autor ni herederos a quien pedirle",
+   "tipo": "foto",
+   "se_ve": "Otro retrato de José Hernández, grabado o pintura, distinto del anterior",
+   "busquedas": [
+    "José Hernández retrato",
+    "José Hernández grabado"
+   ],
+   "archivos": [
+    "Argentina histórica",
+    "Archivo General de la Nación"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [
+    "José Hernández"
+   ],
+   "desde": 28.28,
+   "hasta": 31.28
+  },
+  {
+   "bloque": 3,
+   "empieza": "pero igual tenés que pagar",
+   "idea": "El propio organismo dice que pagar es obligatorio",
+   "tipo": "documento",
+   "se_ve": "Página Cómo nos financiamos, del Fondo Nacional de las Artes: pasaje que dice que no hace falta autorización pero es obligatorio pagar el gravamen",
+   "busquedas": [
+    "Fondo Nacional Artes financiamiento"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase completa sobre la obligación de pagar",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "(Fondo Nacional de las Artes, s. f.)",
+   "color": false,
+   "personas": [],
+   "desde": 31.28,
+   "hasta": 35.52
+  },
+  {
+   "bloque": 4,
+   "empieza": "Se llama dominio público pagante",
+   "idea": "El gaucho es de todos, pero usarlo cuesta",
+   "tipo": "foto",
+   "se_ve": "Lámina de una edición antigua de La vuelta de Martín Fierro, con el gaucho entero y grande, distinta de las que aparecen después",
+   "busquedas": [
+    "Vuelta Martín Fierro",
+    "Martín Fierro lámina"
+   ],
+   "archivos": [
+    "Argentina histórica"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "Martín Fierro",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 35.52,
+   "hasta": 37.51
+  },
+  {
+   "bloque": 4,
+   "empieza": "y nació en febrero de",
+   "idea": "La regla viene de fines de los años cincuenta",
+   "tipo": "foto",
+   "se_ve": "Plaza de Mayo y Casa Rosada a fines de los años cincuenta, con autos de la época",
+   "busquedas": [
+    "Plaza de Mayo 1958",
+    "Casa Rosada 1958"
+   ],
+   "archivos": [
+    "Archivo General de la Nación",
+    "Argentina histórica"
+   ],
+   "dibujo": "La fecha a mano en crema; la línea roja pasa por debajo",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "febrero de 1958",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 37.51,
+   "hasta": 41.03
+  },
+  {
+   "bloque": 4,
+   "empieza": "con el mismo decreto ley",
+   "idea": "El organismo y su cobro nacieron juntos",
+   "tipo": "documento",
+   "se_ve": "Decreto-Ley 1224/1958, artículo 1: la creación del Fondo Nacional de las Artes",
+   "busquedas": [
+    "Decreto-Ley 1224/1958 artículo 1"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la creación del Fondo",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "(Decreto-Ley 1224, 1958)",
+   "color": false,
+   "personas": [],
+   "desde": 41.03,
+   "hasta": 44.66
+  },
+  {
+   "bloque": 5,
+   "empieza": "La regla general es que",
+   "idea": "A los 70 años de muerto empieza el cobro",
+   "tipo": "documento",
+   "se_ve": "Página Cómo nos financiamos, del Fondo Nacional de las Artes: otro pasaje, el que explica la regla de los 70 años desde la muerte del autor",
+   "busquedas": [
+    "Fondo Nacional Artes 70 años"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase de los 70 años",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "70 años",
+   "cita": "(Fondo Nacional de las Artes, s. f.)",
+   "color": false,
+   "personas": [],
+   "desde": 44.66,
+   "hasta": 48.99
+  },
+  {
+   "bloque": 5,
+   "empieza": "El propio Fondo pone un",
+   "idea": "Una radio que pasa un tango viejo también paga",
+   "tipo": "filmacion",
+   "se_ve": "Aparato de radio antiguo, grande y entero en cuadro, con la cámara acercándose despacio",
+   "busquedas": [
+    "radio antigua",
+    "vintage radio"
+   ],
+   "archivos": [
+    "Prelinger"
+   ],
+   "dibujo": "",
+   "calco": "radio",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 48.99,
+   "hasta": 52.25
+  },
+  {
+   "bloque": 5,
+   "empieza": "una canción de Carlos Gardel",
+   "idea": "Hasta Gardel, muerto hace décadas, genera un cobro",
+   "tipo": "foto",
+   "se_ve": "Retrato de Carlos Gardel sonriente, con sombrero",
+   "busquedas": [
+    "Carlos Gardel",
+    "Gardel retrato"
+   ],
+   "archivos": [
+    "Argentina histórica",
+    "Archivo General de la Nación"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [
+    "Carlos Gardel"
+   ],
+   "desde": 52.25,
+   "hasta": 56.12
+  },
+  {
+   "bloque": 6,
+   "empieza": "¿Y a dónde va esa",
+   "idea": "Hay plata que sale de un bolsillo argentino",
+   "tipo": "filmacion",
+   "se_ve": "Manos que cuentan billetes de pesos argentinos en un mostrador",
+   "busquedas": [
+    "pesos argentinos billetes",
+    "counting Argentine pesos"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 56.12,
+   "hasta": 57.92
+  },
+  {
+   "bloque": 6,
+   "empieza": "Según el Estado, vuelve",
+   "idea": "El que usa la obra vieja financia a artistas actuales",
+   "tipo": "dibujo",
+   "se_ve": "Sobre rojo pleno, un libro, una moneda y un edificio con columnas; de ahí salen tres ramas con las palabras becas, subsidios y préstamos",
+   "busquedas": [],
+   "archivos": [],
+   "dibujo": "El lápiz crema traza libro, moneda y edificio, y después las tres ramas en el orden de la voz; la línea roja une todo el recorrido",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "becas, subsidios y préstamos",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 57.92,
+   "hasta": 63.44
+  },
+  {
+   "bloque": 6,
+   "empieza": "Y para el organismo pesa",
+   "idea": "El Fondo depende de ese ingreso",
+   "tipo": "foto",
+   "se_ve": "Casa de Victoria Ocampo en Palermo Chico, edificio del Fondo Nacional de las Artes",
+   "busquedas": [
+    "Casa Victoria Ocampo",
+    "Fondo Nacional Artes"
+   ],
+   "archivos": [
+    "Calles de Buenos Aires",
+    "Gobierno argentino"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 63.44,
+   "hasta": 65.66
+  },
+  {
+   "bloque": 6,
+   "empieza": "en 2016, algo más de",
+   "idea": "Más de la mitad de la caja salía del gravamen",
+   "tipo": "documento",
+   "se_ve": "Nota de La Nación de junio de 2017: pasaje con el 50,82% de la recaudación total del Fondo",
+   "busquedas": [
+    "La Nación sabuesos cultos"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase completa del porcentaje",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "(La Nación, 2017)",
+   "color": false,
+   "personas": [],
+   "desde": 65.66,
+   "hasta": 71.27
+  },
+  {
+   "bloque": 7,
+   "empieza": "En diciembre de 2023 pareció",
+   "idea": "Un gobierno nuevo abre la posibilidad de terminarlo",
+   "tipo": "filmacion",
+   "se_ve": "Multitud frente al Congreso el día de la asunción presidencial de diciembre de 2023",
+   "busquedas": [
+    "asunción Milei 2023",
+    "Milei inauguration crowd"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 71.27,
+   "hasta": 74.76
+  },
+  {
+   "bloque": 7,
+   "empieza": "El proyecto original de la",
+   "idea": "La propuesta venía en una ley enorme",
+   "tipo": "foto",
+   "se_ve": "Palacio del Congreso de la Nación, fachada con la cúpula, en años recientes",
+   "busquedas": [
+    "Congreso Nación",
+    "Palacio Congreso"
+   ],
+   "archivos": [
+    "Gobierno argentino",
+    "Calles de Buenos Aires"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 74.76,
+   "hasta": 77.1
+  },
+  {
+   "bloque": 7,
+   "empieza": "que el gobierno de Javier",
+   "idea": "La iniciativa fue del gobierno de Milei",
+   "tipo": "filmacion",
+   "se_ve": "Javier Milei hablando en un acto oficial o en cadena nacional, entre fines de 2023 y 2024",
+   "busquedas": [
+    "Javier Milei discurso",
+    "Javier Milei speech"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [
+    "Javier Milei"
+   ],
+   "desde": 77.1,
+   "hasta": 79.98
+  },
+  {
+   "bloque": 7,
+   "empieza": "derogaba en su artículo 589",
+   "idea": "Un solo artículo borraba la norma de 1958",
+   "tipo": "documento",
+   "se_ve": "Nota de la Agencia Noticias Argentinas del 28 de diciembre de 2023: pasaje sobre el artículo 589, que deroga el Decreto-Ley 1224/1958",
+   "busquedas": [
+    "Noticias Argentinas Fondo Artes"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase sobre la derogación",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "artículo 589",
+   "cita": "(Noticias Argentinas, 2023)",
+   "color": false,
+   "personas": [],
+   "desde": 79.98,
+   "hasta": 85.54
+  },
+  {
+   "bloque": 7,
+   "empieza": "o sea que se iban",
+   "idea": "Editar a Hernández iba a quedar sin gravamen",
+   "tipo": "foto",
+   "se_ve": "José Hernández en un grabado o dibujo de prensa de época, solo, en un retrato distinto de los de los bloques 1 y 3",
+   "busquedas": [
+    "José Hernández grabado",
+    "José Hernández dibujo",
+    "Hernández Martín Fierro autor"
+   ],
+   "archivos": [
+    "Argentina histórica",
+    "Archivo General de la Nación"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [
+    "José Hernández"
+   ],
+   "desde": 85.54,
+   "hasta": 88.88
+  },
+  {
+   "bloque": 8,
+   "empieza": "Hubo críticas del sector cultural",
+   "idea": "Artistas y trabajadores de la cultura protestaron",
+   "tipo": "filmacion",
+   "se_ve": "Protesta del sector cultural contra la Ley Ómnibus en Buenos Aires, verano de 2024, con músicos y pancartas",
+   "busquedas": [
+    "protesta cultura 2024",
+    "Buenos Aires protest 2024"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 88.88,
+   "hasta": 90.61
+  },
+  {
+   "bloque": 8,
+   "empieza": "y de la oposición",
+   "idea": "La oposición frenó esa parte de la ley",
+   "tipo": "foto",
+   "se_ve": "Columna con banderas peronistas y del Partido Justicialista frente al Congreso, en años recientes",
+   "busquedas": [
+    "marcha peronismo",
+    "Partido Justicialista"
+   ],
+   "archivos": [
+    "Peronismo y PJ",
+    "Marchas y protestas argentinas"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 90.61,
+   "hasta": 94.19
+  },
+  {
+   "bloque": 8,
+   "empieza": "La Ley Bases que se",
+   "idea": "La ley final no toca el tema",
+   "tipo": "documento",
+   "se_ve": "Ley 27.742 publicada en julio de 2024: encabezado con número, título y fecha",
+   "busquedas": [
+    "Ley 27.742 Bases"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya el título de la ley y sigue de largo",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "(Ley 27.742, 2024)",
+   "color": false,
+   "personas": [],
+   "desde": 94.19,
+   "hasta": 99.94
+  },
+  {
+   "bloque": 9,
+   "empieza": "En marzo de 2024, el",
+   "idea": "Un diputado radical retomó la idea",
+   "tipo": "foto",
+   "se_ve": "Rodrigo de Loredo en su banca o hablando como diputado nacional",
+   "busquedas": [
+    "Rodrigo de Loredo",
+    "De Loredo diputado"
+   ],
+   "archivos": [
+    "Política argentina"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [
+    "Rodrigo de Loredo"
+   ],
+   "desde": 99.94,
+   "hasta": 104.01
+  },
+  {
+   "bloque": 9,
+   "empieza": "y otros tres legisladores",
+   "idea": "La discusión volvió a la Cámara de Diputados",
+   "tipo": "filmacion",
+   "se_ve": "Recinto de la Cámara de Diputados en sesión, plano general de las bancas",
+   "busquedas": [
+    "Cámara Diputados sesión",
+    "Argentina Chamber Deputies"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 104.01,
+   "hasta": 105.55
+  },
+  {
+   "bloque": 9,
+   "empieza": "presentaron un proyecto para",
+   "idea": "Esta vez se eliminaba solo el cobro",
+   "tipo": "documento",
+   "se_ve": "Nota de La Nación del 31 de mayo de 2024: titular sobre el proyecto para eliminar el dominio público pagante",
+   "busquedas": [
+    "La Nación dominio público pagante"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya el titular",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "(La Nación, 2024)",
+   "color": false,
+   "personas": [],
+   "desde": 105.55,
+   "hasta": 109.57
+  },
+  {
+   "bloque": 10,
+   "empieza": "Decían que casi ningún país",
+   "idea": "Los diputados defendían su argumento en público",
+   "tipo": "filmacion",
+   "se_ve": "Rodrigo de Loredo hablando en el recinto o ante la prensa, en 2024",
+   "busquedas": [
+    "De Loredo discurso",
+    "Rodrigo de Loredo Congreso"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [
+    "Rodrigo de Loredo"
+   ],
+   "desde": 109.57,
+   "hasta": 111.52
+  },
+  {
+   "bloque": 10,
+   "empieza": "y que encarece el uso",
+   "idea": "El gravamen se suma al costo del libro",
+   "tipo": "foto",
+   "se_ve": "Vidriera de una librería argentina con libros en exhibición",
+   "busquedas": [
+    "librería vidriera",
+    "librería"
+   ],
+   "archivos": [
+    "Comercios argentinos",
+    "Calles de Buenos Aires"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 111.52,
+   "hasta": 114.0
+  },
+  {
+   "bloque": 10,
+   "empieza": "aunque el texto no explicaba",
+   "idea": "Faltaba decir de dónde saldría la plata",
+   "tipo": "documento",
+   "se_ve": "Nota de La Nación del 31 de mayo de 2024: otro pasaje, el que señala la falta de una fuente alternativa de financiamiento",
+   "busquedas": [
+    "La Nación financiamiento Fondo Artes"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase sobre el financiamiento",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "(La Nación, 2024)",
+   "color": false,
+   "personas": [],
+   "desde": 114.0,
+   "hasta": 119.04
+  },
+  {
+   "bloque": 11,
+   "empieza": "Y en noviembre de ese",
+   "idea": "Milei reformó el Fondo por decreto",
+   "tipo": "filmacion",
+   "se_ve": "Javier Milei en su despacho o en un acto oficial de 2024, toma distinta de la anterior",
+   "busquedas": [
+    "Milei Casa Rosada",
+    "Javier Milei 2024"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [
+    "Javier Milei"
+   ],
+   "desde": 119.04,
+   "hasta": 122.98
+  },
+  {
+   "bloque": 11,
+   "empieza": "le cambió reglas sobre becas",
+   "idea": "Cambiaron las becas y se sumaron las donaciones",
+   "tipo": "documento",
+   "se_ve": "Decreto 1029/2024: artículo que habilita al Fondo a recibir donaciones",
+   "busquedas": [
+    "Decreto 1029/2024"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la mención a las donaciones",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "(Decreto 1029, 2024)",
+   "color": false,
+   "personas": [],
+   "desde": 122.98,
+   "hasta": 127.36
+  },
+  {
+   "bloque": 11,
+   "empieza": "pero sobre el dominio público",
+   "idea": "Para la obra de Hernández todo sigue igual",
+   "tipo": "foto",
+   "se_ve": "Busto, monumento o placa de homenaje a José Hernández en la Argentina",
+   "busquedas": [
+    "José Hernández busto",
+    "José Hernández monumento"
+   ],
+   "archivos": [
+    "Argentina histórica",
+    "Calles de Buenos Aires"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [
+    "José Hernández"
+   ],
+   "desde": 127.36,
+   "hasta": 130.53
+  },
+  {
+   "bloque": 12,
+   "empieza": "Así llegamos a diciembre",
+   "idea": "Es el presente, en la Buenos Aires de hoy",
+   "tipo": "filmacion",
+   "se_ve": "Avenida 9 de Julio con tránsito y peatones, en años recientes",
+   "busquedas": [
+    "Avenida 9 de Julio",
+    "Buenos Aires street traffic"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 130.53,
+   "hasta": 132.91
+  },
+  {
+   "bloque": 12,
+   "empieza": "con el gravamen todavía en",
+   "idea": "La norma sigue vigente",
+   "tipo": "documento",
+   "se_ve": "Decreto-Ley 1224/1958 en el sitio oficial: encabezado que indica que es el texto actualizado, sin los artículos ya mostrados",
+   "busquedas": [
+    "Decreto-Ley 1224 texto actualizado"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la indicación de texto actualizado",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "(Decreto-Ley 1224, 1958)",
+   "color": false,
+   "personas": [],
+   "desde": 132.91,
+   "hasta": 137.29
+  },
+  {
+   "bloque": 13,
+   "empieza": "Ahora bajémoslo a tu casa",
+   "idea": "Esto le puede pasar a cualquier vecino",
+   "tipo": "foto",
+   "se_ve": "Frente de casas bajas en un barrio de Buenos Aires, con puerta y ventana a la vereda",
+   "busquedas": [
+    "casa barrio",
+    "casas Boedo"
+   ],
+   "archivos": [
+    "Calles de Buenos Aires"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 137.29,
+   "hasta": 139.36
+  },
+  {
+   "bloque": 13,
+   "empieza": "Si editás un libro en",
+   "idea": "Alguien hace un libro de papel",
+   "tipo": "filmacion",
+   "se_ve": "Encuadernación artesanal: un libro entero y grande en la mesa, girado despacio por unas manos",
+   "busquedas": [
+    "encuadernación libro",
+    "bookbinding"
+   ],
+   "archivos": [
+    "Prelinger"
+   ],
+   "dibujo": "",
+   "calco": "libro",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 139.36,
+   "hasta": 141.18
+  },
+  {
+   "bloque": 13,
+   "empieza": "el arancel general es del",
+   "idea": "Una parte de cada ejemplar vendido va al Fondo",
+   "tipo": "dibujo",
+   "se_ve": "Sobre rojo pleno, un libro con su etiqueta de precio, de la que se separa una porción mínima",
+   "busquedas": [],
+   "archivos": [],
+   "dibujo": "El lápiz crema traza el libro y la etiqueta; la línea roja separa la porción y la une con el texto a mano",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "1 por ciento",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 141.18,
+   "hasta": 145.75
+  },
+  {
+   "bloque": 14,
+   "empieza": "Pero en 2022 el Fondo",
+   "idea": "Una resolución extendió el cobro a internet",
+   "tipo": "documento",
+   "se_ve": "Resolución 662/2022 del Fondo Nacional de las Artes en InfoLEG: encabezado con número y fecha",
+   "busquedas": [
+    "Resolución FNA 662/2022"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya el número de la resolución",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "(Resolución FNA 662, 2022)",
+   "color": false,
+   "personas": [],
+   "desde": 145.75,
+   "hasta": 149.63
+  },
+  {
+   "bloque": 14,
+   "empieza": "por editar una obra literaria",
+   "idea": "El libro ahora también es un archivo en pantalla",
+   "tipo": "filmacion",
+   "se_ve": "Persona leyendo un libro electrónico en el subte o en un café de Buenos Aires",
+   "busquedas": [
+    "libro electrónico",
+    "ebook reader hands"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 149.63,
+   "hasta": 152.23
+  },
+  {
+   "bloque": 14,
+   "empieza": "se pagan tres módulos por",
+   "idea": "La tarifa es fija, por año y por obra",
+   "tipo": "documento",
+   "se_ve": "Resolución 662/2022: rubro 12.3, edición de obras literarias en entorno digital, con los tres módulos anuales por obra",
+   "busquedas": [
+    "Resolución FNA 662/2022 rubro 12.3"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya el renglón de los tres módulos",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "tres módulos",
+   "cita": "(Resolución FNA 662, 2022)",
+   "color": false,
+   "personas": [],
+   "desde": 152.23,
+   "hasta": 155.94
+  },
+  {
+   "bloque": 15,
+   "empieza": "El módulo es una unidad",
+   "idea": "Es una medida interna de las compras del Estado",
+   "tipo": "foto",
+   "se_ve": "Edificio del Ministerio de Economía de la Nación, frente a Plaza de Mayo",
+   "busquedas": [
+    "Ministerio Economía",
+    "Palacio Hacienda"
+   ],
+   "archivos": [
+    "Gobierno argentino",
+    "Economía argentina"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 155.94,
+   "hasta": 158.79
+  },
+  {
+   "bloque": 15,
+   "empieza": "y en julio de 2024",
+   "idea": "Un decreto le puso valor en pesos",
+   "tipo": "documento",
+   "se_ve": "Decreto 666/2024, artículo 5: el valor del módulo fijado en 40.000 pesos",
+   "busquedas": [
+    "Decreto 666/2024 módulo"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya el artículo completo",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "40.000 pesos",
+   "cita": "(Decreto 666, 2024)",
+   "color": false,
+   "personas": [],
+   "desde": 158.79,
+   "hasta": 163.27
+  },
+  {
+   "bloque": 15,
+   "empieza": "Con ese valor son",
+   "idea": "Tres módulos suman una cuenta fija anual",
+   "tipo": "dibujo",
+   "se_ve": "Sobre rojo pleno, tres bloques iguales que se apilan junto a un libro, y debajo el total a mano",
+   "busquedas": [],
+   "archivos": [],
+   "dibujo": "El lápiz crema traza los tres bloques uno por uno; la línea roja los junta y subraya el total",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "120.000 pesos",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 163.27,
+   "hasta": 166.35
+  },
+  {
+   "bloque": 15,
+   "empieza": "vendas mucho, poco o nada",
+   "idea": "Se paga igual aunque el libro no se venda",
+   "tipo": "foto",
+   "se_ve": "Un libro viejo solo sobre una mesa, entero y grande en cuadro",
+   "busquedas": [
+    "libro antiguo",
+    "libro viejo"
+   ],
+   "archivos": [
+    "Argentina histórica"
+   ],
+   "dibujo": "",
+   "calco": "libro",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 166.35,
+   "hasta": 169.33
+  },
+  {
+   "bloque": 16,
+   "empieza": "¿Y si leés un poema",
+   "idea": "Alguien comparte una lectura sin cobrar",
+   "tipo": "filmacion",
+   "se_ve": "Celular en un trípode grabando, entero y grande en cuadro, con la cámara casi quieta",
+   "busquedas": [
+    "celular trípode",
+    "smartphone tripod recording"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "celular",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 169.33,
+   "hasta": 172.6
+  },
+  {
+   "bloque": 16,
+   "empieza": "Ahí la cosa se pone",
+   "idea": "No queda claro si leer a Hernández gratis paga",
+   "tipo": "foto",
+   "se_ve": "José Hernández en una foto antigua gastada, de contornos poco nítidos, de medio cuerpo o cuerpo entero, distinta de los otros retratos",
+   "busquedas": [
+    "José Hernández foto",
+    "José Hernández poeta",
+    "José Hernández 1880"
+   ],
+   "archivos": [
+    "Archivo General de la Nación",
+    "Argentina histórica"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [
+    "José Hernández"
+   ],
+   "desde": 172.6,
+   "hasta": 174.96
+  },
+  {
+   "bloque": 16,
+   "empieza": "La ley alcanza a todos",
+   "idea": "La definición es tan amplia que entra casi cualquiera",
+   "tipo": "documento",
+   "se_ve": "Decreto-Ley 1224/1958, artículo 6, inciso c: el pasaje que dice «algún beneficio directo o indirecto»",
+   "busquedas": [
+    "Decreto-Ley 1224 beneficio indirecto"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la frase citada completa",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "(Decreto-Ley 1224, 1958)",
+   "color": false,
+   "personas": [],
+   "desde": 174.96,
+   "hasta": 180.65
+  },
+  {
+   "bloque": 17,
+   "empieza": "A la vez, una resolución",
+   "idea": "Existe una excepción cultural y didáctica",
+   "tipo": "documento",
+   "se_ve": "Resolución 15.850/1977 del Fondo Nacional de las Artes, artículo 6: la excepción para fines exclusivamente culturales o didácticos",
+   "busquedas": [
+    "Resolución FNA 15850/1977"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya la excepción",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "(Resolución FNA 15.850, 1977)",
+   "color": false,
+   "personas": [],
+   "desde": 180.65,
+   "hasta": 187.73
+  },
+  {
+   "bloque": 17,
+   "empieza": "en lugares de acceso libre",
+   "idea": "La norma pensaba en salas y bibliotecas abiertas",
+   "tipo": "filmacion",
+   "se_ve": "Sala de lectura o entrada de la Biblioteca Nacional Mariano Moreno, con público",
+   "busquedas": [
+    "Biblioteca Nacional",
+    "Buenos Aires library"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 187.73,
+   "hasta": 190.15
+  },
+  {
+   "bloque": 17,
+   "empieza": "pero hay que pedirle el",
+   "idea": "Para no pagar hay que hacer un trámite",
+   "tipo": "foto",
+   "se_ve": "Gente haciendo fila o atendida en la ventanilla de una oficina pública argentina",
+   "busquedas": [
+    "fila ventanilla",
+    "trámite oficina"
+   ],
+   "archivos": [
+    "Gobierno argentino",
+    "Argentina oficial"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 190.15,
+   "hasta": 191.99
+  },
+  {
+   "bloque": 17,
+   "empieza": "con al menos quince días",
+   "idea": "Hay que avisar dos semanas antes de leer",
+   "tipo": "dibujo",
+   "se_ve": "Sobre rojo pleno, una hoja de almanaque con quince casilleros y un libro cerrado al final",
+   "busquedas": [],
+   "archivos": [],
+   "dibujo": "El lápiz crema traza los casilleros y el libro; la línea roja los recorre uno por uno hasta llegar al libro",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "quince días",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 191.99,
+   "hasta": 195.43
+  },
+  {
+   "bloque": 18,
+   "empieza": "¿Una cuenta de Instagram es",
+   "idea": "La norma vieja no encaja con las redes",
+   "tipo": "filmacion",
+   "se_ve": "Pasajeros del subte de Buenos Aires mirando el celular",
+   "busquedas": [
+    "subte celular",
+    "Buenos Aires subway passengers"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 195.43,
+   "hasta": 197.63
+  },
+  {
+   "bloque": 18,
+   "empieza": "¿Un video con publicidad",
+   "idea": "Cultura y avisos conviven en el mismo lugar",
+   "tipo": "filmacion",
+   "se_ve": "Pantallas publicitarias encendidas de noche junto al Obelisco",
+   "busquedas": [
+    "Obelisco noche",
+    "Buenos Aires Obelisk night"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 197.63,
+   "hasta": 200.91
+  },
+  {
+   "bloque": 19,
+   "empieza": "La resolución que sumó internet",
+   "idea": "La lectura grabada también entra en la tarifa",
+   "tipo": "foto",
+   "se_ve": "Micrófono de estudio de una radio argentina, entero y grande en cuadro",
+   "busquedas": [
+    "micrófono radio",
+    "micrófono"
+   ],
+   "archivos": [
+    "Argentina oficial",
+    "Argentina histórica"
+   ],
+   "dibujo": "",
+   "calco": "micrófono",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 200.91,
+   "hasta": 203.49
+  },
+  {
+   "bloque": 19,
+   "empieza": "para las obras literarias y",
+   "idea": "La norma nombra las obras orales difundidas en internet",
+   "tipo": "documento",
+   "se_ve": "Resolución 662/2022: rubro 15, puesta a disposición y comunicación pública en entorno digital, renglón de obras literarias y orales",
+   "busquedas": [
+    "Resolución FNA 662/2022 rubro 15"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya el renglón de obras literarias y orales",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "(Resolución FNA 662, 2022)",
+   "color": false,
+   "personas": [],
+   "desde": 203.49,
+   "hasta": 207.65
+  },
+  {
+   "bloque": 19,
+   "empieza": "pero no usa ni la",
+   "idea": "No aclara qué pasa con quien lee gratis",
+   "tipo": "filmacion",
+   "se_ve": "Narradora leyendo cuentos en voz alta a un grupo de chicos en una plaza o biblioteca popular argentina",
+   "busquedas": [
+    "narración cuentos",
+    "biblioteca popular",
+    "storytelling reading aloud"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 207.65,
+   "hasta": 212.17
+  },
+  {
+   "bloque": 20,
+   "empieza": "¿Por qué el Estado se",
+   "idea": "El Estado sostiene una gran estructura cultural",
+   "tipo": "foto",
+   "se_ve": "Fachada del ex Centro Cultural Kirchner, el antiguo Correo Central, en Buenos Aires",
+   "busquedas": [
+    "Centro Cultural Kirchner",
+    "Correo Central"
+   ],
+   "archivos": [
+    "Argentina oficial",
+    "Gobierno argentino"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 212.17,
+   "hasta": 215.24
+  },
+  {
+   "bloque": 20,
+   "empieza": "¿Por qué la cuenta le",
+   "idea": "Paga el que salva un libro del olvido",
+   "tipo": "filmacion",
+   "se_ve": "Restauración de un libro antiguo, entero en cuadro, con movimientos lentos",
+   "busquedas": [
+    "restauración libro",
+    "old book restoration"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "libro antiguo",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 215.24,
+   "hasta": 219.69
+  },
+  {
+   "bloque": 21,
+   "empieza": "Imaginemos a una persona",
+   "idea": "Alguien graba cuentos solo, en casa y gratis",
+   "tipo": "dibujo",
+   "se_ve": "Sobre rojo pleno, una pieza con cama y ventana, una figura simple con un libro frente a un micrófono, y una flecha que sale hacia una pantalla",
+   "busquedas": [],
+   "archivos": [],
+   "dibujo": "El lápiz crema traza la pieza, la figura, el libro y el micrófono; la línea roja sale del micrófono y llega a la pantalla",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 219.69,
+   "hasta": 224.25
+  },
+  {
+   "bloque": 21,
+   "empieza": "¿no les causa curiosidad",
+   "idea": "El personaje es de todos y se cobra igual",
+   "tipo": "foto",
+   "se_ve": "Ilustración o grabado de Martín Fierro, el gaucho entero y grande, de una edición antigua",
+   "busquedas": [
+    "Martín Fierro ilustración",
+    "Martín Fierro grabado"
+   ],
+   "archivos": [
+    "Argentina histórica"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "Martín Fierro",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 224.25,
+   "hasta": 225.87
+  },
+  {
+   "bloque": 21,
+   "empieza": "le quiera cobrar por hacer",
+   "idea": "Del otro lado está el Estado nacional",
+   "tipo": "filmacion",
+   "se_ve": "Casa Rosada con la bandera argentina flameando, en años recientes",
+   "busquedas": [
+    "Casa Rosada bandera",
+    "Casa Rosada Buenos Aires"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 225.87,
+   "hasta": 229.94
+  },
+  {
+   "bloque": 22,
+   "empieza": "Y me queda la duda",
+   "idea": "Hay gente que rastrea quién usa obras viejas",
+   "tipo": "documento",
+   "se_ve": "Nota de La Nación de junio de 2017: solo el titular sobre los «sabuesos cultos» y cómo recauda el Fondo, un pasaje distinto del porcentaje ya visto",
+   "busquedas": [
+    "La Nación sabuesos cultos"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja subraya el titular",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "(La Nación, 2017)",
+   "color": false,
+   "personas": [],
+   "desde": 229.94,
+   "hasta": 233.96
+  },
+  {
+   "bloque": 23,
+   "empieza": "En Argentina se necesita un",
+   "idea": "Leer un clásico termina en un asunto legal",
+   "tipo": "filmacion",
+   "se_ve": "Palacio de Tribunales de Buenos Aires, con gente que sube la escalinata",
+   "busquedas": [
+    "Palacio Justicia",
+    "Tribunales Buenos Aires"
+   ],
+   "archivos": [],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 233.96,
+   "hasta": 235.82
+  },
+  {
+   "bloque": 23,
+   "empieza": "hasta para leer en voz",
+   "idea": "El autor es Hernández, muerto hace más de un siglo",
+   "tipo": "foto",
+   "se_ve": "José Hernández, retrato distinto de los anteriores, en primer plano y quieto",
+   "busquedas": [
+    "José Hernández",
+    "José Hernández foto"
+   ],
+   "archivos": [
+    "Archivo General de la Nación",
+    "Argentina histórica"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [
+    "José Hernández"
+   ],
+   "desde": 235.82,
+   "hasta": 239.54
+  },
+  {
+   "bloque": 23,
+   "empieza": "¿eso es defender la cultura",
+   "idea": "El gaucho es la cultura que se dice defender",
+   "tipo": "foto",
+   "se_ve": "Estatua o monumento de Martín Fierro en la Argentina, entero y grande en cuadro",
+   "busquedas": [
+    "monumento Martín Fierro",
+    "estatua Martín Fierro"
+   ],
+   "archivos": [
+    "Argentina histórica",
+    "Calles de Buenos Aires"
+   ],
+   "dibujo": "",
+   "calco": "",
+   "ficticio": "Martín Fierro",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 239.54,
+   "hasta": 241.32
+  },
+  {
+   "bloque": 23,
+   "empieza": "o usufructuar del esfuerzo ajeno",
+   "idea": "Queda el libro y la pregunta sobre quién gana",
+   "tipo": "filmacion",
+   "se_ve": "Manos que cierran despacio un libro viejo sobre una mesa de madera",
+   "busquedas": [
+    "manos libro",
+    "closing old book"
+   ],
+   "archivos": [],
+   "dibujo": "La línea roja llega al libro, su último punto, y deja conectada toda la historia",
+   "calco": "",
+   "ficticio": "",
+   "en_pantalla": "",
+   "cita": "",
+   "color": false,
+   "personas": [],
+   "desde": 241.32,
+   "hasta": 243.23
+  }
+ ],
+ "musica": {
+  "epoca_y_lugar": "Argentina actual, con un eco criollo muy leve en la guitarra por el Martín Fierro, sin postal folclórica",
+  "sonido_propio": "Páginas de un libro que se pasan, usado poco; no hay lista de sonidos disponible, así que queda sin asignar",
+  "tramos": [
+   {
+    "desde_bloque": 0,
+    "clima": "Curioso y tranquilo, una pregunta que se abre",
+    "instrumentos": "Guitarra pulsada, piano suave y contrabajo",
+    "animos": [
+     "Mysterious",
+     "Relaxed"
+    ],
+    "timbres": [
+     "Guitar",
+     "Piano",
+     "Bass"
+    ],
+    "pulso": "medio",
+    "nivel": "normal"
+   },
+   {
+    "desde_bloque": 7,
+    "clima": "Sobrio, con tensión contenida: proyectos, leyes y decretos",
+    "instrumentos": "Cuerdas pulsadas que se repiten, contrabajo y marimba",
+    "animos": [
+     "Somber",
+     "Driving"
+    ],
+    "timbres": [
+     "Strings",
+     "Bass",
+     "Marimba"
+    ],
+    "pulso": "medio",
+    "nivel": "normal"
+   },
+   {
+    "desde_bloque": 13,
+    "clima": "Cercano y curioso, como una cuenta que se va sumando",
+    "instrumentos": "Marimba y piano que se contestan, con guitarra",
+    "animos": [
+     "Mysterious",
+     "Grooving"
+    ],
+    "timbres": [
+     "Marimba",
+     "Piano",
+     "Guitar"
+    ],
+    "pulso": "medio",
+    "nivel": "normal"
+   },
+   {
+    "desde_bloque": 20,
+    "clima": "Más despojado, queda abierto para las preguntas finales",
+    "instrumentos": "Piano solo y guitarra espaciada",
+    "animos": [
+     "Calming",
+     "Mysterious"
+    ],
+    "timbres": [
+     "Piano",
+     "Guitar"
+    ],
+    "pulso": "lento",
+    "nivel": "bajo"
+   }
+  ],
+  "sonidos": [],
+  "evitar": "Épica, tono de villano, violines llorosos, golpes de suspenso, tango o folclore de postal y letra cantada"
+ },
+ "avisos": []
+}
