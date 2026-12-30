@@ -29,4 +29,4 @@ class Pruebas(unittest.TestCase):
         self.assertEqual(a.parte('archivo',self.t.name),(.25,'1 de 4 imágenes'));os.makedirs(self.t.name+'/render/partes-x')
         for n in('000.mp4','001.mp4','002.mp4.tmp.mp4'):open(self.t.name+'/render/partes-x/'+n,'w').close()
         self.assertEqual(a.parte('render',self.t.name,48),(.5,'parte 3 de 4'))
-unittest.main()
+if __name__ == '__main__': unittest.main()

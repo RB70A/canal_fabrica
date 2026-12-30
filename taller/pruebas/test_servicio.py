@@ -325,4 +325,4 @@ class Pruebas(unittest.TestCase):
         v=self.pedir()[1]['video'];self.marca(v,'aprobar');self.corre();e=s.estados()[v];self.assertEqual((e['canal'],e['guia'],len(e['salidas'])),('Principal','01-archivo-rojo-lapiz',2));self.assertIn('ensayo a X; clip a X',ce.lee(s.BOVEDA+'/Canal.md'))
     def test_idea_que_cambio_de_carpeta(self):
         v=self.pedir()[1]['video'];p=s.VIDEOS+'/'+v+'/estado.json';e=json.loads(ce.lee(p));e['idea']='Idea A.md';s.guarda(p,e);self.assertIsNone(self.corre());self.assertEqual(self.n,2)
-unittest.main()
+if __name__ == '__main__': unittest.main()

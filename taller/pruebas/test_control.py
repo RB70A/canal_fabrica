@@ -14,4 +14,4 @@ class Pruebas(unittest.TestCase):
     def test_pausa_antes_de_una_cita(self):
         W='dijo que "me ha derrotado" esto y "uno" fin'.split();T=[(i*.5,i*.5+.45) for i in range(len(W))];y,t=v.pausa_citas(np.ones(6000,np.float32),W,T,1000)
         self.assertAlmostEqual(t[2][0]-t[1][1],.45,places=2);self.assertAlmostEqual(t[7][0]-t[6][1],.05,places=2);self.assertAlmostEqual(len(y)-6000,400,delta=2)
-unittest.main()
+if __name__ == '__main__': unittest.main()
