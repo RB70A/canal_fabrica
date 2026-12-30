@@ -14,7 +14,7 @@ Esta nota la escribe el sistema. Lo que cambies acá se pierde.
 ### Principal
 Guía 01-archivo-rojo-lapiz: ensayo a X; clip a X.
 - [[Juguetes 2005-2015]]: video aprobado
-- [[El peaje para usar el Martín Fierro]]: voz y escenas listas; sigue el archivo, en [[Escenas El peaje para usar el Martín Fierro]]
+- [[El peaje para usar el Martín Fierro]]: video armado con música; falta el control, en [[Escenas El peaje para usar el Martín Fierro]]
 - [[El precio de cobrar en 48 horas]]: video aprobado
 
 ### Próceres
@@ -26,6 +26,3 @@ Nada por ahora.
 - [[Por qué el Falcon verde da miedo]]: guion, canal Principal
 - [[Quién le paga al científico]]: guion, canal Principal
 - [[Idea Bolivia]]: idea, canal Principal
-
-## Trabajando ahora
-- 2026-12-28-el-peaje-para-usar-el-martin-fierro

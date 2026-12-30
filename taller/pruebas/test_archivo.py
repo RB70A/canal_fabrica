@@ -31,6 +31,15 @@ class Pruebas(unittest.TestCase):
         for l in ('','CC BY-NC 2.0','by-nd','CC BY-NC-SA 4.0','Fair use','Copyrighted','https://creativecommons.org/licenses/by-nc-nd/3.0/'): self.assertFalse(a.libre(l),l)
     def test_descarta_lo_que_no_es_libre_o_es_chico(self):
         self.hay['gato']=[pagina('nc','CC BY-NC 4.0'),pagina('chica',w=300),pagina('bien')];self.assertEqual([c['titulo'] for c in a.busca(['gato'],'foto',self.red)],['bien']);self.assertEqual(a.busca(['gato'],'foto',self.red,lambda t:'bien' in t),[])
+    def test_pixabay_solo_objetos_y_nada_de_ia(self):
+        from unittest import mock
+        def h(i,et,y='2022',ia=False): return dict(id=i,tags=et,type='film',heading='v%d'%i,user='u',pageURL='https://pixabay.com/videos/id-%d/'%i,duration=12,isAiGenerated=ia,videos={k:dict(url=f'https://cdn.pixabay.com/video/{y}/03/19/{i}_{k}.mp4',thumbnail='https://cdn.pixabay.com/m.jpg',width=w,height=w*9//16) for k,w in (('large',3840),('small',1920),('tiny',960))})
+        hs=[h(1,'libro antiguo, vela'),h(2,'libros antiguos, vela',ia=True),h(3,'libro antiguo, generado por IA'),h(4,'martín pescador, río'),h(5,'libro antiguo','2009')];ps=[]
+        def red(u): ps.append(u);return json.dumps(dict(hits=hs)).encode()
+        with mock.patch.object(a.claves,'clave',lambda n:'k'):
+            o=a.pixabay('libros antiguos','filmacion',red,(2016,2036));self.assertEqual([c['id'] for c in o],['px:1']);self.assertIn('_small',o[0]['url']);self.assertEqual(a.ano(o[0]),2022);ps.clear()
+            self.assertEqual(a.pixabay('Martín Fierro','filmacion',red),[]);self.assertEqual(a.pixabay('libro','foto',red),[]);self.assertEqual(ps,[])
+        with mock.patch.object(a.claves,'clave',lambda n:''): self.assertEqual(a.pixabay('libro','filmacion',red),[])
     def test_no_repite_y_dice_lo_que_se_oye(self):
         r=self.arma([esc(),esc(d=2.,h=5.),esc('dibujo')],lambda k,t:dict(escena=k,opciones=[1,2],motivo='m',otras_busquedas=[]));x=[y['archivo'] for y in r['escenas']];self.assertEqual({x[0]['titulo'],x[1]['titulo']},{'gato1','gato2'});self.assertIsNone(x[2]);self.assertEqual(r['faltan'],[]);self.assertTrue(os.path.exists(self.t.name+'/'+x[0]['ruta']));self.assertEqual(x[0]['autor'],'Ana');self.assertEqual(a.dice(VOZ,esc(d=2.,h=5.)),'dos tres')
     def test_busca_de_nuevo_y_si_no_hay_sigue(self):

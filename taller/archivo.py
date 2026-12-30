@@ -1,5 +1,5 @@
 """Archivo: busca fotos, filmaciones y documentos para cada escena, Claude los mira y elige, y quedan bajados con su licencia.
-Agus no decide nada acá (28/12/2026). Solo entra material libre: dominio público, CC0, CC BY y CC BY-SA. Lo único ajeno son capturas de las fuentes del guion, como cita.
+Agus no decide nada acá (28/12/2026). Solo entra material libre: dominio público, CC0, CC BY y CC BY-SA. De Pixabay, solo filmaciones de objetos y ambientes, con su propia licencia. Lo único ajeno son capturas de las fuentes del guion, como cita.
 """
 import base64, concurrent.futures as cf, csv, difflib, hashlib, html, io, json, os, re, shutil, subprocess, tempfile, threading, time, unicodedata, urllib.error, urllib.parse as up, urllib.request as ur
 import cv2, numpy as np
@@ -138,6 +138,18 @@ def libros(q, tipo, red, ep=None):     # portadas de ediciones viejas en Interne
     if not pal: return []
     d = json.loads(red('https://archive.org/advancedsearch.php?' + up.urlencode([('q', f'mediatype:texts AND title:({pal}) AND possible-copyright-status:NOT_IN_COPYRIGHT AND date:[1500-01-01 TO 1929-12-31] AND NOT date:[1900-01-01 TO 1900-12-31]')] + [('fl[]', x) for x in ('identifier', 'title', 'date', 'creator')] + [('rows', 3), ('output', 'json')])))
     return [c for c in (dict(id='ia:' + r['identifier'], titulo=limpio(r.get('title')) + ', portada del libro', detalle='', autor=limpio(r.get('creator') if isinstance(r.get('creator'), str) else ', '.join(r.get('creator') or []))[:120] or 'sin autor indicado', licencia='Dominio público, según Internet Archive', fecha=str(r.get('date') or '')[:10], enlace='https://archive.org/details/' + r['identifier'], url=f"https://archive.org/download/{r['identifier']}/page/title_w1600.jpg", mini=f"https://archive.org/download/{r['identifier']}/page/title_w500.jpg", dura=0, origen='Internet Archive', clase='foto') for r in d.get('response', {}).get('docs', [])) if en_rango(c, ep)]
+def pixabay(q, tipo, red, ep=None, lang='es'):     # filmaciones de objetos y ambientes, nada más: personas, hechos y lugares salen de Wikimedia y los archivos argentinos (Agus, 30/12/2026)
+    k = claves.clave('pixabay')
+    if tipo != 'filmacion' or not k: return []
+    raiz = lambda w: re.sub('(es|s)$', '', junto(w)); pal = [raiz(w) for w in re.findall(r'\w+', q) if len(w) > 3]; o = []
+    if not pal or re.search(r'\b(?!(?:Buenos|Aires|Argentin\w+)\b)[A-ZÁÉÍÓÚÑ]\w+', q): return []     # un nombre propio es una persona o un lugar: eso no sale de acá
+    for h in json.loads(recordado(red, 'https://pixabay.com/api/videos/?' + up.urlencode(dict(key=k, q=q[:100], lang=lang, per_page=50, safesearch='true')))).get('hits', []):
+        et = limpio(h.get('tags')); ws = [raiz(w) for w in re.findall(r'\w+', et)]
+        if h.get('isAiGenerated') or re.search(r'generad\w+ por ia|ai.generated|inteligencia artificial', et, re.I) or h.get('type') == 'animation' or not all(any(w.startswith(p) for w in ws) for p in pal): continue     # nada hecho por IA; y cuando no encuentra, rellena con otra cosa: tienen que estar todas las palabras
+        vs = sorted((v for v in h['videos'].values() if v.get('url') and v.get('width', 0) >= 1280), key=lambda v: (v['width'] < 1920, v['width'])); m = re.search(r'/video/((?:19|20)\d\d)/', vs[0]['url']) if vs else None
+        if not m or vs[0]['width'] < vs[0]['height']: continue
+        o.append(dict(id=f"px:{h['id']}", titulo=limpio(h.get('heading') or h.get('name') or et[:60]), detalle=et[:300], autor=limpio(h.get('user'))[:120] or 'sin autor indicado', licencia='Licencia de contenido de Pixabay', fecha=f'subida a Pixabay en {m[1]}', enlace=h['pageURL'], url=vs[0]['url'], mini=vs[0]['thumbnail'], dura=float(h.get('duration') or 0), origen='Pixabay', clase='filmacion'))
+    o = [c for c in o if en_rango(c, ep)][:4]; return o or (pixabay(q, tipo, red, ep, 'en') if lang == 'es' else [])     # las búsquedas vienen en los dos idiomas
 fechas = lambda ep: f' AND date:[{ep[0]}-01-01 TO {ep[1]}-12-31]' if ep else ''
 COLECCIONES = ('prelinger', 'universal_newsreels', 'FedFlix', 'newsandpublicaffairs_nara')     # en Internet Archive cualquiera pone «dominio público»: solo colecciones conocidas
 def internet_archive(q, tipo, red, fondo='', ep=None):
@@ -190,6 +202,11 @@ def busca(qs, tipo, red, vetada=lambda t: None, sin=(), en=(), ep=None):     # p
     for q in qs[:3]:
         if tipo == 'filmacion' and len(o['filmacion']) < 2: suma(general, q, 'filmacion')
         if len(o['foto']) < (1 if tipo == 'filmacion' else 2): suma(general, q, 'foto')
+    if tipo == 'filmacion' and de_red(red):     # dos lugares para Pixabay, detrás de lo de Wikimedia: a veces lo que trae Wikimedia no tiene nada que ver y lo tapaba (30/12/2026)
+        w = o['filmacion']; o['filmacion'] = []
+        for q in qs[:3]:
+            if len(o['filmacion']) < 2: suma(pixabay, q, 'filmacion')
+        x = o['filmacion'][:2]; o['filmacion'] = w[:2] + x + w[2:]
     if openverse not in otros and len(o['foto']) + len(o['filmacion']) < 4:
         for q in qs[:2]: suma(openverse, q, 'foto')
     if len(o['foto']) + len(o['filmacion']) < 2:     # último recurso: el tema solo, sin las palabras de la escena

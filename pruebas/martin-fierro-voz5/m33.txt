@@ -1,0 +1,25 @@
+muestra 5 {'dura': 14.6, 'tono': 85.9, 'varia': 11.1}
+00-33.wav 5.6s tono 75 varia 4.7 dist 97 ppm 225 punt 0.98 
+01-33.wav 7.8s tono 74 varia 3.6 dist 98 ppm 176 punt 1.00 
+02-33.wav 8.8s tono 82 varia 11.7 dist 81 ppm 184 punt 1.00 
+03-33.wav 9.0s tono 81 varia 11.1 dist 84 ppm 194 punt 0.99 
+04-33.wav 7.7s tono 81 varia 9.5 dist 132 ppm 188 punt 1.00 
+05-33.wav 9.8s tono 87 varia 7.8 dist 76 ppm 209 punt 1.00 
+06-33.wav 12.8s tono 93 varia 10.8 dist 65 ppm 197 punt 1.00 
+07-33.wav 15.5s tono 99 varia 12.3 dist 135 ppm 209 punt 0.99 
+08-33.wav 10.4s tono 87 varia 9.1 dist 53 ppm 179 punt 1.00 
+09-33.wav 10.1s tono 96 varia 12.3 dist 109 ppm 143 punt 0.99 
+10-33.wav 7.2s tono 75 varia 7.3 dist 57 ppm 242 punt 0.90 ['sube al final en «después.»']
+11-33.wav 9.8s tono 80 varia 9.1 dist 125 ppm 221 punt 0.88 ['sube al final en «palabra.»']
+12-33.wav 6.2s tono 77 varia 7.6 dist 104 ppm 183 punt 0.98 
+13-33.wav 6.4s tono 94 varia 9.4 dist 112 ppm 244 punt 1.00 
+14-33.wav 10.4s tono 91 varia 9.1 dist 121 ppm 179 punt 1.00 
+15-33.wav 12.3s tono 96 varia 13.1 dist 62 ppm 190 punt 1.00 
+16-33.wav 9.6s tono 81 varia 7.6 dist 45 ppm 200 punt 1.00 
+17-33.wav 12.2s tono 80 varia 7.1 dist 95 ppm 207 punt 1.00 
+18-33.wav 5.0s tono 106 varia 15.8 dist 125 ppm 181 punt 1.00 
+19-33.wav 10.1s tono 78 varia 8.7 dist 141 ppm 190 punt 1.00 
+20-33.wav 6.9s tono 73 varia 6.4 dist 59 ppm 192 punt 1.00 
+21-33.wav 9.0s tono 85 varia 8.8 dist 73 ppm 208 punt 1.00 
+22-33.wav 2.7s tono 80 varia 12.7 dist 123 ppm 287 punt 1.00 
+23-33.wav 10.4s tono 81 varia 13.4 dist 81 ppm 179 punt 1.00 

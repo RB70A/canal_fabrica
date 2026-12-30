@@ -52,10 +52,11 @@ Cambiado el 29/12/2026, a pedido de Agus: Wikimedia no puede ser lo único.
 4. **Flickr,** a través de Openverse, con las licencias que permiten ganar plata.
 5. **Libros viejos** de Internet Archive: portadas anteriores a 1930, para temas de esa época y personajes ficticios.
 6. El buscador general de Wikimedia, solo si falta. Es el que contesta «ocupado».
+7. **Pixabay,** solo para filmaciones de objetos y ambientes (libros, imprentas, fábricas, calles). Ocupa hasta dos de las opciones, detrás de lo de Wikimedia, y se elige mirándolas. Aprobado por Agus el 30/12/2026. Personas, hechos y lugares nunca salen de ahí. Se descarta lo hecho por IA, lo que no trae todas las palabras buscadas y lo subido fuera de los años del tema.
 
 Google y Bing no se pueden usar: Google no acepta clientes nuevos y cierra el 1/1/2027, y Bing cerró el 11/8/2025. Además, un buscador muestra fotos con dueño.
 
-Faltan Pexels y Pixabay, para filmaciones de objetos comunes. Son gratis, pero la cuenta la abre Agus.
+Falta Pexels, para lo mismo que Pixabay: el 30/12/2026 no estaba dando claves.
 
 ## Archivo de medios
 Aprobado por Agus el 28/12/2026. No tiene licencia libre: va en tomas cortas y siempre citado en pantalla.
@@ -70,4 +71,4 @@ Aprobado por Agus el 28/12/2026. No tiene licencia libre: va en tomas cortas y s
 | Archivo de RTA, TV Pública y Radio Nacional ([condiciones](https://www.archivorta.com.ar/reglamento/)) | Tarifa publicada en 2024: 1.470 dólares el minuto de video hasta 5 minutos, y 210 por foto. Pide estar inscripto como productora | Casi nunca |
 
 ## Regla
-Menos el archivo de medios, solo dominio público, CC0, CC BY y CC BY-SA. El programa mira la licencia de cada archivo, aunque el fondo entero sea libre.
+Menos el archivo de medios y Pixabay, que tiene su propia licencia, solo dominio público, CC0, CC BY y CC BY-SA. El programa mira la licencia de cada archivo, aunque el fondo entero sea libre.

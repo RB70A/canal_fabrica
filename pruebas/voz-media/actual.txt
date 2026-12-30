@@ -1,0 +1,12 @@
+actual-00-31.wav 6.3 tono 72 varia 4.4 0.98  ¿Cuánto tiempo tiene que pasar de muerte a un autor para que el Estado argentino deje de querer cobrarte por su obra?
+actual-00-32.wav 5.9 tono 72 varia 6.0 1.0  
+actual-00-33.wav 6.0 tono 71 varia 6.5 1.0  
+actual-02-31.wav 9.2 tono 77 varia 7.2 1.0  
+actual-02-32.wav 8.6 tono 72 varia 4.9 0.99  
+actual-02-33.wav 8.7 tono 75 varia 5.3 1.0  
+actual-07-31.wav 17.9 tono 71 varia 5.1 0.99  
+actual-07-32.wav 16.8 tono 73 varia 5.8 0.99  
+actual-07-33.wav 17.3 tono 74 varia 5.2 0.99  
+actual-21-31.wav 10.2 tono 75 varia 3.7 1.0  
+actual-21-32.wav 9.0 tono 75 varia 5.3 1.0  
+actual-21-33.wav 9.8 tono 75 varia 4.2 1.0  

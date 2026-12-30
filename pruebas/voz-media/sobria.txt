@@ -1,0 +1,12 @@
+sobria-00-31.wav 5.4 tono 71 varia 5.8 1.0  
+sobria-00-32.wav 6.1 tono 72 varia 8.6 1.0  
+sobria-00-33.wav 5.4 tono 77 varia 4.7 0.99  
+sobria-02-31.wav 8.0 tono 85 varia 6.7 1.0  
+sobria-02-32.wav 8.8 tono 72 varia 7.1 1.0  
+sobria-02-33.wav 8.8 tono 73 varia 8.8 0.98  Uno supone que, cuando los derechos de un autor vencen, la obra pasa a hacer de todos y cualquiera puede imprimirla, leerla en voz alta o adaptarla.
+sobria-07-31.wav 17.6 tono 78 varia 8.2 0.99  
+sobria-07-32.wav 15.4 tono 79 varia 9.1 0.99  
+sobria-07-33.wav 15.0 tono 88 varia 12.3 0.99  
+sobria-21-31.wav 8.6 tono 72 varia 5.6 1.0  
+sobria-21-32.wav 8.6 tono 78 varia 9.0 1.0  
+sobria-21-33.wav 9.0 tono 72 varia 8.0 1.0  

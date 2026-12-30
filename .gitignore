@@ -39,3 +39,7 @@ voz/openslr61/
 
 # Miniaturas del archivo propio: se vuelven a generar
 guiones/archivo/miniaturas/
+
+# Audio y render de las pruebas de video: se vuelven a generar
+pruebas/martin-fierro-voz5/audio/
+pruebas/martin-fierro-voz5/render/

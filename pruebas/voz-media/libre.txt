@@ -1,0 +1,12 @@
+libre-00-31.wav 5.1 tono 70 varia 3.5 1.0  
+libre-00-32.wav 6.2 tono 70 varia 6.5 0.99  
+libre-00-33.wav 6.6 tono 71 varia 6.4 0.98  ¿Cuánto tiempo tiene que pasar de muerte a un autor para que el Estado argentino deje de querer cobrarte por su obra?
+libre-02-31.wav 7.8 tono 76 varia 7.8 0.97  Uno supone que, cuando los derechos de un autor vencen, la obra pasa a hacer de todo si cualquiera puede imprimirla, leerla en voz alta o adaptarla.
+libre-02-32.wav 10.9 tono 70 varia 6.9 0.98  Uno, supone que, cuando los derechos de un autor vencen, la obra pasa a hacer de todos y cualquiera puede imprimirla, leerla en voz alta, o adaptarla.
+libre-02-33.wav 8.3 tono 77 varia 9.1 1.0  
+libre-07-31.wav 16.8 tono 76 varia 7.3 0.99  
+libre-07-32.wav 15.7 tono 73 varia 8.2 0.99  
+libre-07-33.wav 15.2 tono 79 varia 8.7 0.99  
+libre-21-31.wav 8.6 tono 67 varia 3.9 1.0  
+libre-21-32.wav 8.6 tono 83 varia 10.2 1.0  
+libre-21-33.wav 8.8 tono 81 varia 8.7 1.0  

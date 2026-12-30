@@ -1,6 +1,6 @@
 {
  "video": "2026-12-28-el-peaje-para-usar-el-martin-fierro",
- "estado": "escenas",
+ "estado": "render",
  "idea": "Idea guion dominio público pagante.md",
  "aclaracion": "",
  "guion": "guiones/guiones/El peaje para usar el Martín Fierro.md",
@@ -382,6 +382,37 @@
   "cuantas": 72,
   "flojas": 0
  },
+ "archivo": {
+  "huella": "014fb0e641017341",
+  "con": 56,
+  "faltan": 0
+ },
  "nota_imagenes": "No encontré imágenes para todo: 21% del tiempo va con dibujos o frases, más de lo que pediste. Están en 0:02, 0:19, 0:22, 0:57, 1:25, 1:28, 1:39, 2:07, 2:21, 2:43, 2:49, 3:11, 3:20, 3:39, 3:59",
- "solo": []
+ "control": {
+  "huella": "014fb0e641017341",
+  "vueltas": 1,
+  "mal": [],
+  "cambiadas": [],
+  "saber": [
+   "21% del tiempo con dibujos",
+   "2 filmaciones de 41 imágenes"
+  ]
+ },
+ "render": {
+  "huella": "014fb0e641017341",
+  "dura": 244.83,
+  "tomas": 71
+ },
+ "musica": {
+  "huella": "014fb0e641017341",
+  "opcion": 0,
+  "receta": "caminata",
+  "temas": [],
+  "sonidos": [],
+  "fecha": "2026-12-29T22:41:00"
+ },
+ "control_final": {
+  "huella": "014fb0e641017341",
+  "mal": []
+ }
 }
