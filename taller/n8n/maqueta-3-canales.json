@@ -1,0 +1,1505 @@
+[
+ {
+  "id": "canalmaqueta0003",
+  "name": "La fábrica terminada: 3 canales (maqueta)",
+  "active": false,
+  "nodes": [
+   {
+    "id": "m3-c00",
+    "name": "Cartel 0",
+    "type": "n8n-nodes-base.stickyNote",
+    "typeVersion": 1,
+    "position": [
+     -90,
+     -170
+    ],
+    "parameters": {
+     "content": "## 1. Temas y canales\nCada canal tiene su guía: temas, tono, voz, estética, música y formatos",
+     "width": 2162,
+     "height": 620,
+     "color": 7
+    }
+   },
+   {
+    "id": "m3-c01",
+    "name": "Cartel 1",
+    "type": "n8n-nodes-base.stickyNote",
+    "typeVersion": 1,
+    "position": [
+     -90,
+     510
+    ],
+    "parameters": {
+     "content": "## 2. Guion\nSe escribe y se corrige solo. Te avisa y tenés tiempo para frenarlo",
+     "width": 2162,
+     "height": 480,
+     "color": 7
+    }
+   },
+   {
+    "id": "m3-c02",
+    "name": "Cartel 2",
+    "type": "n8n-nodes-base.stickyNote",
+    "typeVersion": 1,
+    "position": [
+     -90,
+     1050
+    ],
+    "parameters": {
+     "content": "## 3. Video\nTodo solo, en tu PC, un video por vez",
+     "width": 2162,
+     "height": 480,
+     "color": 7
+    }
+   },
+   {
+    "id": "m3-c03",
+    "name": "Cartel 3",
+    "type": "n8n-nodes-base.stickyNote",
+    "typeVersion": 1,
+    "position": [
+     -90,
+     1590
+    ],
+    "parameters": {
+     "content": "## 4. Publicar\nHermes publica según la agenda, en las cuentas de cada canal",
+     "width": 2162,
+     "height": 760,
+     "color": 7
+    }
+   },
+   {
+    "id": "m3-c04",
+    "name": "Cartel 4",
+    "type": "n8n-nodes-base.stickyNote",
+    "typeVersion": 1,
+    "position": [
+     -90,
+     2410
+    ],
+    "parameters": {
+     "content": "## 5. Medir y aprender\nCuando terminaron los tres canales",
+     "width": 2162,
+     "height": 480,
+     "color": 7
+    }
+   },
+   {
+    "id": "m3-05",
+    "name": "Empezar (a mano)",
+    "type": "n8n-nodes-base.manualTrigger",
+    "typeVersion": 1,
+    "position": [
+     0,
+     0
+    ],
+    "parameters": {}
+   },
+   {
+    "id": "m3-06",
+    "name": "Respuestas de prueba",
+    "type": "n8n-nodes-base.set",
+    "typeVersion": 3.4,
+    "position": [
+     230,
+     0
+    ],
+    "parameters": {
+     "mode": "raw",
+     "jsonOutput": "{\n  \"canales\": [\n    {\n      \"canal\": 1,\n      \"nombre\": \"X\",\n      \"lo_frenaste\": false,\n      \"guion_pasa\": true,\n      \"video_pasa\": true,\n      \"apruebo_mejora\": true\n    },\n    {\n      \"canal\": 2,\n      \"nombre\": \"Facebook e Instagram A\",\n      \"lo_frenaste\": false,\n      \"guion_pasa\": true,\n      \"video_pasa\": true,\n      \"apruebo_mejora\": true\n    },\n    {\n      \"canal\": 3,\n      \"nombre\": \"YouTube y clips\",\n      \"lo_frenaste\": false,\n      \"guion_pasa\": true,\n      \"video_pasa\": true,\n      \"apruebo_mejora\": true\n    }\n  ]\n}",
+     "options": {}
+    }
+   },
+   {
+    "id": "m3-07",
+    "name": "Proponer temas",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     460,
+     0
+    ],
+    "parameters": {},
+    "notes": "Claude: efemérides, noticias y lo que anduvo",
+    "notesInFlow": true
+   },
+   {
+    "id": "m3-08",
+    "name": "Sumar tus ideas",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     690,
+     0
+    ],
+    "parameters": {},
+    "notes": "Obsidian. Pasan primero",
+    "notesInFlow": true
+   },
+   {
+    "id": "m3-09",
+    "name": "Un tema por canal",
+    "type": "n8n-nodes-base.splitOut",
+    "typeVersion": 1,
+    "position": [
+     920,
+     0
+    ],
+    "parameters": {
+     "fieldToSplitOut": "canales",
+     "options": {}
+    }
+   },
+   {
+    "id": "m3-10",
+    "name": "Un video por vez",
+    "type": "n8n-nodes-base.splitInBatches",
+    "typeVersion": 3,
+    "position": [
+     1150,
+     0
+    ],
+    "parameters": {
+     "options": {}
+    }
+   },
+   {
+    "id": "m3-11",
+    "name": "¿Qué guía usa?",
+    "type": "n8n-nodes-base.switch",
+    "typeVersion": 3.2,
+    "position": [
+     1380,
+     0
+    ],
+    "parameters": {
+     "rules": {
+      "values": [
+       {
+        "conditions": {
+         "options": {
+          "caseSensitive": true,
+          "leftValue": "",
+          "typeValidation": "strict",
+          "version": 2
+         },
+         "combinator": "and",
+         "conditions": [
+          {
+           "id": "equals1",
+           "leftValue": "={{ $json.canal }}",
+           "rightValue": 1,
+           "operator": {
+            "type": "number",
+            "operation": "equals"
+           }
+          }
+         ]
+        },
+        "renameOutput": true,
+        "outputKey": "Canal 1"
+       },
+       {
+        "conditions": {
+         "options": {
+          "caseSensitive": true,
+          "leftValue": "",
+          "typeValidation": "strict",
+          "version": 2
+         },
+         "combinator": "and",
+         "conditions": [
+          {
+           "id": "equals2",
+           "leftValue": "={{ $json.canal }}",
+           "rightValue": 2,
+           "operator": {
+            "type": "number",
+            "operation": "equals"
+           }
+          }
+         ]
+        },
+        "renameOutput": true,
+        "outputKey": "Canal 2"
+       },
+       {
+        "conditions": {
+         "options": {
+          "caseSensitive": true,
+          "leftValue": "",
+          "typeValidation": "strict",
+          "version": 2
+         },
+         "combinator": "and",
+         "conditions": [
+          {
+           "id": "equals3",
+           "leftValue": "={{ $json.canal }}",
+           "rightValue": 3,
+           "operator": {
+            "type": "number",
+            "operation": "equals"
+           }
+          }
+         ]
+        },
+        "renameOutput": true,
+        "outputKey": "Canal 3"
+       }
+      ]
+     },
+     "options": {}
+    }
+   },
+   {
+    "id": "m3-12",
+    "name": "Guía canal 1",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     1679,
+     -20
+    ],
+    "parameters": {},
+    "notes": "X: ensayos de archivo, rojo y lápiz",
+    "notesInFlow": true
+   },
+   {
+    "id": "m3-13",
+    "name": "Guía canal 2",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     1679,
+     140
+    ],
+    "parameters": {},
+    "notes": "Facebook e Instagram A",
+    "notesInFlow": true
+   },
+   {
+    "id": "m3-14",
+    "name": "Guía canal 3",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     1679,
+     300
+    ],
+    "parameters": {},
+    "notes": "YouTube, con clips",
+    "notesInFlow": true
+   },
+   {
+    "id": "m3-15",
+    "name": "Escribir el guion",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     0,
+     680
+    ],
+    "parameters": {},
+    "notes": "Claude",
+    "notesInFlow": true
+   },
+   {
+    "id": "m3-16",
+    "name": "Controlar el guion",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     230,
+     680
+    ],
+    "parameters": {},
+    "notes": "Ortografía, reglas y fuentes",
+    "notesInFlow": true
+   },
+   {
+    "id": "m3-17",
+    "name": "¿Pasa los controles?",
+    "type": "n8n-nodes-base.if",
+    "typeVersion": 2.2,
+    "position": [
+     460,
+     680
+    ],
+    "parameters": {
+     "conditions": {
+      "options": {
+       "caseSensitive": true,
+       "leftValue": "",
+       "typeValidation": "strict",
+       "version": 2
+      },
+      "combinator": "and",
+      "conditions": [
+       {
+        "id": "true",
+        "leftValue": "={{ $json.guion_pasa }}",
+        "rightValue": "",
+        "operator": {
+         "type": "boolean",
+         "operation": "true",
+         "singleValue": true
+        }
+       }
+      ]
+     },
+     "options": {}
+    }
+   },
+   {
+    "id": "m3-18",
+    "name": "Corregirlo solo",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     690,
+     830
+    ],
+    "parameters": {},
+    "notes": "Claude. No frena",
+    "notesInFlow": true
+   },
+   {
+    "id": "m3-19",
+    "name": "Avisarte por Telegram",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     920,
+     680
+    ],
+    "parameters": {},
+    "notes": "Con tiempo para frenarlo",
+    "notesInFlow": true
+   },
+   {
+    "id": "m3-20",
+    "name": "VOS: ¿lo frenaste?",
+    "type": "n8n-nodes-base.if",
+    "typeVersion": 2.2,
+    "position": [
+     1150,
+     680
+    ],
+    "parameters": {
+     "conditions": {
+      "options": {
+       "caseSensitive": true,
+       "leftValue": "",
+       "typeValidation": "strict",
+       "version": 2
+      },
+      "combinator": "and",
+      "conditions": [
+       {
+        "id": "true",
+        "leftValue": "={{ $json.lo_frenaste }}",
+        "rightValue": "",
+        "operator": {
+         "type": "boolean",
+         "operation": "true",
+         "singleValue": true
+        }
+       }
+      ]
+     },
+     "options": {}
+    }
+   },
+   {
+    "id": "m3-21",
+    "name": "Queda frenado",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     1449,
+     660
+    ],
+    "parameters": {},
+    "notes": "Sigue el próximo canal",
+    "notesInFlow": true
+   },
+   {
+    "id": "m3-22",
+    "name": "Generar la voz",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     0,
+     1220
+    ],
+    "parameters": {},
+    "notes": "PC",
+    "notesInFlow": true
+   },
+   {
+    "id": "m3-23",
+    "name": "Armar las escenas",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     230,
+     1220
+    ],
+    "parameters": {},
+    "notes": "Claude",
+    "notesInFlow": true
+   },
+   {
+    "id": "m3-24",
+    "name": "Elegir la música",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     460,
+     1220
+    ],
+    "parameters": {},
+    "notes": "PC",
+    "notesInFlow": true
+   },
+   {
+    "id": "m3-25",
+    "name": "Buscar las imágenes",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     690,
+     1220
+    ],
+    "parameters": {},
+    "notes": "PC y Claude",
+    "notesInFlow": true
+   },
+   {
+    "id": "m3-26",
+    "name": "Controlar las imágenes",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     920,
+     1220
+    ],
+    "parameters": {},
+    "notes": "Claude",
+    "notesInFlow": true
+   },
+   {
+    "id": "m3-27",
+    "name": "Armar el video",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     1150,
+     1220
+    ],
+    "parameters": {},
+    "notes": "PC",
+    "notesInFlow": true
+   },
+   {
+    "id": "m3-28",
+    "name": "Control final",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     1380,
+     1220
+    ],
+    "parameters": {},
+    "notes": "PC",
+    "notesInFlow": true
+   },
+   {
+    "id": "m3-29",
+    "name": "¿Pasa el control final?",
+    "type": "n8n-nodes-base.if",
+    "typeVersion": 2.2,
+    "position": [
+     1610,
+     1220
+    ],
+    "parameters": {
+     "conditions": {
+      "options": {
+       "caseSensitive": true,
+       "leftValue": "",
+       "typeValidation": "strict",
+       "version": 2
+      },
+      "combinator": "and",
+      "conditions": [
+       {
+        "id": "true",
+        "leftValue": "={{ $json.video_pasa }}",
+        "rightValue": "",
+        "operator": {
+         "type": "boolean",
+         "operation": "true",
+         "singleValue": true
+        }
+       }
+      ]
+     },
+     "options": {}
+    }
+   },
+   {
+    "id": "m3-30",
+    "name": "Rehacer lo que falló",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     1840,
+     1370
+    ],
+    "parameters": {},
+    "notes": "Solo esas partes",
+    "notesInFlow": true
+   },
+   {
+    "id": "m3-31",
+    "name": "Escribir el texto de cada post",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     0,
+     1940
+    ],
+    "parameters": {},
+    "notes": "Claude. Uno por red",
+    "notesInFlow": true
+   },
+   {
+    "id": "m3-32",
+    "name": "Agenda",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     230,
+     1940
+    ],
+    "parameters": {},
+    "notes": "Día y hora de cada cuenta",
+    "notesInFlow": true
+   },
+   {
+    "id": "m3-33",
+    "name": "Hermes: ¿qué canal?",
+    "type": "n8n-nodes-base.switch",
+    "typeVersion": 3.2,
+    "position": [
+     460,
+     1940
+    ],
+    "parameters": {
+     "rules": {
+      "values": [
+       {
+        "conditions": {
+         "options": {
+          "caseSensitive": true,
+          "leftValue": "",
+          "typeValidation": "strict",
+          "version": 2
+         },
+         "combinator": "and",
+         "conditions": [
+          {
+           "id": "equals1",
+           "leftValue": "={{ $json.canal }}",
+           "rightValue": 1,
+           "operator": {
+            "type": "number",
+            "operation": "equals"
+           }
+          }
+         ]
+        },
+        "renameOutput": true,
+        "outputKey": "Canal 1"
+       },
+       {
+        "conditions": {
+         "options": {
+          "caseSensitive": true,
+          "leftValue": "",
+          "typeValidation": "strict",
+          "version": 2
+         },
+         "combinator": "and",
+         "conditions": [
+          {
+           "id": "equals2",
+           "leftValue": "={{ $json.canal }}",
+           "rightValue": 2,
+           "operator": {
+            "type": "number",
+            "operation": "equals"
+           }
+          }
+         ]
+        },
+        "renameOutput": true,
+        "outputKey": "Canal 2"
+       },
+       {
+        "conditions": {
+         "options": {
+          "caseSensitive": true,
+          "leftValue": "",
+          "typeValidation": "strict",
+          "version": 2
+         },
+         "combinator": "and",
+         "conditions": [
+          {
+           "id": "equals3",
+           "leftValue": "={{ $json.canal }}",
+           "rightValue": 3,
+           "operator": {
+            "type": "number",
+            "operation": "equals"
+           }
+          }
+         ]
+        },
+        "renameOutput": true,
+        "outputKey": "Canal 3"
+       }
+      ]
+     },
+     "options": {}
+    }
+   },
+   {
+    "id": "m3-34",
+    "name": "Ensayo para X",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     690,
+     1760
+    ],
+    "parameters": {},
+    "notes": "Horizontal, 3 a 6 min",
+    "notesInFlow": true
+   },
+   {
+    "id": "m3-35",
+    "name": "Publicar en X",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     920,
+     1760
+    ],
+    "parameters": {}
+   },
+   {
+    "id": "m3-36",
+    "name": "Video para redes",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     690,
+     1940
+    ],
+    "parameters": {},
+    "notes": "Con el formato de cada red",
+    "notesInFlow": true
+   },
+   {
+    "id": "m3-37",
+    "name": "Publicar en Facebook",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     920,
+     1940
+    ],
+    "parameters": {}
+   },
+   {
+    "id": "m3-38",
+    "name": "Publicar en Instagram A",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     1150,
+     1940
+    ],
+    "parameters": {},
+    "notes": "Cuenta del canal 2",
+    "notesInFlow": true
+   },
+   {
+    "id": "m3-39",
+    "name": "Video largo",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     690,
+     2120
+    ],
+    "parameters": {},
+    "notes": "Horizontal",
+    "notesInFlow": true
+   },
+   {
+    "id": "m3-40",
+    "name": "Publicar en YouTube",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     920,
+     2120
+    ],
+    "parameters": {}
+   },
+   {
+    "id": "m3-41",
+    "name": "Sacar los clips",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     1150,
+     2120
+    ],
+    "parameters": {},
+    "notes": "Verticales, 30 a 90 s",
+    "notesInFlow": true
+   },
+   {
+    "id": "m3-42",
+    "name": "Publicar en Shorts",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     1380,
+     2120
+    ],
+    "parameters": {}
+   },
+   {
+    "id": "m3-43",
+    "name": "Publicar en Instagram B",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     1610,
+     2120
+    ],
+    "parameters": {},
+    "notes": "Cuenta del canal 3",
+    "notesInFlow": true
+   },
+   {
+    "id": "m3-44",
+    "name": "Publicar en TikTok",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     1840,
+     2120
+    ],
+    "parameters": {}
+   },
+   {
+    "id": "m3-45",
+    "name": "Anotar lo publicado",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     1840,
+     1760
+    ],
+    "parameters": {},
+    "notes": "Nunca dos veces el mismo",
+    "notesInFlow": true
+   },
+   {
+    "id": "m3-46",
+    "name": "Juntar las métricas",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     0,
+     2580
+    ],
+    "parameters": {},
+    "notes": "Hermes",
+    "notesInFlow": true
+   },
+   {
+    "id": "m3-47",
+    "name": "Informe semanal",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     230,
+     2580
+    ],
+    "parameters": {},
+    "notes": "Por Telegram",
+    "notesInFlow": true
+   },
+   {
+    "id": "m3-48",
+    "name": "Proponer mejoras",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     460,
+     2580
+    ],
+    "parameters": {},
+    "notes": "Claude, para cada canal",
+    "notesInFlow": true
+   },
+   {
+    "id": "m3-49",
+    "name": "VOS: ¿pasa a ser regla?",
+    "type": "n8n-nodes-base.if",
+    "typeVersion": 2.2,
+    "position": [
+     690,
+     2580
+    ],
+    "parameters": {
+     "conditions": {
+      "options": {
+       "caseSensitive": true,
+       "leftValue": "",
+       "typeValidation": "strict",
+       "version": 2
+      },
+      "combinator": "and",
+      "conditions": [
+       {
+        "id": "true",
+        "leftValue": "={{ $json.apruebo_mejora }}",
+        "rightValue": "",
+        "operator": {
+         "type": "boolean",
+         "operation": "true",
+         "singleValue": true
+        }
+       }
+      ]
+     },
+     "options": {}
+    }
+   },
+   {
+    "id": "m3-50",
+    "name": "Sumarla a la guía del canal",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     989,
+     2560
+    ],
+    "parameters": {},
+    "notes": "Vuelve al paso 1",
+    "notesInFlow": true
+   },
+   {
+    "id": "m3-51",
+    "name": "Descartarla",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     989,
+     2730
+    ],
+    "parameters": {}
+   },
+   {
+    "id": "m3-c52",
+    "name": "Cartel 52",
+    "type": "n8n-nodes-base.stickyNote",
+    "typeVersion": 1,
+    "position": [
+     -520,
+     -170
+    ],
+    "parameters": {
+     "content": "### Cómo leerlo\nLos pasos que dicen **VOS** son tuyos. Lo demás sale solo.\n\n**Es una maqueta:** no escribe, no gasta y no publica nada.\n\nPara probar otros caminos, cambiá las respuestas de un canal en «Respuestas de prueba» y tocá «Execute workflow».",
+     "width": 390,
+     "height": 330,
+     "color": 5
+    }
+   }
+  ],
+  "connections": {
+   "Empezar (a mano)": {
+    "main": [
+     [
+      {
+       "node": "Respuestas de prueba",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Respuestas de prueba": {
+    "main": [
+     [
+      {
+       "node": "Proponer temas",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Proponer temas": {
+    "main": [
+     [
+      {
+       "node": "Sumar tus ideas",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Sumar tus ideas": {
+    "main": [
+     [
+      {
+       "node": "Un tema por canal",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Un tema por canal": {
+    "main": [
+     [
+      {
+       "node": "Un video por vez",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Un video por vez": {
+    "main": [
+     [
+      {
+       "node": "Juntar las métricas",
+       "type": "main",
+       "index": 0
+      }
+     ],
+     [
+      {
+       "node": "¿Qué guía usa?",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "¿Qué guía usa?": {
+    "main": [
+     [
+      {
+       "node": "Guía canal 1",
+       "type": "main",
+       "index": 0
+      }
+     ],
+     [
+      {
+       "node": "Guía canal 2",
+       "type": "main",
+       "index": 0
+      }
+     ],
+     [
+      {
+       "node": "Guía canal 3",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Guía canal 1": {
+    "main": [
+     [
+      {
+       "node": "Escribir el guion",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Guía canal 2": {
+    "main": [
+     [
+      {
+       "node": "Escribir el guion",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Guía canal 3": {
+    "main": [
+     [
+      {
+       "node": "Escribir el guion",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Escribir el guion": {
+    "main": [
+     [
+      {
+       "node": "Controlar el guion",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Controlar el guion": {
+    "main": [
+     [
+      {
+       "node": "¿Pasa los controles?",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "¿Pasa los controles?": {
+    "main": [
+     [
+      {
+       "node": "Avisarte por Telegram",
+       "type": "main",
+       "index": 0
+      }
+     ],
+     [
+      {
+       "node": "Corregirlo solo",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Corregirlo solo": {
+    "main": [
+     [
+      {
+       "node": "Avisarte por Telegram",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Avisarte por Telegram": {
+    "main": [
+     [
+      {
+       "node": "VOS: ¿lo frenaste?",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "VOS: ¿lo frenaste?": {
+    "main": [
+     [
+      {
+       "node": "Queda frenado",
+       "type": "main",
+       "index": 0
+      }
+     ],
+     [
+      {
+       "node": "Generar la voz",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Queda frenado": {
+    "main": [
+     [
+      {
+       "node": "Un video por vez",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Generar la voz": {
+    "main": [
+     [
+      {
+       "node": "Armar las escenas",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Armar las escenas": {
+    "main": [
+     [
+      {
+       "node": "Elegir la música",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Elegir la música": {
+    "main": [
+     [
+      {
+       "node": "Buscar las imágenes",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Buscar las imágenes": {
+    "main": [
+     [
+      {
+       "node": "Controlar las imágenes",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Controlar las imágenes": {
+    "main": [
+     [
+      {
+       "node": "Armar el video",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Armar el video": {
+    "main": [
+     [
+      {
+       "node": "Control final",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Control final": {
+    "main": [
+     [
+      {
+       "node": "¿Pasa el control final?",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "¿Pasa el control final?": {
+    "main": [
+     [
+      {
+       "node": "Escribir el texto de cada post",
+       "type": "main",
+       "index": 0
+      }
+     ],
+     [
+      {
+       "node": "Rehacer lo que falló",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Rehacer lo que falló": {
+    "main": [
+     [
+      {
+       "node": "Escribir el texto de cada post",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Escribir el texto de cada post": {
+    "main": [
+     [
+      {
+       "node": "Agenda",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Agenda": {
+    "main": [
+     [
+      {
+       "node": "Hermes: ¿qué canal?",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Hermes: ¿qué canal?": {
+    "main": [
+     [
+      {
+       "node": "Ensayo para X",
+       "type": "main",
+       "index": 0
+      }
+     ],
+     [
+      {
+       "node": "Video para redes",
+       "type": "main",
+       "index": 0
+      }
+     ],
+     [
+      {
+       "node": "Video largo",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Ensayo para X": {
+    "main": [
+     [
+      {
+       "node": "Publicar en X",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Publicar en X": {
+    "main": [
+     [
+      {
+       "node": "Anotar lo publicado",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Video para redes": {
+    "main": [
+     [
+      {
+       "node": "Publicar en Facebook",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Publicar en Facebook": {
+    "main": [
+     [
+      {
+       "node": "Publicar en Instagram A",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Publicar en Instagram A": {
+    "main": [
+     [
+      {
+       "node": "Anotar lo publicado",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Video largo": {
+    "main": [
+     [
+      {
+       "node": "Publicar en YouTube",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Publicar en YouTube": {
+    "main": [
+     [
+      {
+       "node": "Sacar los clips",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Sacar los clips": {
+    "main": [
+     [
+      {
+       "node": "Publicar en Shorts",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Publicar en Shorts": {
+    "main": [
+     [
+      {
+       "node": "Publicar en Instagram B",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Publicar en Instagram B": {
+    "main": [
+     [
+      {
+       "node": "Publicar en TikTok",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Publicar en TikTok": {
+    "main": [
+     [
+      {
+       "node": "Anotar lo publicado",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Anotar lo publicado": {
+    "main": [
+     [
+      {
+       "node": "Un video por vez",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Juntar las métricas": {
+    "main": [
+     [
+      {
+       "node": "Informe semanal",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Informe semanal": {
+    "main": [
+     [
+      {
+       "node": "Proponer mejoras",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Proponer mejoras": {
+    "main": [
+     [
+      {
+       "node": "VOS: ¿pasa a ser regla?",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "VOS: ¿pasa a ser regla?": {
+    "main": [
+     [
+      {
+       "node": "Sumarla a la guía del canal",
+       "type": "main",
+       "index": 0
+      }
+     ],
+     [
+      {
+       "node": "Descartarla",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   }
+  },
+  "settings": {
+   "executionOrder": "v1"
+  },
+  "pinData": {}
+ }
+]

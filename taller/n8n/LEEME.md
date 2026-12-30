@@ -85,3 +85,7 @@ Arrancan solos al iniciar sesión en Windows (`taller/arranque.ps1`; con `-Sacar
 
 ### Apagar
 1. `Stop-ScheduledTask 'Canal Servicio'`. 2. `docker desktop stop`. 3. `wsl --shutdown`
+
+## Maqueta de la fábrica terminada (30/12/2026)
+- «La fábrica terminada: 3 canales (maqueta)» (`maqueta-3-canales.json`, la arma `armar_maqueta3.py`, id `canalmaqueta0003`): nivel 3, con X; Facebook e Instagram A; YouTube con clips para Shorts, Instagram B y TikTok. Arranca solo a mano y ningún paso hace nada. Se probó en un n8n descartable, sin internet: los 47 pasos corrieron.
+- Por pedido de Agus, en este diseño un dato sin fuente no frena: el guion se corrige solo y sigue.
