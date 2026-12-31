@@ -1,5 +1,5 @@
 """Abre Hermes: prende su cerebro y la puerta con el único comando que tiene, y apaga todo al salir. En MODO DE PRUEBA no publica nada.
-Uso: hermes.py             chat (es lo que abre el acceso directo del escritorio)
+Uso: hermes.py             chat (el acceso directo del escritorio abre completo/completo.py)
      hermes.py publicar    le pide que publique el que sigue, y comprueba qué hizo de verdad
      Con «local» al final usa el modelo de la placa aunque esté cargada la clave de Claude."""
 import ctypes, glob, json, os, secrets, subprocess, sys, time, urllib.request
@@ -25,7 +25,7 @@ def prende_modelo():
     exe = glob.glob(os.path.join(RAIZ, 'herramientas', 'llama-b12969', '**', 'llama-server.exe'), recursive=True); g = glob.glob(os.path.join(RAIZ, 'modelos', 'qwen3.5-4b-abliterated', '*.gguf'))
     if not exe or not g: raise Freno('Falta el modelo de Hermes o su motor.')
     os.makedirs(TEMPORAL, exist_ok=True)
-    with open(os.path.join(TEMPORAL, 'hermes-modelo.log'), 'w') as l: p = subprocess.Popen([exe[0], '-m', g[0], '--alias', 'qwen3.5-4b-abliterated', '--host', '127.0.0.1', '--port', '8081', '-c', '64000', '-np', '1', '-ngl', '99', '--jinja', '--cache-type-k', 'q8_0', '--cache-type-v', 'q8_0', '-fa', 'on'], stdin=subprocess.DEVNULL, stdout=l, stderr=l, creationflags=subprocess.CREATE_NO_WINDOW)
+    with open(os.path.join(TEMPORAL, 'hermes-modelo.log'), 'w') as l: p = subprocess.Popen([exe[0], '-m', g[0], '--alias', 'qwen3.5-4b-abliterated', '--host', '127.0.0.1', '--port', '8081', '-c', '64000', '-np', '1', '-ngl', '99', '--jinja', '-fa', 'off'], stdin=subprocess.DEVNULL, stdout=l, stderr=l, creationflags=subprocess.CREATE_NO_WINDOW)
     try:
         p.atadura = atado(p); fin = time.time() + 120
         while not vive():

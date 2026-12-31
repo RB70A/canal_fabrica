@@ -20,14 +20,14 @@ class Puente(BaseHTTPRequestHandler):
         if (self.headers.get('Host') or '').split(':')[0] not in ('127.0.0.1', 'localhost', 'host.docker.internal') or not hmac.compare_digest(trae, s.pase.encode()): return self.falla(401, 'clave')
         try:
             n = int(self.headers.get('Content-Length') or 0)
-            if not 0 < n <= LARGO: raise ValueError
+            if not 0 < n <= s.largo: raise ValueError
             b = self.rfile.read(n); d = json.loads(b)
         except ValueError: return self.falla(400, 'pedido mal armado')
         camino = self.path.removeprefix('/anthropic'); ruta = camino.split('?')[0]; mal = traba(ruta, d)
         if mal: s.rechazos.append(mal); return self.falla(403, mal)
         if ruta == '/v1/messages' and not (isinstance(d.get('max_tokens'), int) and d['max_tokens'] <= SALIDA): b = json.dumps({**d, 'max_tokens': SALIDA}, ensure_ascii=False).encode()     # lo que se paga más caro es lo que escribe
         with s.cerrojo:
-            if s.pedidos >= TOPE: return self.falla(403, f'llegó al tope de {TOPE} pedidos: cerrá Hermes y abrilo de nuevo')
+            if s.pedidos >= s.tope: return self.falla(403, f'llegó al tope de {s.tope} pedidos: cerrá Hermes y abrilo de nuevo')
             s.pedidos += 1
         c = s.conecta()
         try:
@@ -42,7 +42,7 @@ class Puente(BaseHTTPRequestHandler):
         finally: c.close()
     def log_message(self, *a): pass
 class Servidor(ThreadingHTTPServer): allow_reuse_address = False; daemon_threads = True
-def abre(clave, pase, puerto=PUERTO, conecta=None):
+def abre(clave, pase, puerto=PUERTO, conecta=None, tope=TOPE, largo=LARGO):     # Hermes completo usa topes más altos
     if len(pase) < 20 or not clave: raise ValueError('falta la clave')
-    s = Servidor(('127.0.0.1', puerto), Puente); s.clave, s.pase, s.pedidos, s.rechazos, s.cerrojo = clave, pase, 0, [], threading.Lock()
+    s = Servidor(('127.0.0.1', puerto), Puente); s.clave, s.pase, s.pedidos, s.rechazos, s.cerrojo = clave, pase, 0, [], threading.Lock(); s.tope, s.largo = tope, largo
     s.conecta = conecta or (lambda: http.client.HTTPSConnection('api.anthropic.com', timeout=300)); threading.Thread(target=s.serve_forever, daemon=True).start(); return s

@@ -1,0 +1,35 @@
+# Hermes 1.1.1 completo: panel, tablero de agentes, terminal, navegador, internet, memoria. Lo prende completo.py.
+# Todo pasa adentro del contenedor: no ve las carpetas de la PC. Lo que guarda queda en el volumen canal_hermes_completo.
+name: canal-hermes-completo
+services:
+  hermes:
+    image: nousresearch/hermes-agent@sha256:ddd4943cdf27b97202d3d045490bc4413cddfffd7d91ba7b04f06964b977ec6f
+    container_name: canal-hermes-completo
+    restart: "no"
+    command: ["gateway", "run"]
+    ports:
+      - "127.0.0.1:9120:9121"     # solo desde esta PC
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - datos:/opt/data
+      - ./config.yaml:/config-canal.yaml:ro
+      - ./alma.md:/alma-canal.md:ro
+      - ./siembra.py:/etc/cont-init.d/00-canal:ro
+      - ./pasamanos.py:/pasamanos.py:ro
+    environment:
+      TZ: America/Argentina/Buenos_Aires
+      CANAL_PROVEEDOR: ${CANAL_PROVEEDOR}
+      CANAL_MODELO: ${CANAL_MODELO}
+      CANAL_URL: ${CANAL_URL}
+      CANAL_CONTEXTO: ${CANAL_CONTEXTO}
+      CANAL_CLAVE: ${CANAL_CLAVE}
+      ANTHROPIC_API_KEY: ${CANAL_CLAVE}     # de un solo uso: solo sirve en el puente de esta PC
+    shm_size: 1g
+    mem_limit: 3g
+    cpus: 3
+    security_opt:
+      - no-new-privileges:true
+volumes:
+  datos:
+    name: canal_hermes_completo
