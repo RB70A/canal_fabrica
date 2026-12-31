@@ -39,6 +39,9 @@ def manda(texto, botones=None, audio=None, responde=False, a=None, video=None):
     elif audio: api('sendAudio', archivo=audio, espera=120, chat_id=c, caption=texto[:1000], reply_markup=q)
     else: api('sendMessage', chat_id=c, text=texto[:4000], reply_markup=q)
     return True
+def escribiendo(a):     # el cartelito «escribiendo…» mientras piensa. Si falla, no importa
+    try: api('sendChatAction', espera=5, chat_id=a, action='typing')
+    except RuntimeError: pass
 def invita():     # lo pide Agus en el chat: código de un solo uso, 10 minutos, 5 intentos
     c = f'{secrets.randbelow(10**6):06d}'; anota(alta={'codigo': c, 'vence': time.time() + 600, 'intentos': 0}); return c
 def alta(m):     # un desconocido escribió: solo entra con el código vigente
@@ -46,7 +49,7 @@ def alta(m):     # un desconocido escribió: solo entra con el código vigente
     if not x or time.time() > x['vence'] or ch.get('type') != 'private' or not (t.isdigit() and len(t) == 6): return
     if not secrets.compare_digest(t, x['codigo']): anota(alta={**x, 'intentos': x['intentos'] + 1} if x['intentos'] < 4 else None); return
     n = ((m.get('from') or {}).get('first_name') or 'Invitado')[:40]; anota(alta=None, otros=[*datos().get('otros', []), {'chat': ch['id'], 'nombre': n}])
-    manda('Listo, quedaste conectado. Acá te llegan los guiones para aprobar o pedir cambios. Escribí «estado» para ver cómo va todo.', a=ch['id']); manda(f'{n} ya entró al bot y puede aprobar. Para sacar a alguien, escribí «sacar» y su nombre.')
+    manda('Listo, quedaste conectado. Acá te llegan los guiones para aprobar o pedir cambios. Escribí «estado» para ver cómo va todo, o pedime lo que necesites con tus palabras.', a=ch['id']); manda(f'{n} ya entró al bot y puede aprobar. Para sacar a alguien, escribí «sacar» y su nombre.')
 def una_vuelta(boton, texto, espera=25):
     """Atiende lo nuevo. boton(dato, chat, nombre) y texto(mensaje, chat, nombre) devuelven la respuesta, o None."""
     for u in api('getUpdates', offset=datos().get('sigue', 0), timeout=espera, espera=espera + 15, allowed_updates=['message', 'callback_query']):
@@ -73,6 +76,6 @@ def une():
         for u in api('getUpdates', k=k, offset=sigue, timeout=20, espera=35):
             sigue = u['update_id'] + 1; m = u.get('message') or {}
             if (m.get('text') or '').strip() == c and m['chat'].get('type') == 'private':
-                guarda_clave(k); subprocess.run(['powershell', '-NoProfile', '-Command', 'Set-Clipboard -Value $null']); anota(chat=m['chat']['id'], sigue=sigue); manda('Listo, quedamos conectados. Acá te aviso cuando un guion te espere. Escribí «estado» cuando quieras ver cómo va todo.'); print('Conectado. Ya podés cerrar esta ventana.'); return
+                guarda_clave(k); subprocess.run(['powershell', '-NoProfile', '-Command', 'Set-Clipboard -Value $null']); anota(chat=m['chat']['id'], sigue=sigue); manda('Listo, quedamos conectados. Acá te aviso cuando un guion te espere. Escribí «estado» cuando quieras ver cómo va todo, o pedime lo que necesites con tus palabras.'); print('Conectado. Ya podés cerrar esta ventana.'); return
     print('No llegó el número. Volvé a correr el comando.')
 if __name__ == '__main__' and sys.argv[1:] == ['clave']: une()

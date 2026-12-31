@@ -1,0 +1,342 @@
+{
+ "video": "2026-12-31-el-viaje-de-un-auto-robado-a-bolivia",
+ "estado": "verificado",
+ "idea": "ideas/Idea autos robados y la ley boliviana.md",
+ "aclaracion": "",
+ "guion": "guiones/guiones/El viaje de un auto robado a Bolivia.md",
+ "canal": "Principal",
+ "guia_guion": "01-archivo-rojo-lapiz",
+ "autor": "sistema",
+ "huella_sistema": "149fb6d297cdc754",
+ "ortografia": {
+  "huella": "149fb6d297cdc754",
+  "cambios": [],
+  "dejados": []
+ },
+ "control_escritura": {
+  "guion": {
+   "resultado": "pasa",
+   "huella": "1e4e3bf2e4350ff1"
+  }
+ },
+ "verificacion": {
+  "huella": "149fb6d297cdc754",
+  "fecha": "2026-12-31",
+  "afirmaciones": [
+   {
+    "frase": "¿Cómo puede ser que autos robados en la Argentina terminaran anotados en una lista del Estado boliviano para recibir papeles nuevos?",
+    "fuentes": [
+     8
+    ],
+    "estado": "confirmada",
+    "motivo": "La nota dice que más de 1.700 vehículos con pedido de secuestro en la Argentina figuraban en los listados bolivianos del programa de regularización."
+   },
+   {
+    "frase": "Si alguna vez te robaron el auto, o se lo robaron a tu papá, ya sabés lo que sigue: la denuncia, el llamado al seguro y la sospecha de que a esa hora lo están desarmando en un galpón.",
+    "fuentes": [],
+    "estado": "sabida",
+    "motivo": "Es una experiencia común planteada al que mira."
+   },
+   {
+    "frase": "A veces pasa eso, y a veces el auto sigue entero y viaja hacia el norte.",
+    "fuentes": [],
+    "estado": "sabida",
+    "motivo": "Es de conocimiento general, y los casos que el guion cuenta después lo ilustran."
+   },
+   {
+    "frase": "A fines de febrero de 2026 robaron tres camionetas en la provincia de Buenos Aires, y a los pocos días aparecieron en Bolivia, rastreadas por GPS",
+    "fuentes": [
+     1
+    ],
+    "estado": "confirmada",
+    "motivo": "Todo Jujuy dice que fueron robadas el 23 y 24 de febrero y recuperadas en Bolivia el 6 de marzo gracias al rastreo satelital."
+   },
+   {
+    "frase": "Habrían entrado de forma ilegal por Villazón, que está enfrente de La Quiaca, y los dos hombres detenidos dijeron que las habían comprado sin documentación",
+    "fuentes": [
+     1
+    ],
+    "estado": "confirmada",
+    "motivo": "La nota señala el ingreso ilegal por Villazón y que los dos detenidos declararon haberlas comprado sin documentación."
+   },
+   {
+    "frase": "Para que una camioneta llegue hasta ahí, primero hace falta alguien de este lado.",
+    "fuentes": [],
+    "estado": "sabida",
+    "motivo": "Es una deducción obvia: alguien tiene que robarla o entregarla en la Argentina."
+   },
+   {
+    "frase": "En 2023, la Justicia Federal de Córdoba investigó a una banda organizada en células: unos robaban, otros desarmaban y otros vendían los autos o los sacaban del país",
+    "fuentes": [
+     2
+    ],
+    "estado": "confirmada",
+    "motivo": "La Nación describe la Operación Fénix, de la Justicia Federal de Córdoba, con varias células y esos mismos roles."
+   },
+   {
+    "frase": "Hubo 42 detenidos, y según esa investigación los autos comunes se desguazaban, mientras que los de alta gama iban a Bolivia",
+    "fuentes": [
+     2
+    ],
+    "estado": "confirmada",
+    "motivo": "La Nación informa 42 detenidos hasta ese momento, desguace de los autos comunes y salida de los de alta gama hacia Bolivia."
+   },
+   {
+    "frase": "En otra causa, con acusados de Salvador Mazza, en Salta, los investigadores describieron el método: le ponían al vehículo robado la patente de otro del mismo color, y un cómplice avisaba dónde estaban los controles",
+    "fuentes": [
+     3
+    ],
+    "estado": "confirmada",
+    "motivo": "La Gaceta dice que todos los acusados son de Salvador Mazza, que usaban dominios de autos del mismo color y que un \"puntero\" indicaba los controles."
+   },
+   {
+    "frase": "Y del lado boliviano, en 2024, al menos siete policías de Yacuiba quedaron bajo investigación por presuntos vínculos con bandas de asaltantes",
+    "fuentes": [
+     4
+    ],
+    "estado": "confirmada",
+    "motivo": "El Tribuno, citando medios bolivianos, habla de al menos siete policías investigados por supuestos vínculos con bandas de asaltos, y el comandante confirmó la investigación disciplinaria."
+   },
+   {
+    "frase": "Hasta acá hablamos de delincuentes y de sospechosos, pero en esta historia también aparece una ley.",
+    "fuentes": [],
+    "estado": "sabida",
+    "motivo": "Es una frase de transición que repasa lo ya contado."
+   },
+   {
+    "frase": "En junio de 2011, el gobierno de Evo Morales promulgó la Ley 133, que permitía legalizar vehículos indocumentados pagando los impuestos y una multa",
+    "fuentes": [
+     5
+    ],
+    "estado": "confirmada",
+    "motivo": "El texto de la Ley 133, promulgada el 8 de junio de 2011, prevé el saneamiento con pago de tributos y multa."
+   },
+   {
+    "frase": "Morales la defendió diciendo que esos autos los compraba la gente más pobre, porque eran más baratos",
+    "fuentes": [
+     6
+    ],
+    "estado": "confirmada",
+    "motivo": "Diario Judicial atribuye a Morales que esos vehículos los adquieren personas de bajos recursos por su menor precio."
+   },
+   {
+    "frase": "La ley ponía un filtro: había que presentar un certificado policial de que el auto no tenía denuncia por robo",
+    "fuentes": [
+     5
+    ],
+    "estado": "confirmada",
+    "motivo": "El artículo 3 exige un certificado de DIPROVE que acredite que no hay denuncia por robo."
+   },
+   {
+    "frase": "Se anotaron 128.059 vehículos",
+    "fuentes": [
+     7
+    ],
+    "estado": "confirmada",
+    "motivo": "La Razón, reproducida por eju.tv, informa 128.059 vehículos inscriptos en el programa."
+   },
+   {
+    "frase": "Muchos venían de otros países y estar en esa lista no los convertía en robados",
+    "fuentes": [],
+    "estado": "sabida",
+    "motivo": "Los indocumentados son en general vehículos ingresados desde afuera, y anotarse no implica que un auto sea robado."
+   },
+   {
+    "frase": "pero la Argentina cruzó los datos con los suyos y encontró más de 1.700 con pedido de secuestro acá",
+    "fuentes": [
+     8
+    ],
+    "estado": "confirmada",
+    "motivo": "La embajada argentina informó que más de 1.700 vehículos surgieron del cotejo de su base con los listados de Diprove."
+   },
+   {
+    "frase": "¿Funcionó el filtro? En parte, sí.",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es una valoración del resultado, presentada como tal."
+   },
+   {
+    "frase": "La policía boliviana inspeccionó 74.517 vehículos y detectó 1.675 robados, 244 de ellos de la Argentina, que quedaron en manos de la fiscalía para devolverlos a sus dueños",
+    "fuentes": [
+     9
+    ],
+    "estado": "confirmada",
+    "motivo": "La nota de ABI da 74.517 vehículos, 1.675 robados, 244 de la Argentina, puestos a disposición del Ministerio Público para su devolución."
+   },
+   {
+    "frase": "En ese mismo momento anunciaba operativos para encontrar otros 5.000 robados que habían intentado legalizar",
+    "fuentes": [
+     9
+    ],
+    "estado": "confirmada",
+    "motivo": "La misma nota anuncia operativos para localizar al menos 5.000 vehículos robados que intentaban ser nacionalizados."
+   },
+   {
+    "frase": "Al final se legalizaron, según qué informe se mire, entre 67.000 y 72.000 vehículos",
+    "fuentes": [
+     10,
+     11
+    ],
+    "estado": "confirmada",
+    "motivo": "La Razón informa 67.197 nacionalizados e Infobae 71.995 registrados según prensa, aunque El Post (fuente 19) menciona reportes de \"entre 72.000 y más de 120.000\" legalizados."
+   },
+   {
+    "frase": "Pero hay un papel anterior que cambia la manera de leer todo esto.",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es una valoración sobre la importancia del convenio."
+   },
+   {
+    "frase": "En 1989, la Argentina y Bolivia firmaron un convenio para estos casos: si un auto de un país aparecía en el otro sin papeles de propiedad y origen, había que secuestrarlo, entregarlo a la aduana y preguntarle al consulado si era robado",
+    "fuentes": [
+     12
+    ],
+    "estado": "confirmada",
+    "motivo": "El convenio del 13/12/1989 prevé el secuestro (por orden judicial o controles), la custodia aduanera y la consulta al consulado sobre hurto o robo."
+   },
+   {
+    "frase": "Bolivia lo ratificó por ley en 1995",
+    "fuentes": [
+     13
+    ],
+    "estado": "confirmada",
+    "motivo": "La Ley 1624, de junio de 1995, aprueba y ratifica el convenio."
+   },
+   {
+    "frase": "Dieciséis años después, el que tenía un auto sin papeles podía ir a la aduana a registrarlo a su nombre, siempre que no saltara una denuncia.",
+    "fuentes": [
+     5,
+     13
+    ],
+    "estado": "confirmada",
+    "motivo": "De 1995 a la Ley 133 de 2011 pasan 16 años, y esa ley permitía registrar ante la aduana con certificado de que no había denuncia por robo."
+   },
+   {
+    "frase": "En 2026 la discusión volvió. Un diputado presentó un proyecto para legalizar otra vez, y el presidente Rodrigo Paz ya lo había prometido en campaña",
+    "fuentes": [
+     11
+    ],
+    "estado": "confirmada",
+    "motivo": "Infobae informa el proyecto del diputado Reinaldo Seas y que Paz prometió en campaña legalizar los indocumentados."
+   },
+   {
+    "frase": "Sus impulsores dicen que habrá controles con Interpol para dejar afuera a los robados",
+    "fuentes": [
+     14
+    ],
+    "estado": "confirmada",
+    "motivo": "Red Uno dice que el proyecto contempla controles con Interpol para excluir vehículos robados."
+   },
+   {
+    "frase": "y el expresidente Jorge Quiroga lo rechazó con una frase: \"lo robado no se puede legalizar\"",
+    "fuentes": [
+     11
+    ],
+    "estado": "confirmada",
+    "motivo": "Infobae cita a Quiroga: \"Nosotros no vamos a legalizar el crimen, lo robado no se puede legalizar\"."
+   },
+   {
+    "frase": "A fines de agosto todavía no había ley, pero el organismo boliviano que combate el contrabando ya calculaba que la entrada ilegal de autos había subido cerca de un 30% desde que se conoció el proyecto",
+    "fuentes": [
+     15
+    ],
+    "estado": "confirmada",
+    "motivo": "El Post, del 30/08/2026, atribuye al Viceministerio de Lucha contra el Contrabando una suba cercana al 30% desde que se conoció el proyecto, y no hay ley aprobada."
+   },
+   {
+    "frase": "Mientras tanto, de este lado se intenta llegar antes.",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es una interpretación que introduce las medidas que siguen."
+   },
+   {
+    "frase": "En 2025, el Ministerio de Seguridad de la Nación creó un sistema para que las cámaras que leen patentes detecten en cualquier provincia un auto con pedido de secuestro, aunque cada provincia tiene que adherir y pagar sus equipos",
+    "fuentes": [
+     16
+    ],
+    "estado": "confirmada",
+    "motivo": "La Resolución 866/2025 crea el sistema con lectores de patentes, invita a las provincias a adherir y les asigna el costo de los equipos."
+   },
+   {
+    "frase": "Del otro lado de la frontera también hubo una respuesta: en mayo de 2026, Bolivia devolvió en el puente de La Quiaca cuatro motos y un auto que se buscaban acá",
+    "fuentes": [
+     17
+    ],
+    "estado": "confirmada",
+    "motivo": "Todo Jujuy, del 18/05/2026, informa la devolución de cuatro motos y un auto con pedido de secuestro en el puente La Quiaca-Villazón."
+   },
+   {
+    "frase": "El tiempo importa muchísimo.",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es una valoración."
+   },
+   {
+    "frase": "En Orán, cuatro hombres le sacaron la camioneta a una mujer, la policía cerró las salidas y el vehículo apareció media hora después",
+    "fuentes": [
+     18
+    ],
+    "estado": "confirmada",
+    "motivo": "Informate Salta relata que cuatro hombres se la quitaron a una mujer, se activó un \"plan candado\" y apareció unos 30 minutos después."
+   },
+   {
+    "frase": "Una pick-up robada en Salta capital, en cambio, llegó hasta el Beni, en Bolivia, y tardó unos cuatro meses en recuperarse",
+    "fuentes": [
+     18
+    ],
+    "estado": "confirmada",
+    "motivo": "La nota dice que la pick-up robada en Salta capital fue rastreada hasta el Beni y regresó unos cuatro meses después."
+   },
+   {
+    "frase": "Queda un detalle de aquella ley de 2011: decía que el perdón era \"por única vez\"",
+    "fuentes": [
+     5
+    ],
+    "estado": "confirmada",
+    "motivo": "El artículo 1 de la Ley 133 establece el programa \"por única vez\"."
+   },
+   {
+    "frase": "Un régimen boliviano de 1998 ya se había presentado con esas mismas palabras",
+    "fuentes": [
+     19
+    ],
+    "estado": "confirmada",
+    "motivo": "El Post dice que los decretos de 1998 se presentaron como \"por única vez\"."
+   },
+   {
+    "frase": "A mí me parece que ahí está el problema de fondo, porque un perdón \"por única vez\" que se repite le enseña al que no cumple que conviene esperar el próximo.",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es un juicio personal declarado como tal."
+   },
+   {
+    "frase": "Si vos tuvieras hoy una camioneta sin papeles guardada en un galpón, ¿la entregarías, o esperarías la próxima única vez?",
+    "fuentes": [],
+    "estado": "sabida",
+    "motivo": "Es una pregunta al que mira y no afirma ningún hecho."
+   }
+  ]
+ },
+ "pospuesto": true,
+ "decisiones": [
+  {
+   "fecha": "2026-12-31T17:20",
+   "quien": "Agus",
+   "que": "corregir"
+  },
+  {
+   "fecha": "2026-12-31T17:29",
+   "quien": "Agus",
+   "que": "posponer"
+  },
+  {
+   "fecha": "2026-12-31T17:29",
+   "quien": "Agus",
+   "que": "posponer"
+  }
+ ],
+ "correcciones": 0,
+ "notas_agus": [
+  "Dos arreglos, pasados por Claude el 31/12/2026. El resto queda igual.\n1. El cierre dice «el que cumplió pagó el precio completo y el que esperó consiguió un descuento». Ninguna fuente respalda un descuento: la Ley 133 cobraba los tributos más una multa. Decilo sin eso, como opinión: el perdón «por única vez» que se repite le enseña al que no cumple que conviene esperar el próximo. La pregunta final queda.\n2. Fuente 12: cambiá el enlace por https://www.argentina.gob.ar/normativa/nacional/ley-23934-334/texto . Es la misma página, con el número de ley correcto."
+ ]
+}

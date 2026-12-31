@@ -1,0 +1,46 @@
+{
+ "archivo": "El alambrado que volvió a aparecer en Salta.md",
+ "tipo": "guion",
+ "autor": "sistema",
+ "huella": "159e588d264c3d37",
+ "vueltas": [
+  {
+   "marcas": [],
+   "preguntas": [
+    {
+     "numero": 1,
+     "falla": false,
+     "motivo": "Las frases aportan un hecho, una fuente o una postura concreta. Las de transición introducen lo que se explica enseguida."
+    },
+    {
+     "numero": 2,
+     "falla": false,
+     "motivo": "Las ideas siguen un hilo claro: el alambrado, los acusados, la tierra, el reclamo boliviano, la respuesta argentina, la causa en Tarija y el costo del puesto."
+    },
+    {
+     "numero": 3,
+     "falla": false,
+     "motivo": "Las preguntas que se contestan son parte del estilo de narración, y no hay antítesis, tricolon ni fragmentos dramáticos repetidos."
+    },
+    {
+     "numero": 4,
+     "falla": false,
+     "motivo": "El cierre avanza: plantea el costo de tener o no un puesto fijo y termina con una pregunta nueva sobre a quién llamar y cuánto tardaría."
+    },
+    {
+     "numero": 5,
+     "falla": false,
+     "motivo": "No hay fragmentos sueltos puestos para generar drama; todas son oraciones completas."
+    }
+   ],
+   "fallas": [],
+   "consumo": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 2385,
+    "cache_read_input_tokens": 2779,
+    "output_tokens": 1687
+   }
+  }
+ ],
+ "resultado": "pasa"
+}

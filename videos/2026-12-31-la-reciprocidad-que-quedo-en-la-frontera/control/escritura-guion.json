@@ -1,0 +1,91 @@
+{
+ "archivo": "La reciprocidad que quedó en la frontera.md",
+ "tipo": "guion",
+ "autor": "sistema",
+ "huella": "ad0baeb91b166eec",
+ "vueltas": [
+  {
+   "marcas": [],
+   "preguntas": [
+    {
+     "numero": 1,
+     "falla": false,
+     "motivo": "Las frases aportan hechos, cifras, citas o una opinión declarada como propia."
+    },
+    {
+     "numero": 2,
+     "falla": true,
+     "motivo": "Se pasa de la muerte de Rosales en Oruro a «la cuenta» que se paga de este lado, sin nexo y sin que antes se haya hablado de ninguna cuenta."
+    },
+    {
+     "numero": 3,
+     "falla": false,
+     "motivo": "Las preguntas con respuesta son parte del estilo narrado y ninguna otra figura se repite más de dos veces."
+    },
+    {
+     "numero": 4,
+     "falla": false,
+     "motivo": "El cierre suma un dato sobre la ley boliviana y abre la cuestión de qué va a ofrecer Bolivia."
+    },
+    {
+     "numero": 5,
+     "falla": false,
+     "motivo": "No hay fragmentos sueltos para generar drama; «Había.» contesta la pregunta anterior."
+    }
+   ],
+   "fallas": [
+    {
+     "regla": 4,
+     "frase": "De este lado, la cuenta la pagaba el contribuyente.",
+     "motivo": "Salta del caso de un argentino muerto en Oruro al costo de atender extranjeros en la Argentina, y «la cuenta» no tiene antecedente, así que no se entiende la relación entre las dos ideas.",
+     "reescritura": "La otra parte del problema está en la Argentina, donde la atención de los extranjeros en los hospitales públicos la pagaba el contribuyente.",
+     "aplicada": "sí"
+    }
+   ],
+   "consumo": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 2665,
+    "cache_read_input_tokens": 2779,
+    "output_tokens": 2250
+   }
+  },
+  {
+   "marcas": [],
+   "preguntas": [
+    {
+     "numero": 1,
+     "falla": false,
+     "motivo": "Las frases aportan un hecho, una atribución o una opinión identificable."
+    },
+    {
+     "numero": 2,
+     "falla": false,
+     "motivo": "El caso, el convenio, los costos, el cobro provincial y el cierre se conectan con una relación lógica."
+    },
+    {
+     "numero": 3,
+     "falla": false,
+     "motivo": "Las preguntas con respuesta son parte del estilo de narración, y ninguna otra figura se repite más de dos veces."
+    },
+    {
+     "numero": 4,
+     "falla": false,
+     "motivo": "El cierre abre una cuestión nueva sobre qué va a ofrecer Bolivia."
+    },
+    {
+     "numero": 5,
+     "falla": false,
+     "motivo": "\"Había.\" contesta la pregunta anterior dentro del mismo párrafo y no es un fragmento suelto para generar drama."
+    }
+   ],
+   "fallas": [],
+   "consumo": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 2694,
+    "cache_read_input_tokens": 2779,
+    "output_tokens": 1897
+   }
+  }
+ ],
+ "resultado": "pasa"
+}

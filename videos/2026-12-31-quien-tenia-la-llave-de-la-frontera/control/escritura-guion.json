@@ -1,0 +1,46 @@
+{
+ "archivo": "Quién tenía la llave de la frontera.md",
+ "tipo": "guion",
+ "autor": "sistema",
+ "huella": "42e90c8796a28391",
+ "vueltas": [
+  {
+   "marcas": [],
+   "preguntas": [
+    {
+     "numero": 1,
+     "falla": false,
+     "motivo": "Cada frase aporta un dato, un supuesto, una advertencia o una opinión presentada como tal."
+    },
+    {
+     "numero": 2,
+     "falla": false,
+     "motivo": "Las ideas se encadenan con una relación clara: la comparación general, las drogas, el cruce fronterizo, el caso Castedo y la falla judicial."
+    },
+    {
+     "numero": 3,
+     "falla": false,
+     "motivo": "Las preguntas con respuesta son parte del estilo narrado, y los contrastes que aparecen informan límites de los datos. Ninguna figura se vuelve fórmula."
+    },
+    {
+     "numero": 4,
+     "falla": false,
+     "motivo": "El cierre suma una vuelta: propone preguntar quién controlaba el paso y quién cobraba para no mirar."
+    },
+    {
+     "numero": 5,
+     "falla": false,
+     "motivo": "No hay fragmentos sueltos puestos para generar drama."
+    }
+   ],
+   "fallas": [],
+   "consumo": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 2705,
+    "cache_read_input_tokens": 2779,
+    "output_tokens": 2252
+   }
+  }
+ ],
+ "resultado": "pasa"
+}

@@ -96,7 +96,7 @@ Telegram y Obsidian  <->  servicio local  <->  n8n (en Docker)
 |---|---|
 | [`taller/`](taller) | Los programas, el servicio local y sus pruebas |
 | [`taller/n8n/`](taller/n8n) | Los flujos de n8n y los programas que los arman |
-| [`taller/hermes/`](taller/hermes) | Hermes, encerrado y con un solo comando: publicar, en modo de prueba |
+| [`taller/hermes/`](taller/hermes) | Hermes, en dos versiones: completo, con panel en el navegador, y encerrado, con un solo comando. Los dos publican solo en modo de prueba |
 | [`fichas/`](fichas) | Reglas de escritura, guías de estilo, formatos, voces, música y archivos donde buscar |
 | [`guiones/`](guiones) | La bóveda de Obsidian: ideas, guiones y fichas del archivo |
 | [`videos/`](videos) | Una carpeta por video, con guion, fuentes, escenas y estado |
@@ -194,8 +194,8 @@ Para que el servicio y Docker arranquen con Windows está [`taller/arranque.ps1`
 ## Uso diario
 
 1. Escribir la idea en `guiones/ideas/`, desde Obsidian.
-2. En Telegram, escribirle `estado` al bot y tocar el botón para escribir el guion.
-3. Leer el guion en Obsidian. Los cambios se anotan en «Tus notas».
+2. En Telegram, escribirle `estado` al bot y tocar el botón para escribir el guion. También se le puede escribir normal, por ejemplo «mandá el de Lavalle a Próceres»: Haiku elige qué se pidió de una lista cerrada y el programa lo valida. Aprobar es siempre con los botones.
+3. Leer el guion en Obsidian. Los cambios se le dicen al bot, que pide un sí antes de hacerlos, o se anotan en «Tus notas».
 4. Aprobarlo por Telegram y esperar el video.
 5. Aprobar el video, o contestar con el minuto y el problema: `1:23 ese hospital no es argentino`. Se rehace solo esa escena.
 
@@ -207,13 +207,13 @@ Con un juego a pantalla completa, la voz y el armado esperan.
 .venv\Scripts\python.exe -m unittest discover -s taller/pruebas
 ```
 
-Son 168 y pasaron todas el 30/12/2026, en la PC del proyecto. Conviene correrlas antes de proponer un cambio.
+Son 202 y pasaron todas el 31/12/2026, en la PC del proyecto. Conviene correrlas antes de proponer un cambio.
 
 ## Seguridad
 
 - Las claves de Telegram y de las bibliotecas viven en el Administrador de credenciales de Windows. Nunca en una nota, en el código ni en Git.
 - n8n y el servicio solo se abren desde la misma PC. No se abren puertos a internet.
-- Nada se publica sin aprobación. Hermes tiene un único comando, sin datos: el sistema elige el video y el texto ya aprobados. Hoy solo simula.
+- Nada se publica sin aprobación. Del canal, Hermes tiene un único comando, sin datos: el sistema elige el video y el texto ya aprobados. Hoy solo simula. Hermes completo tiene además terminal e internet, pero dentro de su contenedor: no ve las carpetas de la PC ni las claves.
 - Un programa o repositorio ajeno se instala con versión fija y después de leer su instalador. Los revisados están en [`repos.md`](repos.md).
 
 ## Hacia dónde va

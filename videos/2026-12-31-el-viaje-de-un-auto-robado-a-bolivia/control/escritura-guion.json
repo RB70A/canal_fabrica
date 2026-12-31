@@ -1,0 +1,91 @@
+{
+ "archivo": "El viaje de un auto robado a Bolivia.md",
+ "tipo": "guion",
+ "autor": "sistema",
+ "huella": "1e4e3bf2e4350ff1",
+ "vueltas": [
+  {
+   "marcas": [],
+   "preguntas": [
+    {
+     "numero": 1,
+     "falla": true,
+     "motivo": "\"Pero hay un papel anterior que cambia la manera de leer todo esto\" anuncia un giro sin decir nada concreto."
+    },
+    {
+     "numero": 2,
+     "falla": false,
+     "motivo": "El recorrido va del robo a la frontera, la ley, el convenio, el debate actual y las respuestas, con relaciones claras entre las ideas."
+    },
+    {
+     "numero": 3,
+     "falla": false,
+     "motivo": "Ninguna figura se usa más de dos veces; las preguntas y respuestas son parte del estilo de la narración."
+    },
+    {
+     "numero": 4,
+     "falla": false,
+     "motivo": "El cierre agrega una opinión sobre el perdón repetido y termina con una pregunta que abre el tema."
+    },
+    {
+     "numero": 5,
+     "falla": false,
+     "motivo": "No hay fragmentos sueltos puestos solo para generar drama."
+    }
+   ],
+   "fallas": [
+    {
+     "regla": 3,
+     "frase": "Pero hay un papel anterior que cambia la manera de leer todo esto.",
+     "motivo": "Es una leve falla de la pregunta 1: la oración solo anuncia que viene algo importante, queda cortada del dato y no dice qué es ese \"papel\".",
+     "reescritura": "Pero la ley de 2011 llegó después de un acuerdo entre los dos países.",
+     "aplicada": "no: cambia números"
+    }
+   ],
+   "consumo": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 2645,
+    "cache_read_input_tokens": 2779,
+    "output_tokens": 2557
+   }
+  },
+  {
+   "marcas": [],
+   "preguntas": [
+    {
+     "numero": 1,
+     "falla": false,
+     "motivo": "Las frases de transición, como «El tiempo importa muchísimo» o la del «papel anterior», se concretan enseguida con casos y datos."
+    },
+    {
+     "numero": 2,
+     "falla": false,
+     "motivo": "Las ideas siguen un hilo claro: robo, cruce de frontera, ley de 2011, convenio previo, debate de 2026, respuestas actuales y cierre."
+    },
+    {
+     "numero": 3,
+     "falla": false,
+     "motivo": "Ningún recurso se usa como fórmula. Las preguntas y respuestas son propias de la narración oral y no hay antítesis repetidas."
+    },
+    {
+     "numero": 4,
+     "falla": false,
+     "motivo": "El cierre avanza: suma el antecedente de 1998, una opinión sobre el efecto de repetir el perdón y una pregunta al oyente."
+    },
+    {
+     "numero": 5,
+     "falla": false,
+     "motivo": "No hay fragmentos sueltos puestos solo para generar drama."
+    }
+   ],
+   "fallas": [],
+   "consumo": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 377,
+    "cache_read_input_tokens": 5048,
+    "output_tokens": 2139
+   }
+  }
+ ],
+ "resultado": "pasa"
+}

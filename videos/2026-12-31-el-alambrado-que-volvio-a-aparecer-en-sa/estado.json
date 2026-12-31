@@ -1,0 +1,300 @@
+{
+ "video": "2026-12-31-el-alambrado-que-volvio-a-aparecer-en-sa",
+ "estado": "frenado",
+ "idea": "ideas/Idea 2500 hectáreas en Salta.md",
+ "aclaracion": "",
+ "guion": "guiones/guiones/El alambrado que volvió a aparecer en Salta.md",
+ "canal": "Principal",
+ "guia_guion": "01-archivo-rojo-lapiz",
+ "autor": "sistema",
+ "huella_sistema": "0fe8004b879839c7",
+ "ortografia": {
+  "huella": "0fe8004b879839c7",
+  "cambios": [],
+  "dejados": []
+ },
+ "control_escritura": {
+  "guion": {
+   "resultado": "pasa",
+   "huella": "159e588d264c3d37"
+  }
+ },
+ "verificacion": {
+  "huella": "0fe8004b879839c7",
+  "fecha": "2026-12-31",
+  "afirmaciones": [
+   {
+    "frase": "¿Qué harías si te ponen un alambrado en el camino que usás todos los días, los gendarmes lo sacan y a las dos semanas está levantado de nuevo?",
+    "fuentes": [
+     1
+    ],
+    "estado": "confirmada",
+    "motivo": "El Tribuno (06/09/2025) dice que dos semanas antes los gendarmes removieron las alambradas y que los cañeros las volvieron a levantar; es una pregunta al que mira."
+   },
+   {
+    "frase": "Eso pasó en El Trementinal, un paraje de Salta a orillas del río Grande de Tarija, donde viven familias guaraníes y la otra orilla ya es Bolivia.",
+    "fuentes": [
+     1,
+     2
+    ],
+    "estado": "confirmada",
+    "motivo": "El Tribuno ubica el episodio en El Trementinal y la nota de Indymedia/Salta/12 dice que la comunidad ava guaraní está en el límite con Bolivia y que el río es la frontera."
+   },
+   {
+    "frase": "En agosto de 2025 los gendarmes sacaron los alambrados, y a principios de septiembre un diario salteño contaba que los cañeros los habían vuelto a levantar [1].",
+    "fuentes": [
+     1
+    ],
+    "estado": "confirmada",
+    "motivo": "La nota del 6/9/2025 dice que \"hace dos semanas\" los gendarmes removieron las alambradas y que los cañeros \"volvieron a levantarlas\"."
+   },
+   {
+    "frase": "En 2020 denunciaron que un portón con llave y electricidad les cortaba el paso al río",
+    "fuentes": [
+     2
+    ],
+    "estado": "confirmada",
+    "motivo": "La nota de agosto de 2020 recoge la denuncia de \"portones con llave y electricidad\" en el camino de acceso al río."
+   },
+   {
+    "frase": "la cacique contó que la única alternativa era cruzar una laguna con yacarés [2].",
+    "fuentes": [
+     2
+    ],
+    "estado": "no_confirmada",
+    "motivo": "La página habla de \"otra forma de acceder\" por una laguna con muchos yacarés y un pantano, pero no dice que sea la única; corresponde \"la otra forma de llegar era cruzar una laguna con yacarés\"."
+   },
+   {
+    "frase": "En febrero de 2026 seguían denunciando candados que les impedían llegar a los alimentos y a la atención médica [3].",
+    "fuentes": [
+     3
+    ],
+    "estado": "confirmada",
+    "motivo": "El Tribuno (26/02/2026) describe portones con candados, pobladores que deben cruzar a Bolivia por víveres y atención, y a la cacique diciendo que bloquean el paso aun con enfermos."
+   },
+   {
+    "frase": "A un grupo de productores de caña de azúcar de Bermejo, una ciudad boliviana que está muy cerca.",
+    "fuentes": [
+     4
+    ],
+    "estado": "confirmada",
+    "motivo": "El Tribuno señala a cañeros de Bermejo, Bolivia, como responsables de las usurpaciones y plantaciones."
+   },
+   {
+    "frase": "Una denuncia de septiembre de 2024, que llegó a la Fiscalía Federal de Orán, habla de unas 2.500 hectáreas desmontadas en una docena de catastros salteños, y de 150.000 toneladas de caña cruzadas de contrabando en una sola zafra [4].",
+    "fuentes": [
+     4
+    ],
+    "estado": "confirmada",
+    "motivo": "La nota menciona la denuncia del 13 de septiembre radicada en Orán, unas 2.500 hectáreas en una docena de catastros y unas 150.000 toneladas en la última zafra."
+   },
+   {
+    "frase": "Esos números salen de una denuncia, y no encontramos una sentencia que los confirme.",
+    "fuentes": [
+     4
+    ],
+    "estado": "confirmada",
+    "motivo": "Las cifras figuran como parte de la denuncia y una búsqueda de control tampoco encontró una sentencia que las confirme."
+   },
+   {
+    "frase": "Una nota más reciente calcula unas 2.000 hectáreas [5].",
+    "fuentes": [
+     5
+    ],
+    "estado": "confirmada",
+    "motivo": "El Tribuno (19/09/2026) habla de unas 2.000 hectáreas invadidas y deforestadas."
+   },
+   {
+    "frase": "Según las cédulas de la Dirección General de Inmuebles, son catastros del departamento San Martín, en Salta [6].",
+    "fuentes": [
+     6
+    ],
+    "estado": "confirmada",
+    "motivo": "Diario Norte dice que, según las cédulas parcelarias de Inmuebles, los catastros corresponden al departamento San Martín."
+   },
+   {
+    "frase": "Tienen dueños anotados, aunque muchos viven en el sur del país y, según las denuncias, hace años que no se los ve por ahí [7].",
+    "fuentes": [
+     7
+    ],
+    "estado": "confirmada",
+    "motivo": "El Tribuno (30/09/2024) dice que muchos titulares viven en el sur del país y que, según las denuncias, no se los ve en la zona desde hace años."
+   },
+   {
+    "frase": "Un dirigente de los cañeros sostiene que es dueño de un campo en Bolivia, la \"Isla Valle Dorado\", y denunció en Tarija a vecinos guaraníes por turbarle la propiedad [6].",
+    "fuentes": [
+     6
+    ],
+    "estado": "confirmada",
+    "motivo": "La nota dice que Horacio Cruz Castro afirma ser dueño de ese fundo e inició en Tarija acciones contra miembros de la comunidad por turbación de la propiedad."
+   },
+   {
+    "frase": "Pero cuando el fiscal boliviano pidió los papeles, el organismo de tierras de su propio país contestó que ese predio no existe en sus registros [6].",
+    "fuentes": [
+     6
+    ],
+    "estado": "confirmada",
+    "motivo": "El INRA Tarija informó al fiscal el 12/05/2023 que el predio \"Isla Valle Dorado - Bermejo\" no existe en su base de datos."
+   },
+   {
+    "frase": "Después la Cancillería de Bolivia informó que las coordenadas consultadas están en territorio argentino [8].",
+    "fuentes": [
+     8
+    ],
+    "estado": "confirmada",
+    "motivo": "El informe de la Cancillería boliviana del 26/10/2023 dice que las coordenadas \"se encuentran en territorio argentino\"."
+   },
+   {
+    "frase": "Las primeras denuncias, por mojones de frontera removidos, son de 1994 [8].",
+    "fuentes": [
+     8
+    ],
+    "estado": "confirmada",
+    "motivo": "El Tribuno dice que desde 1994 comunidades y productores denunciaron la remoción de los mojones limítrofes."
+   },
+   {
+    "frase": "En 2014 la AFIP allanó una finca de la zona, detectó un supuesto contrabando de 70.000 toneladas de caña y encontró a 60 trabajadores bolivianos sin documentos, entre ellos seis chicos de 8 a 17 años [9].",
+    "fuentes": [
+     9
+    ],
+    "estado": "confirmada",
+    "motivo": "Infobae (10/10/2014) informa el allanamiento en El Algarrobito con unas 70.000 toneladas, 60 trabajadores sin documentación y seis menores de 8 a 17 años."
+   },
+   {
+    "frase": "En 2020 el INAI, el instituto de asuntos indígenas, pidió la intervención del Ministerio de Defensa [10], y según la prensa salteña no tuvo respuesta [4].",
+    "fuentes": [
+     10,
+     4
+    ],
+    "estado": "confirmada",
+    "motivo": "Página/12 (19/08/2020) informa el pedido del INAI y El Tribuno dice que el pedido al entonces ministro Rossi quedó sin respuesta."
+   },
+   {
+    "frase": "En octubre de 2024 la Nación mandó a Gendarmería. El primer informe fue prudente: había caña, pero el río cambia de curso, se había llevado varios hitos y no se podía asegurar de qué lado estaban las plantaciones [11].",
+    "fuentes": [
+     11
+    ],
+    "estado": "confirmada",
+    "motivo": "Correo del Sur recoge que el gendarme vio plantaciones, que el curso del río es cambiante, que hay hitos arrastrados y que no se podía establecer si el terreno era argentino o boliviano."
+   },
+   {
+    "frase": "Días después, con imágenes satelitales y GPS, desde el escuadrón de Orán dieron por confirmada la violación del territorio argentino [4].",
+    "fuentes": [
+     4
+    ],
+    "estado": "confirmada",
+    "motivo": "El Tribuno (08/10/2024) menciona imágenes satelitales y coordenadas GPS y atribuye al Escuadrón 20 de Orán la confirmación de la violación del territorio."
+   },
+   {
+    "frase": "La ministra de Seguridad, Patricia Bullrich, anunció que iban a incautar las plantaciones y a expulsar a los ocupantes [12]",
+    "fuentes": [
+     12
+    ],
+    "estado": "confirmada",
+    "motivo": "El Tribuno cita a Bullrich: \"incautaremos las plantaciones ilegales, expulsaremos a los invasores\"."
+   },
+   {
+    "frase": "y al año siguiente hubo funcionarios recorriendo la zona y evaluando caminos [1].",
+    "fuentes": [
+     1
+    ],
+    "estado": "confirmada",
+    "motivo": "La nota de septiembre de 2025 cuenta la visita de funcionarios nacionales y provinciales y la evaluación de extender caminos."
+   },
+   {
+    "frase": "Sin embargo, en febrero de 2026 la crónica era otra: Gendarmería hacía recorridas, seguía sin un puesto fijo",
+    "fuentes": [
+     3
+    ],
+    "estado": "confirmada",
+    "motivo": "El Tribuno (26/02/2026) dice que Gendarmería llega \"en recorridas, pero sin puesto fijo\"."
+   },
+   {
+    "frase": "y no había secuestrado camiones ni maquinaria [3].",
+    "fuentes": [
+     3
+    ],
+    "estado": "no_confirmada",
+    "motivo": "El diario no lo afirma por su cuenta: es una queja de la cacique Natalí Vázquez (\"No les secuestran camiones, no les quitan las máquinas\"), así que hay que decir \"según la cacique\"."
+   },
+   {
+    "frase": "Y eso que en 2024 productores de la zona habían donado parte de sus campos para instalar ese puesto [4].",
+    "fuentes": [
+     4
+    ],
+    "estado": "confirmada",
+    "motivo": "El Tribuno (08/10/2024) dice que productores donaron fracciones de inmuebles rurales para una sección de Gendarmería."
+   },
+   {
+    "frase": "Mientras tanto, del otro lado de la frontera sí avanzaba una causa, y los acusados eran los vecinos guaraníes.",
+    "fuentes": [
+     5,
+     13
+    ],
+    "estado": "confirmada",
+    "motivo": "El Tribuno (19/09/2026) informa un juicio en Tarija contra miembros de la comunidad ava guaraní."
+   },
+   {
+    "frase": "En enero de 2026 una jueza de Tarija ordenó detener a la cacique y a otra mujer de la comunidad [13].",
+    "fuentes": [
+     13
+    ],
+    "estado": "confirmada",
+    "motivo": "La nota de Cuarto no abrió directo (error 429), pero el buscador devolvió de esa misma página la orden del 6 de enero de la jueza Tárraga contra Natalí Vásquez y Vanesa Aleman; el año surge de la fecha de publicación."
+   },
+   {
+    "frase": "Recién en septiembre esa misma jueza se declaró incompetente, porque los daños que le pedían juzgar habían sido denunciados en territorio argentino [5].",
+    "fuentes": [
+     5
+    ],
+    "estado": "confirmada",
+    "motivo": "La nota del 19/09/2026 dice que la jueza Tárraga se declaró incompetente \"ayer\" para juzgar a argentinos por daños y turbaciones denunciados en territorio argentino."
+   },
+   {
+    "frase": "A mí me cuesta pasar por alto ese detalle: algunos de los papeles que más ayudaron a estas familias salteñas los firmaron funcionarios bolivianos.",
+    "fuentes": [
+     6,
+     8
+    ],
+    "estado": "opinion",
+    "motivo": "Es una valoración personal, apoyada en que los informes del INRA y de la Cancillería los firmaron funcionarios bolivianos."
+   },
+   {
+    "frase": "Un puesto fijo cuesta plata y la ponemos todos, así que es justo discutirlo.",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es una postura sobre el debate, basada en algo sabido: un puesto se paga con fondos públicos."
+   },
+   {
+    "frase": "Pero no tenerlo también tiene un costo, que hoy pagan el dueño que no puede usar su campo y la familia que encuentra un candado camino al médico.",
+    "fuentes": [
+     3,
+     7
+    ],
+    "estado": "opinion",
+    "motivo": "Es un argumento de cierre sobre hechos ya contados; el \"hoy\" se apoya en notas cuya denuncia más reciente sobre candados es de febrero de 2026."
+   }
+  ]
+ },
+ "estado_anterior": "guion",
+ "frenado_por": "verificar",
+ "motivo": "2 frases que sus fuentes no respaldan",
+ "pospuesto": true,
+ "pedido": {
+  "que": "corregir",
+  "huella": "0fe8004b879839c7",
+  "fecha": "2026-12-31T17:15:00"
+ },
+ "decisiones": [
+  {
+   "fecha": "2026-12-31T17:15",
+   "quien": "Agus",
+   "que": "corregir"
+  },
+  {
+   "fecha": "2026-12-31T17:15",
+   "quien": "Agus",
+   "que": "posponer"
+  }
+ ]
+}

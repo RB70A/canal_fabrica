@@ -1,0 +1,313 @@
+{
+ "video": "2026-12-31-el-pueblo-con-mas-votantes-que-habitante",
+ "estado": "frenado",
+ "idea": "ideas/Idea padrón de Aguas Blancas.md",
+ "aclaracion": "",
+ "guion": "guiones/guiones/El pueblo con más votantes que habitantes.md",
+ "canal": "Principal",
+ "guia_guion": "01-archivo-rojo-lapiz",
+ "autor": "sistema",
+ "huella_sistema": "30b09aa50054852e",
+ "ortografia": {
+  "huella": "30b09aa50054852e",
+  "cambios": [],
+  "dejados": []
+ },
+ "control_escritura": {
+  "guion": {
+   "resultado": "pasa",
+   "huella": "a4e1ed7f80b22250"
+  }
+ },
+ "verificacion": {
+  "huella": "30b09aa50054852e",
+  "fecha": "2026-12-31",
+  "afirmaciones": [
+   {
+    "frase": "¿Cómo puede un pueblo tener más votantes que habitantes?",
+    "fuentes": [
+     1
+    ],
+    "estado": "confirmada",
+    "motivo": "Es la pregunta de apertura, y la fiscalía informa 5.736 electores frente a 3.648 habitantes."
+   },
+   {
+    "frase": "Vos conocés la escena. Antes de cada elección buscás tu nombre en el padrón, te fijás qué escuela te toca y das por hecho que los demás nombres de esa lista son de vecinos tuyos, gente que vive más o menos cerca y que va a convivir con el intendente que salga elegido.",
+    "fuentes": [],
+    "estado": "sabida",
+    "motivo": "Es una escena cotidiana dirigida al que mira."
+   },
+   {
+    "frase": "En Aguas Blancas, un pueblo de Salta pegado a Bolivia, alguien comparó esa lista con el censo.",
+    "fuentes": [
+     1
+    ],
+    "estado": "confirmada",
+    "motivo": "La nota del Ministerio Público Fiscal describe un municipio salteño fronterizo y compara su padrón con el censo."
+   },
+   {
+    "frase": "El de 2022 había contado 3.648 habitantes, y en abril de 2025 había 5.736 personas habilitadas para votar [1].",
+    "fuentes": [
+     1
+    ],
+    "estado": "confirmada",
+    "motivo": "La fuente da 3.648 habitantes según el censo 2022 y 5.736 electores."
+   },
+   {
+    "frase": "En esa cuenta de habitantes entran también los chicos: casi 900 tenían menos de 15 años [2].",
+    "fuentes": [
+     2
+    ],
+    "estado": "confirmada",
+    "motivo": "City Population registra 895 personas de 0 a 14 años en el censo 2022."
+   },
+   {
+    "frase": "¿Y dónde vivían todos esos votantes? Según los papeles, muchos vivían en la calle 20 de Febrero, que mide 619 metros y tenía 793 electores anotados.",
+    "fuentes": [
+     1
+    ],
+    "estado": "confirmada",
+    "motivo": "La fuente dice que en la calle 20 de Febrero, de 619 metros, figuran 793 votantes."
+   },
+   {
+    "frase": "Cuando la policía y Gendarmería fueron casa por casa, en las calles relevadas encontraron pocas viviendas familiares, y entre ellas baldíos, depósitos y hoteles [1].",
+    "fuentes": [
+     1
+    ],
+    "estado": "confirmada",
+    "motivo": "La fiscalía informa un relevamiento de la Policía de Salta y Gendarmería que halló pocas viviendas, además de baldíos, depósitos y hoteles."
+   },
+   {
+    "frase": "El fiscal contó que, de 3.100 personas bajo sospecha, solo 250 vivían realmente en el pueblo [3].",
+    "fuentes": [
+     3
+    ],
+    "estado": "no_confirmada",
+    "motivo": "Voces Críticas da las cifras en su propio relato, sin atribuirlas al fiscal Toranzos, y no encontré otra fuente que se las atribuya; el dato debería atribuirse al medio."
+   },
+   {
+    "frase": "La hipótesis de la fiscalía es que ciudadanos que viven en Bolivia sacaron el DNI argentino con un domicilio de Aguas Blancas para cobrar subsidios, y que así quedaron también en el padrón [1].",
+    "fuentes": [
+     1
+    ],
+    "estado": "confirmada",
+    "motivo": "La fuente plantea que ciudadanos provenientes de Bolivia gestionan DNI argentino en Aguas Blancas para acceder a subsidios y beneficios, con el padrón inflado como consecuencia."
+   },
+   {
+    "frase": "Es una sospecha, y no encontramos ninguna condena por estos domicilios.",
+    "fuentes": [],
+    "estado": "confirmada",
+    "motivo": "La fuente 1 lo presenta como hipótesis, y mis búsquedas tampoco hallaron condenas por estos domicilios."
+   },
+   {
+    "frase": "Acá conviene ir despacio, porque quien nació en la Argentina es argentino, sean de donde sean sus padres [4]",
+    "fuentes": [
+     4
+    ],
+    "estado": "confirmada",
+    "motivo": "El artículo 1 de la Ley 346 lo establece, con la excepción de los hijos de diplomáticos extranjeros."
+   },
+   {
+    "frase": "y puede vivir del otro lado del río sin cometer ningún delito por eso.",
+    "fuentes": [],
+    "estado": "sabida",
+    "motivo": "Nadie discute seriamente que un argentino pueda residir en otro país sin que eso sea delito."
+   },
+   {
+    "frase": "Estar anotado tampoco prueba haber votado.",
+    "fuentes": [],
+    "estado": "sabida",
+    "motivo": "Figurar en un padrón no implica haber emitido el voto."
+   },
+   {
+    "frase": "Lo que se investiga es si hubo domicilios falsos y quién ayudó a conseguirlos.",
+    "fuentes": [
+     1
+    ],
+    "estado": "confirmada",
+    "motivo": "La fuente dice que la fiscalía investiga inscripciones irregulares y busca identificar a los responsables."
+   },
+   {
+    "frase": "La primera alarma formal sonó el 22 de octubre de 2023, cuando un apoderado de Juntos por el Cambio llevó el caso a la Cámara Nacional Electoral [5].",
+    "fuentes": [
+     5
+    ],
+    "estado": "no_confirmada",
+    "motivo": "La fuente confirma la fecha, el apoderado y la Cámara, pero no dice que haya sido la primera alarma formal, y no encontré nada que lo establezca."
+   },
+   {
+    "frase": "Denunciaba que cruzaba gente desde Bolivia para votar a cambio de dinero [1].",
+    "fuentes": [
+     1
+    ],
+    "estado": "confirmada",
+    "motivo": "La fiscalía recoge que, según el denunciante, la gente cruzaba la frontera para votar a cambio de dinero."
+   },
+   {
+    "frase": "Pero en marzo de 2025 el juez federal Julio Bavio todavía descartaba grandes irregularidades: decía que un control biométrico había detectado un solo caso [6].",
+    "fuentes": [
+     6
+    ],
+    "estado": "confirmada",
+    "motivo": "El Grito Salta, el 26/03/2025, informa que Bavio negó irregularidades importantes y mencionó un solo caso detectado con el control biométrico."
+   },
+   {
+    "frase": "Ese control miraba quién era la persona, y la duda pasaba por dónde vivía.",
+    "fuentes": [
+     6
+    ],
+    "estado": "confirmada",
+    "motivo": "La fuente 6 dice que el control biométrico buscaba extranjeros o identidades falsas, y la investigación posterior apunta al domicilio."
+   },
+   {
+    "frase": "Nueve meses después, el mismo juez excluyó del padrón a 2.150 personas, de manera provisoria [5].",
+    "fuentes": [
+     5
+    ],
+    "estado": "confirmada",
+    "motivo": "La nota de diciembre de 2025 informa que Bavio excluyó de forma precautoria y provisional a 2.150 personas."
+   },
+   {
+    "frase": "Desde la denuncia habían pasado más de dos años, con elecciones en el medio.",
+    "fuentes": [
+     5
+    ],
+    "estado": "confirmada",
+    "motivo": "La denuncia es de octubre de 2023, la exclusión de diciembre de 2025, y la fuente menciona las elecciones de mayo."
+   },
+   {
+    "frase": "¿Y quién daba esos domicilios? En septiembre de 2025 la fiscalía todavía buscaba a los responsables [1]",
+    "fuentes": [
+     1
+    ],
+    "estado": "confirmada",
+    "motivo": "La nota del 12/09/2025 dice que la fiscalía trabaja en identificar a los posibles responsables."
+   },
+   {
+    "frase": "y no encontramos que después se haya acusado a ningún funcionario.",
+    "fuentes": [],
+    "estado": "confirmada",
+    "motivo": "Mis búsquedas y la cobertura posterior revisada no mostraron funcionarios acusados por estos domicilios."
+   },
+   {
+    "frase": "Pero en la resolución del juez hay un dato que ayuda a entender cómo pudo pasar: el Renaper, el organismo que hace los DNI, había dejado de exigir que se acreditara el domicilio declarado al iniciar el trámite [5].",
+    "fuentes": [
+     5
+    ],
+    "estado": "confirmada",
+    "motivo": "La fuente informa que el Renaper dejó de exigir la acreditación del domicilio declarado y que el juez pidió reexaminar ese criterio."
+   },
+   {
+    "frase": "O sea que alguien podía declarar una calle sin número, y con esa dirección quedaba habilitado para votar ahí.",
+    "fuentes": [
+     5,
+     1
+    ],
+    "estado": "confirmada",
+    "motivo": "Se desprende de que no se exigía acreditar el domicilio y de que la fiscalía halló numerosos electores anotados en domicilios sin número."
+   },
+   {
+    "frase": "Sacar ese requisito le ahorra un papel a cualquiera que se muda, y eso es bueno. El problema, a mi modo de ver, es haberlo sacado sin que nadie controlara después.",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es una valoración presentada explícitamente como punto de vista propio."
+   },
+   {
+    "frase": "¿A quién le servían esos votos? No hay una respuesta probada, y sería injusto señalar a alguien.",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es una pregunta con un juicio de prudencia, coherente con que la fiscalía no identificó responsables."
+   },
+   {
+    "frase": "Lo que sí advierte la fiscalía es que en una elección nacional el efecto es marginal, mientras que en una municipal puede ser decisivo [1].",
+    "fuentes": [
+     1
+    ],
+    "estado": "confirmada",
+    "motivo": "La fuente dice que en elecciones nacionales el impacto es marginal y en municipales puede ser decisivo."
+   },
+   {
+    "frase": "Si esos votos existieron, el que perdió fue el vecino, el que sí vive ahí y tiene un solo voto para decidir quién le administra el pueblo.",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es una valoración condicional sobre quién resulta perjudicado."
+   },
+   {
+    "frase": "Y hay otro que paga. Pensá en alguien que vive de verdad en una de esas calles, en una casa a la que nunca le pusieron número. Si quedó afuera del padrón, para volver tiene que hacer un reclamo, con la boleta de un servicio o la ubicación de su casa, y esperar que lo verifiquen [5].",
+    "fuentes": [
+     5
+    ],
+    "estado": "confirmada",
+    "motivo": "La fuente dice que hay que presentar un reclamo de domicilio con datos como geolocalización o boletas de servicios, que se verifican en el lugar."
+   },
+   {
+    "frase": "El control que faltó en la ventanilla ahora lo tiene que afrontar él.",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es una valoración sobre quién carga con el costo del control."
+   },
+   {
+    "frase": "Algunos regularizaron su situación y fueron reincorporados [7].",
+    "fuentes": [
+     7
+    ],
+    "estado": "confirmada",
+    "motivo": "Radio Salta informa que quienes regularizaron su situación fueron reincorporados."
+   },
+   {
+    "frase": "En noviembre de 2026, la secretaría electoral informó que quedaban 3.830 habilitados [8].",
+    "fuentes": [
+     8
+    ],
+    "estado": "confirmada",
+    "motivo": "Informate Salta, el 03/11/2026, informa con datos del secretario electoral que quedan 3.830 habilitados."
+   },
+   {
+    "frase": "Volvé a mirar ese número, porque después de la limpieza sigue habiendo más votantes que los habitantes que contó el censo de 2022.",
+    "fuentes": [
+     8,
+     1
+    ],
+    "estado": "confirmada",
+    "motivo": "Los 3.830 habilitados superan a los 3.648 habitantes censados."
+   },
+   {
+    "frase": "Puede que el pueblo haya crecido en estos cuatro años, y para saberlo hay que volver a contar.",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es una conjetura presentada como posibilidad, no como hecho."
+   },
+   {
+    "frase": "El juez también le pidió al Renaper que revisara su criterio con los domicilios [5]",
+    "fuentes": [
+     5
+    ],
+    "estado": "confirmada",
+    "motivo": "La fuente dice que el juez pidió al Renaper que considere reexaminar ese criterio."
+   },
+   {
+    "frase": "y no encontramos una respuesta pública.",
+    "fuentes": [],
+    "estado": "confirmada",
+    "motivo": "Mi búsqueda tampoco halló una respuesta pública del Renaper."
+   },
+   {
+    "frase": "Mientras esa respuesta no aparezca, queda una pregunta para cualquier otro pueblo chico del país: si mañana se anotaran cientos de personas en una calle con cuatro casas, ¿quién se daría cuenta, y cuántas elecciones después?",
+    "fuentes": [],
+    "estado": "opinion",
+    "motivo": "Es una pregunta retórica de cierre dirigida al que mira."
+   }
+  ]
+ },
+ "estado_anterior": "guion",
+ "frenado_por": "verificar",
+ "motivo": "2 frases que sus fuentes no respaldan",
+ "pospuesto": true,
+ "decisiones": [
+  {
+   "fecha": "2026-12-31T17:29",
+   "quien": "Agus",
+   "que": "posponer"
+  }
+ ]
+}

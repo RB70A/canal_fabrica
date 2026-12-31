@@ -1,0 +1,46 @@
+{
+ "archivo": "El pueblo con más votantes que habitantes.md",
+ "tipo": "guion",
+ "autor": "sistema",
+ "huella": "a4e1ed7f80b22250",
+ "vueltas": [
+  {
+   "marcas": [],
+   "preguntas": [
+    {
+     "numero": 1,
+     "falla": false,
+     "motivo": "Las frases aportan datos, aclaraciones o una implicancia concreta. Los remates cortos retoman hechos explicados en el mismo párrafo."
+    },
+    {
+     "numero": 2,
+     "falla": false,
+     "motivo": "Las ideas se encadenan con una relación clara: el padrón y el censo, los domicilios, la investigación judicial y sus efectos."
+    },
+    {
+     "numero": 3,
+     "falla": false,
+     "motivo": "No hay antítesis por negación ni una figura usada como fórmula. Las preguntas con respuesta son parte del estilo de narración."
+    },
+    {
+     "numero": 4,
+     "falla": false,
+     "motivo": "El cierre suma el pedido al Renaper sin respuesta pública hallada y abre una pregunta sobre otros pueblos."
+    },
+    {
+     "numero": 5,
+     "falla": false,
+     "motivo": "No hay fragmentos sueltos puestos solo para generar drama."
+    }
+   ],
+   "fallas": [],
+   "consumo": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 2448,
+    "cache_read_input_tokens": 2779,
+    "output_tokens": 1573
+   }
+  }
+ ],
+ "resultado": "pasa"
+}
