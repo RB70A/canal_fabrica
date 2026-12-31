@@ -50,4 +50,4 @@ Semillas 31, 32 y 33: todas las frases terminan bajando, entre 1,5 y 5,7 semiton
 
 ## Hermes y su modelo
 
-Instalados y probados el 24/12/2026, apagados y sin conexión a X. Detalle en `taller/hermes/LEEME.md`.
+Instalados y probados el 24/12/2026. Desde el 30/12/2026 Hermes simula la publicación; sigue sin conexión a X. Detalle en `taller/hermes/LEEME.md`.

@@ -5,15 +5,24 @@ services:
   hermes:
     image: nousresearch/hermes-agent@sha256:ddd4943cdf27b97202d3d045490bc4413cddfffd7d91ba7b04f06964b977ec6f
     restart: "no"
+    entrypoint: ["sh", "/arranque-canal.sh"]     # sin los servicios de fábrica: prendían de más y actualizaban complementos solos
+    init: true
+    user: hermes
+    tmpfs:
+      - /opt/data:uid=10000,gid=10000,mode=700   # arranca en blanco cada vez: no guarda charlas, claves ni complementos
+    dns: ["127.0.0.1"]                           # no resuelve ninguna dirección de internet; solo llega a esta PC
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
     volumes:
-      - hermes_data:/opt/data
+      - ./arranque.sh:/arranque-canal.sh:ro
       - ./config.yaml:/config-canal.yaml:ro
+      - ./alma.md:/alma-canal.md:ro
     environment:
       TZ: America/Argentina/Buenos_Aires
+      HOME: /opt/data
+      HERMES_HOME: /opt/data
     mem_limit: 2g
     cpus: 2
+    cap_drop: [ALL]
     security_opt:
       - no-new-privileges:true
-volumes:
-  hermes_data:
-    name: canal_hermes_data

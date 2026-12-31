@@ -14,6 +14,7 @@ credentials*.json
 *.mpg
 *.webm
 videos/*/render/
+videos/*/publicacion-prueba.json
 videos/*/audio/
 biblioteca/*
 !biblioteca/indice.csv

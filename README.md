@@ -35,8 +35,9 @@ Al 30/12/2026:
 | Texto del post | Funciona; se copia y se publica a mano |
 | Búsqueda en Pixabay | Programada; falta probarla en un video entero |
 | Voz nueva, menos monótona | En prueba |
-| Publicación automática en X y métricas | Sin conectar |
-| Hermes, el agente que va a publicar | Probado aparte; sin conectar |
+| Publicación en X | En modo de prueba: controla y simula, no publica |
+| Métricas | Sin conectar |
+| Hermes, el agente que va a publicar | Conectado a la publicación simulada |
 | Clips y otros canales | Solo la [maqueta](#hacia-dónde-va) |
 
 Todavía falta hacer dos videos completos sin intervenir para saber cuánto aguanta sola.
@@ -95,7 +96,7 @@ Telegram y Obsidian  <->  servicio local  <->  n8n (en Docker)
 |---|---|
 | [`taller/`](taller) | Los programas, el servicio local y sus pruebas |
 | [`taller/n8n/`](taller/n8n) | Los flujos de n8n y los programas que los arman |
-| [`taller/hermes/`](taller/hermes) | La prueba de Hermes, encerrado y sin claves |
+| [`taller/hermes/`](taller/hermes) | Hermes, encerrado y con un solo comando: publicar, en modo de prueba |
 | [`fichas/`](fichas) | Reglas de escritura, guías de estilo, formatos, voces, música y archivos donde buscar |
 | [`guiones/`](guiones) | La bóveda de Obsidian: ideas, guiones y fichas del archivo |
 | [`videos/`](videos) | Una carpeta por video, con guion, fuentes, escenas y estado |
@@ -206,13 +207,13 @@ Con un juego a pantalla completa, la voz y el armado esperan.
 .venv\Scripts\python.exe -m unittest discover -s taller/pruebas
 ```
 
-Son 157 y pasaron todas el 30/12/2026, en la PC del proyecto. Conviene correrlas antes de proponer un cambio.
+Son 168 y pasaron todas el 30/12/2026, en la PC del proyecto. Conviene correrlas antes de proponer un cambio.
 
 ## Seguridad
 
 - Las claves de Telegram y de las bibliotecas viven en el Administrador de credenciales de Windows. Nunca en una nota, en el código ni en Git.
 - n8n y el servicio solo se abren desde la misma PC. No se abren puertos a internet.
-- Nada se publica sin aprobación. Hermes, cuando se conecte, va a tener un único comando para subir videos ya aprobados.
+- Nada se publica sin aprobación. Hermes tiene un único comando, sin datos: el sistema elige el video y el texto ya aprobados. Hoy solo simula.
 - Un programa o repositorio ajeno se instala con versión fija y después de leer su instalador. Los revisados están en [`repos.md`](repos.md).
 
 ## Hacia dónde va
@@ -234,7 +235,7 @@ Orden de lo que sigue:
 1. Elegir la voz nueva.
 2. Hacer dos videos completos sin intervenir y arreglar lo que falle.
 3. Conectar la publicación en X.
-4. Sumar Hermes para publicar y juntar las métricas.
+4. Pasar a Hermes de la prueba a la publicación real y juntar las métricas.
 
 ## Cómo colaborar
 

@@ -8,3 +8,20 @@ model:
 agent:
   # Fuera todo lo que pueda ejecutar, navegar o publicar. Se reabre una cosa por vez, con OK de Agus.
   disabled_toolsets: [terminal, code_execution, browser, web, computer_use, messaging, cronjob, delegation, connections, skills, file, image_gen, tts, vision, memory, session_search]
+mcp_servers:
+  # La puerta de taller/publicar.py: un solo comando, sin datos. La clave es nueva en cada apertura.
+  canal:
+    url: http://host.docker.internal:8766/mcp
+    headers:
+      X-Clave: "${CANAL_CLAVE}"
+    tools:
+      include: [publicar_siguiente]
+    sampling:
+      enabled: false
+    elicitation:
+      enabled: false
+telemetry:
+  shared_metrics:
+    enabled: false
+    send: false
+    offer_version: 2     # si falta, lo pregunta cada vez
