@@ -2,10 +2,11 @@
 Uso: claves.py mail         guarda el mail del canal: es la identificación que pide Wikimedia
      claves.py openverse    registra el canal en Openverse con ese mail y guarda lo que devuelve
      claves.py pexels       (o freesound, pixabay, unsplash, nara) guarda una clave ya copiada, sin mostrarla
+     claves.py claude       lo mismo, con la clave de la API de Claude que usa Hermes
      claves.py ver          dice cuáles están cargadas, sin mostrarlas"""
 import ctypes, getpass, json, re, sys, threading, time, urllib.error, urllib.parse as up, urllib.request as ur
 from telegram import CRED
-SITIOS = ('mail', 'openverse', 'pexels', 'freesound', 'pixabay', 'unsplash', 'nara'); OV = 'https://api.openverse.org/v1/auth_tokens/'; AGENTE = 'archive-search/0.1 (generic client)'
+SITIOS = ('mail', 'openverse', 'pexels', 'freesound', 'pixabay', 'unsplash', 'nara', 'claude'); OV = 'https://api.openverse.org/v1/auth_tokens/'; AGENTE = 'archive-search/0.1 (generic client)'
 def guarda(n, k):
     b = k.encode(); c = CRED(Type=1, TargetName='canal-' + n, Size=len(b), Blob=ctypes.cast(ctypes.create_string_buffer(b, len(b)), ctypes.POINTER(ctypes.c_char)), Persist=2, UserName='canal')
     if not ctypes.windll.advapi32.CredWriteW(ctypes.byref(c), 0): raise OSError('Windows no la guardó')

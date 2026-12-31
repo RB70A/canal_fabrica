@@ -3,6 +3,8 @@
 set -e
 cp /config-canal.yaml "$HERMES_HOME/config.yaml"
 cp /alma-canal.md "$HERMES_HOME/SOUL.md"
+# No es la clave de Claude: es la de un solo uso, que solo sirve en el puente de esta PC.
+if [ "$CANAL_PROVEEDOR" = anthropic ]; then export ANTHROPIC_API_KEY="$CANAL_CLAVE"; fi
 cd "$HERMES_HOME"
 # Si se cierra la ventana de golpe, la puerta de la PC desaparece y Hermes se apaga solo.
 yo=$$

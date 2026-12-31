@@ -37,7 +37,7 @@ Al 30/12/2026:
 | Voz nueva, menos monótona | En prueba |
 | Publicación en X | En modo de prueba: controla y simula, no publica |
 | Métricas | Sin conectar |
-| Hermes, el agente que va a publicar | Conectado a la publicación simulada |
+| Hermes, el agente que va a publicar | Conectado a la publicación simulada. Con Claude o con el modelo local |
 | Clips y otros canales | Solo la [maqueta](#hacia-dónde-va) |
 
 Todavía falta hacer dos videos completos sin intervenir para saber cuánto aguanta sola.

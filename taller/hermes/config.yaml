@@ -1,11 +1,13 @@
-# El modelo corre en Windows, en la placa: taller/hermes/modelo.ps1
+# El cerebro lo elige hermes.py: Claude si está cargada su clave, o el modelo local de la placa.
+# Con Claude, la clave verdadera se queda en Windows: acá llega una de un solo uso (taller/hermes/puente.py).
 model:
-  provider: custom
-  default: qwen3.5-4b-abliterated
-  base_url: http://host.docker.internal:8081/v1
-  api_key: "none"
+  provider: "${CANAL_PROVEEDOR}"
+  default: "${CANAL_MODELO}"
+  base_url: "${CANAL_URL}"
+  api_key: "${CANAL_CLAVE}"
   context_length: 64000
 agent:
+  reasoning_effort: low     # tiene un solo botón: no hace falta que piense de más
   # Fuera todo lo que pueda ejecutar, navegar o publicar. Se reabre una cosa por vez, con OK de Agus.
   disabled_toolsets: [terminal, code_execution, browser, web, computer_use, messaging, cronjob, delegation, connections, skills, file, image_gen, tts, vision, memory, session_search]
 mcp_servers:

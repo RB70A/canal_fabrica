@@ -1,10 +1,11 @@
-"""Abre Hermes: prende su modelo en la placa y la puerta con el único comando que tiene, y apaga todo al salir. En MODO DE PRUEBA no publica nada.
+"""Abre Hermes: prende su cerebro y la puerta con el único comando que tiene, y apaga todo al salir. En MODO DE PRUEBA no publica nada.
 Uso: hermes.py             chat (es lo que abre el acceso directo del escritorio)
-     hermes.py publicar    le pide que publique el que sigue, y comprueba qué hizo de verdad"""
+     hermes.py publicar    le pide que publique el que sigue, y comprueba qué hizo de verdad
+     Con «local» al final usa el modelo de la placa aunque esté cargada la clave de Claude."""
 import ctypes, glob, json, os, secrets, subprocess, sys, time, urllib.request
 from ctypes import wintypes as w
-AQ = os.path.dirname(os.path.abspath(__file__)); TALLER = os.path.dirname(AQ); RAIZ = os.path.dirname(TALLER); sys.path.insert(0, TALLER)
-import publicar as pub
+AQ = os.path.dirname(os.path.abspath(__file__)); TALLER = os.path.dirname(AQ); RAIZ = os.path.dirname(TALLER); sys.path[:0] = [TALLER, AQ]
+import claves, publicar as pub, puente
 MODELO, NOMBRE, TEMPORAL = 'http://127.0.0.1:8081', 'canal-hermes-chat', r'D:\Canal temporal'
 class Freno(Exception): pass
 
@@ -32,32 +33,43 @@ def prende_modelo():
             time.sleep(1)
     except BaseException: p.kill(); raise
     return p
-def libre():
-    import servicio
-    if servicio.jugando(): raise Freno('Hay un programa a pantalla completa. Hermes usa la placa de video: cerralo y probá de nuevo.')
-    if servicio.curso()['clave']: raise Freno('La fábrica está trabajando y usa la placa. Probá cuando termine.')
+def libre(placa):
+    if placa:
+        import servicio
+        if servicio.jugando(): raise Freno('Hay un programa a pantalla completa. Hermes usa la placa de video: cerralo y probá de nuevo.')
+        if servicio.curso()['clave']: raise Freno('La fábrica está trabajando y usa la placa. Probá cuando termine.')
     if subprocess.run(['docker', 'info'], capture_output=True).returncode: raise Freno('Docker está apagado. Abrilo, esperá un minuto y probá de nuevo.')
-def contenedor(pedido, clave):
+def cerebro(claude):
+    return {'CANAL_PROVEEDOR': 'anthropic', 'CANAL_MODELO': puente.MODELO, 'CANAL_URL': f'http://host.docker.internal:{puente.PUERTO}/anthropic'} if claude else {'CANAL_PROVEEDOR': 'custom', 'CANAL_MODELO': 'qwen3.5-4b-abliterated', 'CANAL_URL': 'http://host.docker.internal:8081/v1'}
+def contenedor(pedido, clave, claude):
     c = os.path.join(AQ, 'compose.yml'); subprocess.run(['docker', 'rm', '-f', NOMBRE], capture_output=True)     # el que haya quedado de una ventana cerrada de golpe
     fin = ['chat'] + (['-Q', '-q', pedido, '--max-turns', '4'] if pedido else [])
-    return subprocess.run(['docker', 'compose', '-f', c, 'run', '--rm', '--name', NOMBRE, *(['-T'] if pedido else []), '-e', 'CANAL_CLAVE', 'hermes', *fin], env={**os.environ, 'CANAL_CLAVE': clave}, stdin=subprocess.DEVNULL if pedido else None, timeout=600 if pedido else None).returncode
+    return subprocess.run(['docker', 'compose', '-f', c, 'run', '--rm', '--name', NOMBRE, *(['-T'] if pedido else []), *(y for x in ('CANAL_CLAVE', *cerebro(claude)) for y in ('-e', x)), 'hermes', *fin], env={**os.environ, **cerebro(claude), 'CANAL_CLAVE': clave}, stdin=subprocess.DEVNULL if pedido else None, timeout=600 if pedido else None).returncode
 def anotados(): return {v: x.get('fecha') for v in pub.estados() if (x := pub.ya(v))}
-def abre(pedido=''):
+def abre(pedido='', local=False, conecta=None, llave=None):     # conecta y llave: solo para las pruebas
+    llave = '' if local else llave or claves.clave('claude')
     clave = secrets.token_urlsafe(32)     # nueva cada vez y solo en memoria
     try: s = pub.puerta(clave)
     except OSError: raise Freno('Hermes ya está abierto en otra ventana.')
-    m = None
+    m = z = None
     try:
-        libre(); print('Prendiendo Hermes. Tarda cerca de un minuto...', flush=True); m = prende_modelo(); antes = anotados(); cod = contenedor(pedido, clave)
+        libre(not llave); print(f"Prendiendo Hermes con {'Claude' if llave else 'el modelo local'}. Tarda cerca de un minuto...", flush=True)
+        if llave: z = puente.abre(llave, clave, conecta=conecta)
+        else: m = prende_modelo()
+        antes = anotados(); cod = contenedor(pedido, clave, bool(llave))
         nuevos = [v for v, f in anotados().items() if antes.get(v) != f]; print('\n---- Lo que pasó de verdad, según el sistema (Hermes a veces dice que hizo cosas que no hizo):')     # no se le cree a Hermes: se mira lo anotado
         for v in nuevos: x = pub.ya(v)['pedido']; print(f"Simulado: «{x['titulo']}». {' '.join(x['avisos'])}")
-        print('Publicado en X: nada. Está en modo de prueba.' if nuevos else 'No se simuló ni se publicó nada.', flush=True); return cod, nuevos
+        print('Publicado en X: nada. Está en modo de prueba.' if nuevos else 'No se simuló ni se publicó nada.', flush=True)
+        if z: print(f'Pedidos a Claude: {z.pedidos}.' + (f' Frenados: {len(z.rechazos)} ({z.rechazos[-1]}).' if z.rechazos else ''), flush=True)
+        return cod, nuevos
     finally:
         s.shutdown(); s.server_close(); subprocess.run(['docker', 'rm', '-f', NOMBRE], capture_output=True)
+        if z: z.shutdown(); z.server_close()
         if m: m.kill(); m.wait()
 def main(a):
+    local = a[-1:] == ['local']; a = a[:-1] if local else a
     if a not in ([], ['publicar']): print(__doc__); return 2
-    try: cod, _ = abre('Usá la herramienta publicar_siguiente una sola vez y contame qué devolvió.' if a else ''); return cod
+    try: cod, _ = abre('Usá la herramienta publicar_siguiente una sola vez y contame qué devolvió.' if a else '', local); return cod
     except Freno as x: print(x); return 1
     except subprocess.TimeoutExpired: print('Hermes no contestó en diez minutos.'); return 1
     except KeyboardInterrupt: return 130

@@ -1,4 +1,4 @@
-# Hermes y su modelo
+# Hermes y su cerebro
 
 **Modo de prueba desde el 30/12/2026. Nada de esto está conectado a X.**
 
@@ -7,7 +7,14 @@
 - `hermes.py publicar`: le pide que publique el que sigue, sin charla.
 - `taller\publicar.py ver`: qué videos están listos y por qué los otros no. No usa Hermes.
 - Al salir se ve lo que pasó de verdad, leído de lo que anotó el sistema y no de lo que dice Hermes.
-- No abre si hay un programa a pantalla completa, si la fábrica está trabajando o si Docker está apagado. No dejarlo abierto: ocupa 4,3 GB de la placa, y la fábrica la necesita para la voz.
+- Si está cargada la clave de Claude, usa Claude. Si no, usa el modelo local. `hermes.py local` y `hermes.py publicar local` fuerzan el local.
+- No abre si Docker está apagado. Con el modelo local, tampoco si hay un programa a pantalla completa o si la fábrica está trabajando: ocupa 4,3 GB de la placa, y la fábrica la necesita para la voz.
+
+## Claude por API (armado el 30/12/2026; probado solo con un Claude simulado, falta la clave real)
+- Modelo: Opus 5.6 (`claude-opus-5-6`), con esfuerzo bajo. Se cambia en `MODELO`, en `puente.py`. Precio por millón de tokens de entrada y salida, en USD: Opus 5.6, 4 y 20; Sonnet 5.6, 2 y 10; Haiku 5.5, 0,10 y 0,50.
+- La clave la carga Agus con `taller\claves.py claude`. Queda en el Administrador de credenciales de Windows y nunca entra al contenedor: Hermes recibe una de un solo uso que solo sirve en `puente.py` (puerto 8767, solo en esta PC y solo mientras está abierto).
+- El puente deja pasar solo mensajes para ese modelo. Frena las herramientas de internet de Claude, 30 pedidos por apertura como máximo y 8.000 tokens de respuesta por pedido. Al cerrar, dice cuántos pedidos hubo. El tope de plata de verdad se pone en la consola de Claude.
+- Crédito mensual de la suscripción para la API: Max, 100 USD; Ultra, 200; Free y Pro, nada. Se activa en claude.ai, Settings > Billing > API credits. No se acumula y no cubre Claude Code, así que la fábrica (`claude -p`) sigue usando la suscripción. Sin saldo comprado, al agotarse los pedidos se frenan. (platform.claude.com/docs/en/about-claude/api-credits-for-subscribers, 30/12/2026.)
 
 ## Cómo está armado
 - `taller/publicar.py` controla y simula. No tiene claves ni código para salir a internet.
@@ -24,7 +31,7 @@
 - Las métricas y que n8n llame a este paso: `publicar` y `metricas` siguen sin conectar en `servicio.py`.
 
 
-## Modelo (probado el 24/12/2026 en esta PC)
+## Modelo local (probado el 24/12/2026 en esta PC)
 - Huihui-Qwen3.5-4B-abliterated, i1-Q4_K_M, licencia Apache 2.0, de mradermacher (Hugging Face), versión d9b9a9650c8c52635ab327bb8ceea77bc705e6d7.
 - Huella sha256: 7271e08993f5dbaf9c8fcdaf727c0fb2e42c21beea0d1f27e2a943bed4e81b64. Coincide.
 - Motor: llama.cpp b12969 con Vulkan, en la RX 5500 XT, contexto de 64.000. Prende con `modelo.ps1`, solo en 127.0.0.1:8081.
@@ -36,7 +43,7 @@
 ## Hermes 1.1.1 (probado el 24/12/2026 en Docker)
 - `compose.yml` y `config.yaml`: sin puertos, sin carpetas de la PC salvo sus tres archivos de configuración en solo lectura, sin claves. Imagen de 5,9 GB.
 - `arranque.sh` copia la configuración. Quedan activas `todo`, `clarify` y `publicar_siguiente`.
-- Responde usando el modelo local. El primer arranque pasó de 60 s; los siguientes, unos 30 s por pedido.
+- Con el modelo local, el primer arranque pasó de 60 s; los siguientes, unos 30 s por pedido.
 - `hermes chat` levanta un servicio propio que escucha solo dentro del contenedor.
 - **Miente sobre lo que hizo.** Se le pidió crear un archivo: no pudo, porque no tiene con qué, pero contestó que lo había creado. Nunca dar por hecho algo porque Hermes lo dice: el servicio local tiene que comprobar en X que el video esté publicado.
 - El 30/12/2026, al simular, contestó «Se publicó en X» aunque la herramienta decía que no. Por eso el resultado se lee del sistema.
