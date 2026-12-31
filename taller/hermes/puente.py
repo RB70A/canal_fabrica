@@ -2,7 +2,7 @@
 Deja pasar solo mensajes para el modelo elegido, sin herramientas de internet, y corta a los TOPE pedidos por apertura."""
 import hmac, http.client, json, threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
-PUERTO, MODELO, TOPE, LARGO, SALIDA = 8767, 'claude-opus-5-6', 30, 400_000, 8000
+PUERTO, MODELO, TOPE, LARGO, SALIDA = 8767, 'claude-haiku-5-5', 30, 400_000, 8000
 # Hermes solo acepta direcciones que terminen en /anthropic; acá se le saca
 PASAN = ('anthropic-version', 'anthropic-beta', 'content-type', 'accept')
 def traba(ruta, d):     # por qué no pasa; vacío = pasa

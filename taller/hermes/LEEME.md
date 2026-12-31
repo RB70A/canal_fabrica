@@ -11,7 +11,7 @@
 - No abre si Docker está apagado. Con el modelo local, tampoco si hay un programa a pantalla completa o si la fábrica está trabajando: ocupa 4,3 GB de la placa, y la fábrica la necesita para la voz.
 
 ## Claude por API (armado el 30/12/2026; probado solo con un Claude simulado, falta la clave real)
-- Modelo: Opus 5.6 (`claude-opus-5-6`), con esfuerzo bajo. Se cambia en `MODELO`, en `puente.py`. Precio por millón de tokens de entrada y salida, en USD: Opus 5.6, 4 y 20; Sonnet 5.6, 2 y 10; Haiku 5.5, 0,10 y 0,50.
+- Modelo: Haiku 5.5 (`claude-haiku-5-5`), con esfuerzo bajo (Agus, 30/12/2026). Se cambia en `MODELO`, en `puente.py`. Precio por millón de tokens de entrada y salida, en USD: Opus 5.6, 4 y 20; Sonnet 5.6, 2 y 10; Haiku 5.5, 0,10 y 0,50.
 - La clave la carga Agus con `taller\claves.py claude`. Queda en el Administrador de credenciales de Windows y nunca entra al contenedor: Hermes recibe una de un solo uso que solo sirve en `puente.py` (puerto 8767, solo en esta PC y solo mientras está abierto).
 - El puente deja pasar solo mensajes para ese modelo. Frena las herramientas de internet de Claude, 30 pedidos por apertura como máximo y 8.000 tokens de respuesta por pedido. Al cerrar, dice cuántos pedidos hubo. El tope de plata de verdad se pone en la consola de Claude.
 - Crédito mensual de la suscripción para la API: Max, 100 USD; Ultra, 200; Free y Pro, nada. Se activa en claude.ai, Settings > Billing > API credits. No se acumula y no cubre Claude Code, así que la fábrica (`claude -p`) sigue usando la suscripción. Sin saldo comprado, al agotarse los pedidos se frenan. (platform.claude.com/docs/en/about-claude/api-credits-for-subscribers, 30/12/2026.)
